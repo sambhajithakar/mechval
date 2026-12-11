@@ -162,6 +162,9 @@ Report coverage separately from score: how many rows the model could be scored o
 
 ## Citing it
 
+This release, version 1.2, is archived at **https://doi.org/10.5281/zenodo.25075019**. The
+concept identifier https://doi.org/10.5281/zenodo.23624422 resolves to the current version.
+
 Cite the **version-specific identifier of the release you scored against**, because the grades
 changed between releases and a concept identifier alone cannot say which grades you used. Quote
 the concept identifier additionally, since it resolves to the current version. If you regrade the

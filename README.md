@@ -17,14 +17,17 @@ The archived, citable version lives on Zenodo. **Cite the version-specific DOI o
 you used**, because the grades changed between releases; quote the concept DOI in addition,
 never instead:
 
+- **Version 1.2 — the release in this repository:**
+  <https://doi.org/10.5281/zenodo.25075019>
 - Concept DOI (always resolves to the latest version):
   <https://doi.org/10.5281/zenodo.23624422>
 
-> **Deposit status, 11 December 2026.** The Zenodo record currently holds **version 1.0 data**:
-> the record labelled 1.1 carries `MechVal_v1.0.csv`, and the code, protocol and census are not
-> in the archive. **Version 1.2 — the release in this repository — has not been deposited yet**,
-> so it has no version DOI. Until it does, this repository is the only place the v1.2 files
-> exist, and nothing here or in the article claims otherwise.
+> **Deposit status, 11 December 2026.** Version 1.2 is published on Zenodo at version DOI
+> **10.5281/zenodo.25075019** — record <https://zenodo.org/records/25075019>, CC BY 4.0, public,
+> 25 files, matching `deposit/` plus its own manifest. The preceding record (23886217) carried the
+> label 1.1 while its files were still v1.0; that is what this deposit corrected. The published
+> record's keywords were carried over from that previous version and still differ from
+> the deposit metadata sheet kept with the manuscript package; the files and the DOI are unaffected.
 
 ## What is in `deposit/`
 
