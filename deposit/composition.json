@@ -1,0 +1,69 @@
+{
+ "enzyme_grade_counts": {
+  "A": 9,
+  "B": 16,
+  "C": 4,
+  "unassigned": 2
+ },
+ "evidence_units_enzyme_grade_A": {
+  "U-GUS-STRUCTURAL": 1,
+  "U-KOPPEL2018": 2,
+  "U-LOGUIDICE2012": 1,
+  "U-MAINIREKDAL2019": 1,
+  "U-MEHTA2023": 1,
+  "U-MMF2022": 1,
+  "U-SAITTA2014": 2
+ },
+ "families_enzyme_grade_A": {
+  "beta-glucuronidase (GUS)": 5,
+  "cardiac glycoside reductase (Cgr)": 2,
+  "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 1,
+  "tyrosine decarboxylase (TyrDC)": 1
+ },
+ "host_outcome_grade_counts": {
+  "A": 1,
+  "B": 8,
+  "C": 22
+ },
+ "largest_family_share_enzyme_grade_A": 0.5555555555555556,
+ "legacy_confidence_grade_counts": {
+  "A": 8,
+  "B": 18,
+  "C": 5
+ },
+ "n_assignment_level_gene_enzyme_grade_A": 5,
+ "n_distinct_families_all_scoreable": 11,
+ "n_distinct_families_enzyme_grade_A": 4,
+ "n_evidence_units_enzyme_grade_A": 7,
+ "n_rows": 31,
+ "n_scoreable": 29,
+ "n_unscoreable": 2,
+ "note": "Stratify by enzyme_grade. legacy_confidence_grade_counts is reported for continuity with v1.0 only.",
+ "reaction_grade_counts": {
+  "A": 10,
+  "B": 16,
+  "C": 5
+ },
+ "scope_counts": {
+  "in_scope_host_effect": 30,
+  "is_therapeutic_drug": 28
+ },
+ "source_access_counts": {
+  "abstract only": 3,
+  "full text": 8,
+  "not re-read in this release": 20
+ },
+ "stratum_sizes": {
+  "all_scoreable": 29,
+  "enzyme_grade_A": 9,
+  "enzyme_grade_A_therapeutic_and_host_effect": 9,
+  "enzyme_grade_BC": 20,
+  "host_effect_only": 28,
+  "therapeutic_and_host_effect": 25,
+  "therapeutic_only": 26
+ },
+ "unscoreable_rows": [
+  "15",
+  "31"
+ ]
+}

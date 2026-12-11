@@ -1,0 +1,1693 @@
+{
+ "by_stratum": {
+  "all_scoreable": {
+   "by_k": {
+    "k=1": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.41935483870967744,
+      "lo": 0.07407407407407407,
+      "mean": 0.2413793103448276,
+      "n_clusters": 26
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.21428571428571427,
+      "U-KOPPEL2018": 0.25925925925925924,
+      "U-LOGUIDICE2012": 0.21428571428571427,
+      "U-MAINIREKDAL2019": 0.25925925925925924,
+      "U-MEHTA2023": 0.25,
+      "U-MMF2022": 0.21428571428571427,
+      "U-SAITTA2014": 0.18518518518518517,
+      "row-10": 0.25,
+      "row-11": 0.25,
+      "row-12": 0.25,
+      "row-13": 0.25,
+      "row-14": 0.25,
+      "row-21": 0.21428571428571427,
+      "row-22": 0.21428571428571427,
+      "row-23": 0.25,
+      "row-24": 0.25,
+      "row-25": 0.25,
+      "row-26": 0.25,
+      "row-3": 0.25,
+      "row-30": 0.25,
+      "row-4": 0.25,
+      "row-5": 0.25,
+      "row-6": 0.25,
+      "row-7": 0.25,
+      "row-8": 0.25,
+      "row-9": 0.25
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.28,
+      "beta-glucosidase": 0.2692307692307692,
+      "beta-glucuronidase (GUS)": 0.0,
+      "cardiac glycoside reductase (Cgr)": 0.25925925925925924,
+      "dopamine dehydroxylase (Dadh)": 0.25,
+      "nitroreductase": 0.30434782608695654,
+      "pyrimidine nucleoside phosphorylase": 0.25,
+      "sulfoxide reductase": 0.25925925925925924,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.25,
+      "triazine hydrolase": 0.25,
+      "tyrosine decarboxylase (TyrDC)": 0.25
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.09090909090909091,
+      "n_groups": 11,
+      "per_group": {
+       "azoreductase": 0.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 0.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "triazine hydrolase": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.23076923076923078,
+      "n_groups": 26,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 0.0,
+       "row-11": 0.0,
+       "row-12": 0.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-23": 0.0,
+       "row-24": 0.0,
+       "row-25": 0.0,
+       "row-26": 0.0,
+       "row-3": 0.0,
+       "row-30": 0.0,
+       "row-4": 0.0,
+       "row-5": 0.0,
+       "row-6": 0.0,
+       "row-7": 0.0,
+       "row-8": 0.0,
+       "row-9": 0.0
+      }
+     },
+     "micro_mean": 0.2413793103448276
+    },
+    "k=3": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.7857142857142857,
+      "lo": 0.39285714285714285,
+      "mean": 0.5862068965517241,
+      "n_clusters": 26
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.5714285714285714,
+      "U-KOPPEL2018": 0.6296296296296297,
+      "U-LOGUIDICE2012": 0.5714285714285714,
+      "U-MAINIREKDAL2019": 0.6296296296296297,
+      "U-MEHTA2023": 0.6071428571428571,
+      "U-MMF2022": 0.5714285714285714,
+      "U-SAITTA2014": 0.5555555555555556,
+      "row-10": 0.5714285714285714,
+      "row-11": 0.5714285714285714,
+      "row-12": 0.5714285714285714,
+      "row-13": 0.6071428571428571,
+      "row-14": 0.6071428571428571,
+      "row-21": 0.5714285714285714,
+      "row-22": 0.5714285714285714,
+      "row-23": 0.6071428571428571,
+      "row-24": 0.6071428571428571,
+      "row-25": 0.6071428571428571,
+      "row-26": 0.6071428571428571,
+      "row-3": 0.5714285714285714,
+      "row-30": 0.6071428571428571,
+      "row-4": 0.5714285714285714,
+      "row-5": 0.5714285714285714,
+      "row-6": 0.5714285714285714,
+      "row-7": 0.5714285714285714,
+      "row-8": 0.5714285714285714,
+      "row-9": 0.5714285714285714
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.52,
+      "beta-glucosidase": 0.6538461538461539,
+      "beta-glucuronidase (GUS)": 0.45454545454545453,
+      "cardiac glycoside reductase (Cgr)": 0.6296296296296297,
+      "dopamine dehydroxylase (Dadh)": 0.6071428571428571,
+      "nitroreductase": 0.4782608695652174,
+      "pyrimidine nucleoside phosphorylase": 0.6071428571428571,
+      "sulfoxide reductase": 0.6296296296296297,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.6071428571428571,
+      "triazine hydrolase": 0.6071428571428571,
+      "tyrosine decarboxylase (TyrDC)": 0.6071428571428571
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.2727272727272727,
+      "n_groups": 11,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "triazine hydrolase": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.6153846153846154,
+      "n_groups": 26,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-23": 0.0,
+       "row-24": 0.0,
+       "row-25": 0.0,
+       "row-26": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0,
+       "row-9": 1.0
+      }
+     },
+     "micro_mean": 0.5862068965517241
+    },
+    "k=5": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.9285714285714286,
+      "lo": 0.5806451612903226,
+      "mean": 0.7586206896551724,
+      "n_clusters": 26
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.75,
+      "U-KOPPEL2018": 0.7407407407407407,
+      "U-LOGUIDICE2012": 0.75,
+      "U-MAINIREKDAL2019": 0.8148148148148148,
+      "U-MEHTA2023": 0.7857142857142857,
+      "U-MMF2022": 0.75,
+      "U-SAITTA2014": 0.7407407407407407,
+      "row-10": 0.75,
+      "row-11": 0.75,
+      "row-12": 0.75,
+      "row-13": 0.7857142857142857,
+      "row-14": 0.7857142857142857,
+      "row-21": 0.75,
+      "row-22": 0.75,
+      "row-23": 0.75,
+      "row-24": 0.75,
+      "row-25": 0.75,
+      "row-26": 0.7857142857142857,
+      "row-3": 0.75,
+      "row-30": 0.7857142857142857,
+      "row-4": 0.75,
+      "row-5": 0.75,
+      "row-6": 0.75,
+      "row-7": 0.75,
+      "row-8": 0.75,
+      "row-9": 0.75
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.72,
+      "beta-glucosidase": 0.7307692307692307,
+      "beta-glucuronidase (GUS)": 0.6818181818181818,
+      "cardiac glycoside reductase (Cgr)": 0.7407407407407407,
+      "dopamine dehydroxylase (Dadh)": 0.7857142857142857,
+      "nitroreductase": 0.6956521739130435,
+      "pyrimidine nucleoside phosphorylase": 0.7857142857142857,
+      "sulfoxide reductase": 0.8148148148148148,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.7857142857142857,
+      "triazine hydrolase": 0.7857142857142857,
+      "tyrosine decarboxylase (TyrDC)": 0.7857142857142857
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.45454545454545453,
+      "n_groups": 11,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 1.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 1.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "triazine hydrolase": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.7692307692307693,
+      "n_groups": 26,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 1.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-23": 1.0,
+       "row-24": 1.0,
+       "row-25": 1.0,
+       "row-26": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0,
+       "row-9": 1.0
+      }
+     },
+     "micro_mean": 0.7586206896551724
+    }
+   },
+   "n_rows": 29
+  },
+  "enzyme_grade_A": {
+   "by_k": {
+    "k=1": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.9,
+      "lo": 0.2,
+      "mean": 0.5555555555555556,
+      "n_clusters": 7
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.5,
+      "U-KOPPEL2018": 0.7142857142857143,
+      "U-LOGUIDICE2012": 0.5,
+      "U-MAINIREKDAL2019": 0.625,
+      "U-MEHTA2023": 0.625,
+      "U-MMF2022": 0.5,
+      "U-SAITTA2014": 0.42857142857142855
+     },
+     "leave_one_family_out": {
+      "beta-glucuronidase (GUS)": 0.0,
+      "cardiac glycoside reductase (Cgr)": 0.7142857142857143,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.625,
+      "tyrosine decarboxylase (TyrDC)": 0.625
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.25,
+      "n_groups": 4,
+      "per_group": {
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.5714285714285714,
+      "n_groups": 7,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0
+      }
+     },
+     "micro_mean": 0.5555555555555556
+    },
+    "k=3": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 1.0,
+      "lo": 0.625,
+      "mean": 0.8888888888888888,
+      "n_clusters": 7
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.875,
+      "U-KOPPEL2018": 0.8571428571428571,
+      "U-LOGUIDICE2012": 0.875,
+      "U-MAINIREKDAL2019": 1.0,
+      "U-MEHTA2023": 0.875,
+      "U-MMF2022": 0.875,
+      "U-SAITTA2014": 0.8571428571428571
+     },
+     "leave_one_family_out": {
+      "beta-glucuronidase (GUS)": 0.75,
+      "cardiac glycoside reductase (Cgr)": 0.8571428571428571,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.875,
+      "tyrosine decarboxylase (TyrDC)": 1.0
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.75,
+      "n_groups": 4,
+      "per_group": {
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 1.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 1.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.8571428571428571,
+      "n_groups": 7,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 1.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 1.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0
+      }
+     },
+     "micro_mean": 0.8888888888888888
+    },
+    "k=5": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 1.0,
+      "lo": 1.0,
+      "mean": 1.0,
+      "n_clusters": 7
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 1.0,
+      "U-KOPPEL2018": 1.0,
+      "U-LOGUIDICE2012": 1.0,
+      "U-MAINIREKDAL2019": 1.0,
+      "U-MEHTA2023": 1.0,
+      "U-MMF2022": 1.0,
+      "U-SAITTA2014": 1.0
+     },
+     "leave_one_family_out": {
+      "beta-glucuronidase (GUS)": 1.0,
+      "cardiac glycoside reductase (Cgr)": 1.0,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 1.0,
+      "tyrosine decarboxylase (TyrDC)": 1.0
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 1.0,
+      "n_groups": 4,
+      "per_group": {
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 1.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 1.0,
+       "tyrosine decarboxylase (TyrDC)": 1.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 1.0,
+      "n_groups": 7,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 1.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 1.0,
+       "U-MEHTA2023": 1.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0
+      }
+     },
+     "micro_mean": 1.0
+    }
+   },
+   "n_rows": 9
+  },
+  "enzyme_grade_A_therapeutic_and_host_effect": {
+   "by_k": {
+    "k=1": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.9,
+      "lo": 0.2,
+      "mean": 0.5555555555555556,
+      "n_clusters": 7
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.5,
+      "U-KOPPEL2018": 0.7142857142857143,
+      "U-LOGUIDICE2012": 0.5,
+      "U-MAINIREKDAL2019": 0.625,
+      "U-MEHTA2023": 0.625,
+      "U-MMF2022": 0.5,
+      "U-SAITTA2014": 0.42857142857142855
+     },
+     "leave_one_family_out": {
+      "beta-glucuronidase (GUS)": 0.0,
+      "cardiac glycoside reductase (Cgr)": 0.7142857142857143,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.625,
+      "tyrosine decarboxylase (TyrDC)": 0.625
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.25,
+      "n_groups": 4,
+      "per_group": {
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.5714285714285714,
+      "n_groups": 7,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0
+      }
+     },
+     "micro_mean": 0.5555555555555556
+    },
+    "k=3": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 1.0,
+      "lo": 0.625,
+      "mean": 0.8888888888888888,
+      "n_clusters": 7
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.875,
+      "U-KOPPEL2018": 0.8571428571428571,
+      "U-LOGUIDICE2012": 0.875,
+      "U-MAINIREKDAL2019": 1.0,
+      "U-MEHTA2023": 0.875,
+      "U-MMF2022": 0.875,
+      "U-SAITTA2014": 0.8571428571428571
+     },
+     "leave_one_family_out": {
+      "beta-glucuronidase (GUS)": 0.75,
+      "cardiac glycoside reductase (Cgr)": 0.8571428571428571,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.875,
+      "tyrosine decarboxylase (TyrDC)": 1.0
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.75,
+      "n_groups": 4,
+      "per_group": {
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 1.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 1.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.8571428571428571,
+      "n_groups": 7,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 1.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 1.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0
+      }
+     },
+     "micro_mean": 0.8888888888888888
+    },
+    "k=5": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 1.0,
+      "lo": 1.0,
+      "mean": 1.0,
+      "n_clusters": 7
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 1.0,
+      "U-KOPPEL2018": 1.0,
+      "U-LOGUIDICE2012": 1.0,
+      "U-MAINIREKDAL2019": 1.0,
+      "U-MEHTA2023": 1.0,
+      "U-MMF2022": 1.0,
+      "U-SAITTA2014": 1.0
+     },
+     "leave_one_family_out": {
+      "beta-glucuronidase (GUS)": 1.0,
+      "cardiac glycoside reductase (Cgr)": 1.0,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 1.0,
+      "tyrosine decarboxylase (TyrDC)": 1.0
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 1.0,
+      "n_groups": 4,
+      "per_group": {
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 1.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 1.0,
+       "tyrosine decarboxylase (TyrDC)": 1.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 1.0,
+      "n_groups": 7,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 1.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 1.0,
+       "U-MEHTA2023": 1.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0
+      }
+     },
+     "micro_mean": 1.0
+    }
+   },
+   "n_rows": 9
+  },
+  "enzyme_grade_BC": {
+   "by_k": {
+    "k=1": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.5,
+      "lo": 0.1,
+      "mean": 0.3,
+      "n_clusters": 20
+     },
+     "leave_one_evidence_unit_out": {
+      "U-MAINIREKDAL2019": 0.3157894736842105,
+      "row-10": 0.2631578947368421,
+      "row-11": 0.2631578947368421,
+      "row-12": 0.2631578947368421,
+      "row-13": 0.3157894736842105,
+      "row-14": 0.3157894736842105,
+      "row-21": 0.3157894736842105,
+      "row-22": 0.3157894736842105,
+      "row-23": 0.3157894736842105,
+      "row-24": 0.3157894736842105,
+      "row-25": 0.3157894736842105,
+      "row-26": 0.3157894736842105,
+      "row-3": 0.3157894736842105,
+      "row-30": 0.3157894736842105,
+      "row-4": 0.3157894736842105,
+      "row-5": 0.3157894736842105,
+      "row-6": 0.3157894736842105,
+      "row-7": 0.2631578947368421,
+      "row-8": 0.2631578947368421,
+      "row-9": 0.2631578947368421
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.375,
+      "beta-glucosidase": 0.35294117647058826,
+      "beta-glucuronidase (GUS)": 0.3333333333333333,
+      "dopamine dehydroxylase (Dadh)": 0.3157894736842105,
+      "nitroreductase": 0.0,
+      "pyrimidine nucleoside phosphorylase": 0.3157894736842105,
+      "sulfoxide reductase": 0.3333333333333333,
+      "triazine hydrolase": 0.3157894736842105
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.125,
+      "n_groups": 8,
+      "per_group": {
+       "azoreductase": 0.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "triazine hydrolase": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.3,
+      "n_groups": 20,
+      "per_group": {
+       "U-MAINIREKDAL2019": 0.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 0.0,
+       "row-22": 0.0,
+       "row-23": 0.0,
+       "row-24": 0.0,
+       "row-25": 0.0,
+       "row-26": 0.0,
+       "row-3": 0.0,
+       "row-30": 0.0,
+       "row-4": 0.0,
+       "row-5": 0.0,
+       "row-6": 0.0,
+       "row-7": 1.0,
+       "row-8": 1.0,
+       "row-9": 1.0
+      }
+     },
+     "micro_mean": 0.3
+    },
+    "k=3": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.85,
+      "lo": 0.45,
+      "mean": 0.65,
+      "n_clusters": 20
+     },
+     "leave_one_evidence_unit_out": {
+      "U-MAINIREKDAL2019": 0.6842105263157895,
+      "row-10": 0.631578947368421,
+      "row-11": 0.631578947368421,
+      "row-12": 0.631578947368421,
+      "row-13": 0.6842105263157895,
+      "row-14": 0.6842105263157895,
+      "row-21": 0.6842105263157895,
+      "row-22": 0.6842105263157895,
+      "row-23": 0.631578947368421,
+      "row-24": 0.631578947368421,
+      "row-25": 0.631578947368421,
+      "row-26": 0.6842105263157895,
+      "row-3": 0.631578947368421,
+      "row-30": 0.6842105263157895,
+      "row-4": 0.631578947368421,
+      "row-5": 0.631578947368421,
+      "row-6": 0.631578947368421,
+      "row-7": 0.631578947368421,
+      "row-8": 0.631578947368421,
+      "row-9": 0.631578947368421
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.5625,
+      "beta-glucosidase": 0.5882352941176471,
+      "beta-glucuronidase (GUS)": 0.7222222222222222,
+      "dopamine dehydroxylase (Dadh)": 0.6842105263157895,
+      "nitroreductase": 0.5,
+      "pyrimidine nucleoside phosphorylase": 0.6842105263157895,
+      "sulfoxide reductase": 0.7222222222222222,
+      "triazine hydrolase": 0.6842105263157895
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.375,
+      "n_groups": 8,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 1.0,
+       "beta-glucuronidase (GUS)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "triazine hydrolase": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.65,
+      "n_groups": 20,
+      "per_group": {
+       "U-MAINIREKDAL2019": 0.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 0.0,
+       "row-22": 0.0,
+       "row-23": 1.0,
+       "row-24": 1.0,
+       "row-25": 1.0,
+       "row-26": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0,
+       "row-9": 1.0
+      }
+     },
+     "micro_mean": 0.65
+    },
+    "k=5": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 1.0,
+      "lo": 0.7,
+      "mean": 0.85,
+      "n_clusters": 20
+     },
+     "leave_one_evidence_unit_out": {
+      "U-MAINIREKDAL2019": 0.8947368421052632,
+      "row-10": 0.8421052631578947,
+      "row-11": 0.8421052631578947,
+      "row-12": 0.8421052631578947,
+      "row-13": 0.8421052631578947,
+      "row-14": 0.8421052631578947,
+      "row-21": 0.8421052631578947,
+      "row-22": 0.8421052631578947,
+      "row-23": 0.8421052631578947,
+      "row-24": 0.8421052631578947,
+      "row-25": 0.8421052631578947,
+      "row-26": 0.8947368421052632,
+      "row-3": 0.8421052631578947,
+      "row-30": 0.8947368421052632,
+      "row-4": 0.8421052631578947,
+      "row-5": 0.8421052631578947,
+      "row-6": 0.8421052631578947,
+      "row-7": 0.8421052631578947,
+      "row-8": 0.8421052631578947,
+      "row-9": 0.8421052631578947
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.8125,
+      "beta-glucosidase": 0.8235294117647058,
+      "beta-glucuronidase (GUS)": 0.8333333333333334,
+      "dopamine dehydroxylase (Dadh)": 0.8947368421052632,
+      "nitroreductase": 0.7857142857142857,
+      "pyrimidine nucleoside phosphorylase": 0.8947368421052632,
+      "sulfoxide reductase": 0.8333333333333334,
+      "triazine hydrolase": 0.8947368421052632
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.625,
+      "n_groups": 8,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 1.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 1.0,
+       "triazine hydrolase": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.85,
+      "n_groups": 20,
+      "per_group": {
+       "U-MAINIREKDAL2019": 0.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 1.0,
+       "row-14": 1.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-23": 1.0,
+       "row-24": 1.0,
+       "row-25": 1.0,
+       "row-26": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0,
+       "row-9": 1.0
+      }
+     },
+     "micro_mean": 0.85
+    }
+   },
+   "n_rows": 20
+  },
+  "host_effect_only": {
+   "by_k": {
+    "k=1": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.43333333333333335,
+      "lo": 0.07407407407407407,
+      "mean": 0.25,
+      "n_clusters": 25
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.2222222222222222,
+      "U-KOPPEL2018": 0.2692307692307692,
+      "U-LOGUIDICE2012": 0.2222222222222222,
+      "U-MAINIREKDAL2019": 0.2692307692307692,
+      "U-MEHTA2023": 0.25925925925925924,
+      "U-MMF2022": 0.2222222222222222,
+      "U-SAITTA2014": 0.19230769230769232,
+      "row-10": 0.25925925925925924,
+      "row-11": 0.25925925925925924,
+      "row-12": 0.25925925925925924,
+      "row-13": 0.25925925925925924,
+      "row-14": 0.25925925925925924,
+      "row-21": 0.2222222222222222,
+      "row-22": 0.2222222222222222,
+      "row-23": 0.25925925925925924,
+      "row-24": 0.25925925925925924,
+      "row-25": 0.25925925925925924,
+      "row-26": 0.25925925925925924,
+      "row-3": 0.25925925925925924,
+      "row-30": 0.25925925925925924,
+      "row-4": 0.25925925925925924,
+      "row-5": 0.25925925925925924,
+      "row-6": 0.25925925925925924,
+      "row-7": 0.25925925925925924,
+      "row-8": 0.25925925925925924
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.2916666666666667,
+      "beta-glucosidase": 0.28,
+      "beta-glucuronidase (GUS)": 0.0,
+      "cardiac glycoside reductase (Cgr)": 0.2692307692307692,
+      "dopamine dehydroxylase (Dadh)": 0.25925925925925924,
+      "nitroreductase": 0.30434782608695654,
+      "pyrimidine nucleoside phosphorylase": 0.25925925925925924,
+      "sulfoxide reductase": 0.2692307692307692,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.25925925925925924,
+      "triazine hydrolase": 0.25925925925925924,
+      "tyrosine decarboxylase (TyrDC)": 0.25925925925925924
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.09090909090909091,
+      "n_groups": 11,
+      "per_group": {
+       "azoreductase": 0.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 0.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "triazine hydrolase": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.24,
+      "n_groups": 25,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 0.0,
+       "row-11": 0.0,
+       "row-12": 0.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-23": 0.0,
+       "row-24": 0.0,
+       "row-25": 0.0,
+       "row-26": 0.0,
+       "row-3": 0.0,
+       "row-30": 0.0,
+       "row-4": 0.0,
+       "row-5": 0.0,
+       "row-6": 0.0,
+       "row-7": 0.0,
+       "row-8": 0.0
+      }
+     },
+     "micro_mean": 0.25
+    },
+    "k=3": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.7777777777777778,
+      "lo": 0.37037037037037035,
+      "mean": 0.5714285714285714,
+      "n_clusters": 25
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.5555555555555556,
+      "U-KOPPEL2018": 0.6153846153846154,
+      "U-LOGUIDICE2012": 0.5555555555555556,
+      "U-MAINIREKDAL2019": 0.6153846153846154,
+      "U-MEHTA2023": 0.5925925925925926,
+      "U-MMF2022": 0.5555555555555556,
+      "U-SAITTA2014": 0.5384615384615384,
+      "row-10": 0.5555555555555556,
+      "row-11": 0.5555555555555556,
+      "row-12": 0.5555555555555556,
+      "row-13": 0.5925925925925926,
+      "row-14": 0.5925925925925926,
+      "row-21": 0.5555555555555556,
+      "row-22": 0.5555555555555556,
+      "row-23": 0.5925925925925926,
+      "row-24": 0.5925925925925926,
+      "row-25": 0.5925925925925926,
+      "row-26": 0.5925925925925926,
+      "row-3": 0.5555555555555556,
+      "row-30": 0.5925925925925926,
+      "row-4": 0.5555555555555556,
+      "row-5": 0.5555555555555556,
+      "row-6": 0.5555555555555556,
+      "row-7": 0.5555555555555556,
+      "row-8": 0.5555555555555556
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.5,
+      "beta-glucosidase": 0.64,
+      "beta-glucuronidase (GUS)": 0.42857142857142855,
+      "cardiac glycoside reductase (Cgr)": 0.6153846153846154,
+      "dopamine dehydroxylase (Dadh)": 0.5925925925925926,
+      "nitroreductase": 0.4782608695652174,
+      "pyrimidine nucleoside phosphorylase": 0.5925925925925926,
+      "sulfoxide reductase": 0.6153846153846154,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.5925925925925926,
+      "triazine hydrolase": 0.5925925925925926,
+      "tyrosine decarboxylase (TyrDC)": 0.5925925925925926
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.2727272727272727,
+      "n_groups": 11,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "triazine hydrolase": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.6,
+      "n_groups": 25,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-23": 0.0,
+       "row-24": 0.0,
+       "row-25": 0.0,
+       "row-26": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0
+      }
+     },
+     "micro_mean": 0.5714285714285714
+    },
+    "k=5": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.9259259259259259,
+      "lo": 0.5555555555555556,
+      "mean": 0.75,
+      "n_clusters": 25
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.7407407407407407,
+      "U-KOPPEL2018": 0.7307692307692307,
+      "U-LOGUIDICE2012": 0.7407407407407407,
+      "U-MAINIREKDAL2019": 0.8076923076923077,
+      "U-MEHTA2023": 0.7777777777777778,
+      "U-MMF2022": 0.7407407407407407,
+      "U-SAITTA2014": 0.7307692307692307,
+      "row-10": 0.7407407407407407,
+      "row-11": 0.7407407407407407,
+      "row-12": 0.7407407407407407,
+      "row-13": 0.7777777777777778,
+      "row-14": 0.7777777777777778,
+      "row-21": 0.7407407407407407,
+      "row-22": 0.7407407407407407,
+      "row-23": 0.7407407407407407,
+      "row-24": 0.7407407407407407,
+      "row-25": 0.7407407407407407,
+      "row-26": 0.7777777777777778,
+      "row-3": 0.7407407407407407,
+      "row-30": 0.7777777777777778,
+      "row-4": 0.7407407407407407,
+      "row-5": 0.7407407407407407,
+      "row-6": 0.7407407407407407,
+      "row-7": 0.7407407407407407,
+      "row-8": 0.7407407407407407
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.7083333333333334,
+      "beta-glucosidase": 0.72,
+      "beta-glucuronidase (GUS)": 0.6666666666666666,
+      "cardiac glycoside reductase (Cgr)": 0.7307692307692307,
+      "dopamine dehydroxylase (Dadh)": 0.7777777777777778,
+      "nitroreductase": 0.6956521739130435,
+      "pyrimidine nucleoside phosphorylase": 0.7777777777777778,
+      "sulfoxide reductase": 0.8076923076923077,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.7777777777777778,
+      "triazine hydrolase": 0.7777777777777778,
+      "tyrosine decarboxylase (TyrDC)": 0.7777777777777778
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.45454545454545453,
+      "n_groups": 11,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 1.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 1.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "triazine hydrolase": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.76,
+      "n_groups": 25,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 1.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-23": 1.0,
+       "row-24": 1.0,
+       "row-25": 1.0,
+       "row-26": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0
+      }
+     },
+     "micro_mean": 0.75
+    }
+   },
+   "n_rows": 28
+  },
+  "therapeutic_and_host_effect": {
+   "by_k": {
+    "k=1": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.48148148148148145,
+      "lo": 0.08695652173913043,
+      "mean": 0.28,
+      "n_clusters": 22
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.25,
+      "U-KOPPEL2018": 0.30434782608695654,
+      "U-LOGUIDICE2012": 0.25,
+      "U-MAINIREKDAL2019": 0.30434782608695654,
+      "U-MEHTA2023": 0.2916666666666667,
+      "U-MMF2022": 0.25,
+      "U-SAITTA2014": 0.21739130434782608,
+      "row-10": 0.2916666666666667,
+      "row-11": 0.2916666666666667,
+      "row-12": 0.2916666666666667,
+      "row-13": 0.2916666666666667,
+      "row-14": 0.2916666666666667,
+      "row-21": 0.25,
+      "row-22": 0.25,
+      "row-25": 0.2916666666666667,
+      "row-3": 0.2916666666666667,
+      "row-30": 0.2916666666666667,
+      "row-4": 0.2916666666666667,
+      "row-5": 0.2916666666666667,
+      "row-6": 0.2916666666666667,
+      "row-7": 0.2916666666666667,
+      "row-8": 0.2916666666666667
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.3333333333333333,
+      "beta-glucosidase": 0.2916666666666667,
+      "beta-glucuronidase (GUS)": 0.0,
+      "cardiac glycoside reductase (Cgr)": 0.30434782608695654,
+      "dopamine dehydroxylase (Dadh)": 0.2916666666666667,
+      "nitroreductase": 0.35,
+      "pyrimidine nucleoside phosphorylase": 0.2916666666666667,
+      "sulfoxide reductase": 0.30434782608695654,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.2916666666666667,
+      "tyrosine decarboxylase (TyrDC)": 0.2916666666666667
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.1,
+      "n_groups": 10,
+      "per_group": {
+       "azoreductase": 0.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 0.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.2727272727272727,
+      "n_groups": 22,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 0.0,
+       "row-11": 0.0,
+       "row-12": 0.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-25": 0.0,
+       "row-3": 0.0,
+       "row-30": 0.0,
+       "row-4": 0.0,
+       "row-5": 0.0,
+       "row-6": 0.0,
+       "row-7": 0.0,
+       "row-8": 0.0
+      }
+     },
+     "micro_mean": 0.28
+    },
+    "k=3": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.8518518518518519,
+      "lo": 0.4230769230769231,
+      "mean": 0.64,
+      "n_clusters": 22
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.625,
+      "U-KOPPEL2018": 0.6956521739130435,
+      "U-LOGUIDICE2012": 0.625,
+      "U-MAINIREKDAL2019": 0.6956521739130435,
+      "U-MEHTA2023": 0.6666666666666666,
+      "U-MMF2022": 0.625,
+      "U-SAITTA2014": 0.6086956521739131,
+      "row-10": 0.625,
+      "row-11": 0.625,
+      "row-12": 0.625,
+      "row-13": 0.6666666666666666,
+      "row-14": 0.6666666666666666,
+      "row-21": 0.625,
+      "row-22": 0.625,
+      "row-25": 0.6666666666666666,
+      "row-3": 0.625,
+      "row-30": 0.6666666666666666,
+      "row-4": 0.625,
+      "row-5": 0.625,
+      "row-6": 0.625,
+      "row-7": 0.625,
+      "row-8": 0.625
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.5714285714285714,
+      "beta-glucosidase": 0.6666666666666666,
+      "beta-glucuronidase (GUS)": 0.5,
+      "cardiac glycoside reductase (Cgr)": 0.6956521739130435,
+      "dopamine dehydroxylase (Dadh)": 0.6666666666666666,
+      "nitroreductase": 0.55,
+      "pyrimidine nucleoside phosphorylase": 0.6666666666666666,
+      "sulfoxide reductase": 0.6956521739130435,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.6666666666666666,
+      "tyrosine decarboxylase (TyrDC)": 0.6666666666666666
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.3,
+      "n_groups": 10,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.6818181818181818,
+      "n_groups": 22,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-25": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0
+      }
+     },
+     "micro_mean": 0.64
+    },
+    "k=5": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.96,
+      "lo": 0.6071428571428571,
+      "mean": 0.8,
+      "n_clusters": 22
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.7916666666666666,
+      "U-KOPPEL2018": 0.782608695652174,
+      "U-LOGUIDICE2012": 0.7916666666666666,
+      "U-MAINIREKDAL2019": 0.8695652173913043,
+      "U-MEHTA2023": 0.8333333333333334,
+      "U-MMF2022": 0.7916666666666666,
+      "U-SAITTA2014": 0.782608695652174,
+      "row-10": 0.7916666666666666,
+      "row-11": 0.7916666666666666,
+      "row-12": 0.7916666666666666,
+      "row-13": 0.7916666666666666,
+      "row-14": 0.7916666666666666,
+      "row-21": 0.7916666666666666,
+      "row-22": 0.7916666666666666,
+      "row-25": 0.8333333333333334,
+      "row-3": 0.7916666666666666,
+      "row-30": 0.8333333333333334,
+      "row-4": 0.7916666666666666,
+      "row-5": 0.7916666666666666,
+      "row-6": 0.7916666666666666,
+      "row-7": 0.7916666666666666,
+      "row-8": 0.7916666666666666
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.7619047619047619,
+      "beta-glucosidase": 0.8333333333333334,
+      "beta-glucuronidase (GUS)": 0.7222222222222222,
+      "cardiac glycoside reductase (Cgr)": 0.782608695652174,
+      "dopamine dehydroxylase (Dadh)": 0.8333333333333334,
+      "nitroreductase": 0.75,
+      "pyrimidine nucleoside phosphorylase": 0.8333333333333334,
+      "sulfoxide reductase": 0.782608695652174,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.8333333333333334,
+      "tyrosine decarboxylase (TyrDC)": 0.8333333333333334
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.5,
+      "n_groups": 10,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 1.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 1.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.8181818181818182,
+      "n_groups": 22,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 1.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 1.0,
+       "row-14": 1.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-25": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0
+      }
+     },
+     "micro_mean": 0.8
+    }
+   },
+   "n_rows": 25
+  },
+  "therapeutic_only": {
+   "by_k": {
+    "k=1": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.4642857142857143,
+      "lo": 0.08333333333333333,
+      "mean": 0.2692307692307692,
+      "n_clusters": 23
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.24,
+      "U-KOPPEL2018": 0.2916666666666667,
+      "U-LOGUIDICE2012": 0.24,
+      "U-MAINIREKDAL2019": 0.2916666666666667,
+      "U-MEHTA2023": 0.28,
+      "U-MMF2022": 0.24,
+      "U-SAITTA2014": 0.20833333333333334,
+      "row-10": 0.28,
+      "row-11": 0.28,
+      "row-12": 0.28,
+      "row-13": 0.28,
+      "row-14": 0.28,
+      "row-21": 0.24,
+      "row-22": 0.24,
+      "row-25": 0.28,
+      "row-3": 0.28,
+      "row-30": 0.28,
+      "row-4": 0.28,
+      "row-5": 0.28,
+      "row-6": 0.28,
+      "row-7": 0.28,
+      "row-8": 0.28,
+      "row-9": 0.28
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.3181818181818182,
+      "beta-glucosidase": 0.28,
+      "beta-glucuronidase (GUS)": 0.0,
+      "cardiac glycoside reductase (Cgr)": 0.2916666666666667,
+      "dopamine dehydroxylase (Dadh)": 0.28,
+      "nitroreductase": 0.35,
+      "pyrimidine nucleoside phosphorylase": 0.28,
+      "sulfoxide reductase": 0.2916666666666667,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.28,
+      "tyrosine decarboxylase (TyrDC)": 0.28
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.1,
+      "n_groups": 10,
+      "per_group": {
+       "azoreductase": 0.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 0.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.2608695652173913,
+      "n_groups": 23,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 0.0,
+       "row-11": 0.0,
+       "row-12": 0.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-25": 0.0,
+       "row-3": 0.0,
+       "row-30": 0.0,
+       "row-4": 0.0,
+       "row-5": 0.0,
+       "row-6": 0.0,
+       "row-7": 0.0,
+       "row-8": 0.0,
+       "row-9": 0.0
+      }
+     },
+     "micro_mean": 0.2692307692307692
+    },
+    "k=3": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.8695652173913043,
+      "lo": 0.4444444444444444,
+      "mean": 0.6538461538461539,
+      "n_clusters": 23
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.64,
+      "U-KOPPEL2018": 0.7083333333333334,
+      "U-LOGUIDICE2012": 0.64,
+      "U-MAINIREKDAL2019": 0.7083333333333334,
+      "U-MEHTA2023": 0.68,
+      "U-MMF2022": 0.64,
+      "U-SAITTA2014": 0.625,
+      "row-10": 0.64,
+      "row-11": 0.64,
+      "row-12": 0.64,
+      "row-13": 0.68,
+      "row-14": 0.68,
+      "row-21": 0.64,
+      "row-22": 0.64,
+      "row-25": 0.68,
+      "row-3": 0.64,
+      "row-30": 0.68,
+      "row-4": 0.64,
+      "row-5": 0.64,
+      "row-6": 0.64,
+      "row-7": 0.64,
+      "row-8": 0.64,
+      "row-9": 0.64
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.5909090909090909,
+      "beta-glucosidase": 0.68,
+      "beta-glucuronidase (GUS)": 0.5263157894736842,
+      "cardiac glycoside reductase (Cgr)": 0.7083333333333334,
+      "dopamine dehydroxylase (Dadh)": 0.68,
+      "nitroreductase": 0.55,
+      "pyrimidine nucleoside phosphorylase": 0.68,
+      "sulfoxide reductase": 0.7083333333333334,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.68,
+      "tyrosine decarboxylase (TyrDC)": 0.68
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.3,
+      "n_groups": 10,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 0.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 0.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.6956521739130435,
+      "n_groups": 23,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 0.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 0.0,
+       "row-14": 0.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-25": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0,
+       "row-9": 1.0
+      }
+     },
+     "micro_mean": 0.6538461538461539
+    },
+    "k=5": {
+     "cluster_bootstrap_by_evidence_unit": {
+      "hi": 0.9615384615384616,
+      "lo": 0.625,
+      "mean": 0.8076923076923077,
+      "n_clusters": 23
+     },
+     "leave_one_evidence_unit_out": {
+      "U-GUS-STRUCTURAL": 0.8,
+      "U-KOPPEL2018": 0.7916666666666666,
+      "U-LOGUIDICE2012": 0.8,
+      "U-MAINIREKDAL2019": 0.875,
+      "U-MEHTA2023": 0.84,
+      "U-MMF2022": 0.8,
+      "U-SAITTA2014": 0.7916666666666666,
+      "row-10": 0.8,
+      "row-11": 0.8,
+      "row-12": 0.8,
+      "row-13": 0.8,
+      "row-14": 0.8,
+      "row-21": 0.8,
+      "row-22": 0.8,
+      "row-25": 0.84,
+      "row-3": 0.8,
+      "row-30": 0.84,
+      "row-4": 0.8,
+      "row-5": 0.8,
+      "row-6": 0.8,
+      "row-7": 0.8,
+      "row-8": 0.8,
+      "row-9": 0.8
+     },
+     "leave_one_family_out": {
+      "azoreductase": 0.7727272727272727,
+      "beta-glucosidase": 0.84,
+      "beta-glucuronidase (GUS)": 0.7368421052631579,
+      "cardiac glycoside reductase (Cgr)": 0.7916666666666666,
+      "dopamine dehydroxylase (Dadh)": 0.84,
+      "nitroreductase": 0.75,
+      "pyrimidine nucleoside phosphorylase": 0.84,
+      "sulfoxide reductase": 0.7916666666666666,
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.84,
+      "tyrosine decarboxylase (TyrDC)": 0.84
+     },
+     "macro_by_enzyme_family": {
+      "macro_mean": 0.5,
+      "n_groups": 10,
+      "per_group": {
+       "azoreductase": 1.0,
+       "beta-glucosidase": 0.0,
+       "beta-glucuronidase (GUS)": 1.0,
+       "cardiac glycoside reductase (Cgr)": 1.0,
+       "dopamine dehydroxylase (Dadh)": 0.0,
+       "nitroreductase": 1.0,
+       "pyrimidine nucleoside phosphorylase": 0.0,
+       "sulfoxide reductase": 1.0,
+       "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": 0.0,
+       "tyrosine decarboxylase (TyrDC)": 0.0
+      }
+     },
+     "macro_by_evidence_unit": {
+      "macro_mean": 0.8260869565217391,
+      "n_groups": 23,
+      "per_group": {
+       "U-GUS-STRUCTURAL": 1.0,
+       "U-KOPPEL2018": 1.0,
+       "U-LOGUIDICE2012": 1.0,
+       "U-MAINIREKDAL2019": 0.0,
+       "U-MEHTA2023": 0.0,
+       "U-MMF2022": 1.0,
+       "U-SAITTA2014": 1.0,
+       "row-10": 1.0,
+       "row-11": 1.0,
+       "row-12": 1.0,
+       "row-13": 1.0,
+       "row-14": 1.0,
+       "row-21": 1.0,
+       "row-22": 1.0,
+       "row-25": 0.0,
+       "row-3": 1.0,
+       "row-30": 0.0,
+       "row-4": 1.0,
+       "row-5": 1.0,
+       "row-6": 1.0,
+       "row-7": 1.0,
+       "row-8": 1.0,
+       "row-9": 1.0
+      }
+     },
+     "micro_mean": 0.8076923076923077
+    }
+   },
+   "n_rows": 26
+  }
+ },
+ "note": "The values scored here are the CONSTANT RANKER's, not a model's. The point is to show how much the headline figure moves when a single source or family is removed."
+}

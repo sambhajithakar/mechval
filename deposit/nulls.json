@@ -1,0 +1,1176 @@
+{
+ "by_stratum": {
+  "all_scoreable": {
+   "by_k": {
+    "k=1": {
+     "constant_ranker_in_sample": 0.2413793103448276,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.2413793103448276,
+     "permutation_null_constant_ranker": {
+      "mean": 0.2413793103448276,
+      "p2.5": 0.2413793103448276,
+      "p97.5": 0.2413793103448276
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.1,
+      "100": 0.01,
+      "1000": 0.001,
+      "10000": 0.0001,
+      "100000": 1e-05,
+      "1000000": 1e-06,
+      "30": 0.03333333333333333,
+      "300": 0.0033333333333333335
+     }
+    },
+    "k=10": {
+     "constant_ranker_in_sample": 0.9655172413793104,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "cardiac glycoside reductase (Cgr)",
+      "sulfoxide reductase",
+      "dopamine dehydroxylase (Dadh)",
+      "pyrimidine nucleoside phosphorylase",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "triazine hydrolase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.8275862068965517,
+     "permutation_null_constant_ranker": {
+      "mean": 0.9655172413793104,
+      "p2.5": 0.9655172413793104,
+      "p97.5": 0.9655172413793104
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 1.0,
+      "100": 0.1,
+      "1000": 0.01,
+      "10000": 0.001,
+      "100000": 0.0001,
+      "1000000": 1e-05,
+      "30": 0.3333333333333333,
+      "300": 0.03333333333333333
+     }
+    },
+    "k=2": {
+     "constant_ranker_in_sample": 0.4482758620689655,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.4482758620689655,
+     "permutation_null_constant_ranker": {
+      "mean": 0.4482758620689655,
+      "p2.5": 0.4482758620689655,
+      "p97.5": 0.4482758620689655
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.2,
+      "100": 0.02,
+      "1000": 0.002,
+      "10000": 0.0002,
+      "100000": 2e-05,
+      "1000000": 2e-06,
+      "30": 0.06666666666666667,
+      "300": 0.006666666666666667
+     }
+    },
+    "k=3": {
+     "constant_ranker_in_sample": 0.5862068965517241,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.5862068965517241,
+     "permutation_null_constant_ranker": {
+      "mean": 0.5862068965517241,
+      "p2.5": 0.5862068965517241,
+      "p97.5": 0.5862068965517241
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.3,
+      "100": 0.03,
+      "1000": 0.003,
+      "10000": 0.0003,
+      "100000": 3e-05,
+      "1000000": 3e-06,
+      "30": 0.1,
+      "300": 0.01
+     }
+    },
+    "k=4": {
+     "constant_ranker_in_sample": 0.6896551724137931,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.6896551724137931,
+     "permutation_null_constant_ranker": {
+      "mean": 0.6896551724137931,
+      "p2.5": 0.6896551724137931,
+      "p97.5": 0.6896551724137931
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.4,
+      "100": 0.04,
+      "1000": 0.004,
+      "10000": 0.0004,
+      "100000": 4e-05,
+      "1000000": 4e-06,
+      "30": 0.13333333333333333,
+      "300": 0.013333333333333334
+     }
+    },
+    "k=5": {
+     "constant_ranker_in_sample": 0.7586206896551724,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "cardiac glycoside reductase (Cgr)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.6896551724137931,
+     "permutation_null_constant_ranker": {
+      "mean": 0.7586206896551724,
+      "p2.5": 0.7586206896551724,
+      "p97.5": 0.7586206896551724
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.5,
+      "100": 0.05,
+      "1000": 0.005,
+      "10000": 0.0005,
+      "100000": 5e-05,
+      "1000000": 5e-06,
+      "30": 0.16666666666666666,
+      "300": 0.016666666666666666
+     }
+    }
+   },
+   "constant_ranker_ranking": [
+    "beta-glucuronidase (GUS)",
+    "nitroreductase",
+    "azoreductase",
+    "beta-glucosidase",
+    "cardiac glycoside reductase (Cgr)",
+    "sulfoxide reductase",
+    "dopamine dehydroxylase (Dadh)",
+    "pyrimidine nucleoside phosphorylase",
+    "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+    "triazine hydrolase",
+    "tyrosine decarboxylase (TyrDC)"
+   ],
+   "n_distinct_families": 11,
+   "n_rows": 29,
+   "permutation_note": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+   "saturates_at_k": 11
+  },
+  "enzyme_grade_A": {
+   "by_k": {
+    "k=1": {
+     "constant_ranker_in_sample": 0.5555555555555556,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.5555555555555556,
+     "permutation_null_constant_ranker": {
+      "mean": 0.5555555555555556,
+      "p2.5": 0.5555555555555556,
+      "p97.5": 0.5555555555555556
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.1,
+      "100": 0.01,
+      "1000": 0.001,
+      "10000": 0.0001,
+      "100000": 1e-05,
+      "1000000": 1e-06,
+      "30": 0.03333333333333333,
+      "300": 0.0033333333333333335
+     }
+    },
+    "k=10": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 1.0,
+      "100": 0.1,
+      "1000": 0.01,
+      "10000": 0.001,
+      "100000": 0.0001,
+      "1000000": 1e-05,
+      "30": 0.3333333333333333,
+      "300": 0.03333333333333333
+     }
+    },
+    "k=2": {
+     "constant_ranker_in_sample": 0.7777777777777778,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 0.7777777777777778,
+      "p2.5": 0.7777777777777778,
+      "p97.5": 0.7777777777777778
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.2,
+      "100": 0.02,
+      "1000": 0.002,
+      "10000": 0.0002,
+      "100000": 2e-05,
+      "1000000": 2e-06,
+      "30": 0.06666666666666667,
+      "300": 0.006666666666666667
+     }
+    },
+    "k=3": {
+     "constant_ranker_in_sample": 0.8888888888888888,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 0.8888888888888888,
+      "p2.5": 0.8888888888888888,
+      "p97.5": 0.8888888888888888
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.3,
+      "100": 0.03,
+      "1000": 0.003,
+      "10000": 0.0003,
+      "100000": 3e-05,
+      "1000000": 3e-06,
+      "30": 0.1,
+      "300": 0.01
+     }
+    },
+    "k=4": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.4,
+      "100": 0.04,
+      "1000": 0.004,
+      "10000": 0.0004,
+      "100000": 4e-05,
+      "1000000": 4e-06,
+      "30": 0.13333333333333333,
+      "300": 0.013333333333333334
+     }
+    },
+    "k=5": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.5,
+      "100": 0.05,
+      "1000": 0.005,
+      "10000": 0.0005,
+      "100000": 5e-05,
+      "1000000": 5e-06,
+      "30": 0.16666666666666666,
+      "300": 0.016666666666666666
+     }
+    }
+   },
+   "constant_ranker_ranking": [
+    "beta-glucuronidase (GUS)",
+    "cardiac glycoside reductase (Cgr)",
+    "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+    "tyrosine decarboxylase (TyrDC)"
+   ],
+   "n_distinct_families": 4,
+   "n_rows": 9,
+   "permutation_note": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+   "saturates_at_k": 4
+  },
+  "enzyme_grade_A_therapeutic_and_host_effect": {
+   "by_k": {
+    "k=1": {
+     "constant_ranker_in_sample": 0.5555555555555556,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.5555555555555556,
+     "permutation_null_constant_ranker": {
+      "mean": 0.5555555555555556,
+      "p2.5": 0.5555555555555556,
+      "p97.5": 0.5555555555555556
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.1,
+      "100": 0.01,
+      "1000": 0.001,
+      "10000": 0.0001,
+      "100000": 1e-05,
+      "1000000": 1e-06,
+      "30": 0.03333333333333333,
+      "300": 0.0033333333333333335
+     }
+    },
+    "k=10": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 1.0,
+      "100": 0.1,
+      "1000": 0.01,
+      "10000": 0.001,
+      "100000": 0.0001,
+      "1000000": 1e-05,
+      "30": 0.3333333333333333,
+      "300": 0.03333333333333333
+     }
+    },
+    "k=2": {
+     "constant_ranker_in_sample": 0.7777777777777778,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 0.7777777777777778,
+      "p2.5": 0.7777777777777778,
+      "p97.5": 0.7777777777777778
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.2,
+      "100": 0.02,
+      "1000": 0.002,
+      "10000": 0.0002,
+      "100000": 2e-05,
+      "1000000": 2e-06,
+      "30": 0.06666666666666667,
+      "300": 0.006666666666666667
+     }
+    },
+    "k=3": {
+     "constant_ranker_in_sample": 0.8888888888888888,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 0.8888888888888888,
+      "p2.5": 0.8888888888888888,
+      "p97.5": 0.8888888888888888
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.3,
+      "100": 0.03,
+      "1000": 0.003,
+      "10000": 0.0003,
+      "100000": 3e-05,
+      "1000000": 3e-06,
+      "30": 0.1,
+      "300": 0.01
+     }
+    },
+    "k=4": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.4,
+      "100": 0.04,
+      "1000": 0.004,
+      "10000": 0.0004,
+      "100000": 4e-05,
+      "1000000": 4e-06,
+      "30": 0.13333333333333333,
+      "300": 0.013333333333333334
+     }
+    },
+    "k=5": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "cardiac glycoside reductase (Cgr)",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.7777777777777778,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.5,
+      "100": 0.05,
+      "1000": 0.005,
+      "10000": 0.0005,
+      "100000": 5e-05,
+      "1000000": 5e-06,
+      "30": 0.16666666666666666,
+      "300": 0.016666666666666666
+     }
+    }
+   },
+   "constant_ranker_ranking": [
+    "beta-glucuronidase (GUS)",
+    "cardiac glycoside reductase (Cgr)",
+    "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+    "tyrosine decarboxylase (TyrDC)"
+   ],
+   "n_distinct_families": 4,
+   "n_rows": 9,
+   "permutation_note": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+   "saturates_at_k": 4
+  },
+  "enzyme_grade_BC": {
+   "by_k": {
+    "k=1": {
+     "constant_ranker_in_sample": 0.3,
+     "constant_ranker_in_sample_emits": [
+      "nitroreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.3,
+     "permutation_null_constant_ranker": {
+      "mean": 0.3,
+      "p2.5": 0.3,
+      "p97.5": 0.3
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.1,
+      "100": 0.01,
+      "1000": 0.001,
+      "10000": 0.0001,
+      "100000": 1e-05,
+      "1000000": 1e-06,
+      "30": 0.03333333333333333,
+      "300": 0.0033333333333333335
+     }
+    },
+    "k=10": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "beta-glucuronidase (GUS)",
+      "sulfoxide reductase",
+      "dopamine dehydroxylase (Dadh)",
+      "pyrimidine nucleoside phosphorylase",
+      "triazine hydrolase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.85,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 1.0,
+      "100": 0.1,
+      "1000": 0.01,
+      "10000": 0.001,
+      "100000": 0.0001,
+      "1000000": 1e-05,
+      "30": 0.3333333333333333,
+      "300": 0.03333333333333333
+     }
+    },
+    "k=2": {
+     "constant_ranker_in_sample": 0.5,
+     "constant_ranker_in_sample_emits": [
+      "nitroreductase",
+      "azoreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.5,
+     "permutation_null_constant_ranker": {
+      "mean": 0.5,
+      "p2.5": 0.5,
+      "p97.5": 0.5
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.2,
+      "100": 0.02,
+      "1000": 0.002,
+      "10000": 0.0002,
+      "100000": 2e-05,
+      "1000000": 2e-06,
+      "30": 0.06666666666666667,
+      "300": 0.006666666666666667
+     }
+    },
+    "k=3": {
+     "constant_ranker_in_sample": 0.65,
+     "constant_ranker_in_sample_emits": [
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.65,
+     "permutation_null_constant_ranker": {
+      "mean": 0.65,
+      "p2.5": 0.65,
+      "p97.5": 0.65
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.3,
+      "100": 0.03,
+      "1000": 0.003,
+      "10000": 0.0003,
+      "100000": 3e-05,
+      "1000000": 3e-06,
+      "30": 0.1,
+      "300": 0.01
+     }
+    },
+    "k=4": {
+     "constant_ranker_in_sample": 0.75,
+     "constant_ranker_in_sample_emits": [
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "beta-glucuronidase (GUS)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.65,
+     "permutation_null_constant_ranker": {
+      "mean": 0.75,
+      "p2.5": 0.75,
+      "p97.5": 0.75
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.4,
+      "100": 0.04,
+      "1000": 0.004,
+      "10000": 0.0004,
+      "100000": 4e-05,
+      "1000000": 4e-06,
+      "30": 0.13333333333333333,
+      "300": 0.013333333333333334
+     }
+    },
+    "k=5": {
+     "constant_ranker_in_sample": 0.85,
+     "constant_ranker_in_sample_emits": [
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "beta-glucuronidase (GUS)",
+      "sulfoxide reductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.75,
+     "permutation_null_constant_ranker": {
+      "mean": 0.85,
+      "p2.5": 0.85,
+      "p97.5": 0.85
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.5,
+      "100": 0.05,
+      "1000": 0.005,
+      "10000": 0.0005,
+      "100000": 5e-05,
+      "1000000": 5e-06,
+      "30": 0.16666666666666666,
+      "300": 0.016666666666666666
+     }
+    }
+   },
+   "constant_ranker_ranking": [
+    "nitroreductase",
+    "azoreductase",
+    "beta-glucosidase",
+    "beta-glucuronidase (GUS)",
+    "sulfoxide reductase",
+    "dopamine dehydroxylase (Dadh)",
+    "pyrimidine nucleoside phosphorylase",
+    "triazine hydrolase"
+   ],
+   "n_distinct_families": 8,
+   "n_rows": 20,
+   "permutation_note": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+   "saturates_at_k": 8
+  },
+  "host_effect_only": {
+   "by_k": {
+    "k=1": {
+     "constant_ranker_in_sample": 0.25,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.25,
+     "permutation_null_constant_ranker": {
+      "mean": 0.25,
+      "p2.5": 0.25,
+      "p97.5": 0.25
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.1,
+      "100": 0.01,
+      "1000": 0.001,
+      "10000": 0.0001,
+      "100000": 1e-05,
+      "1000000": 1e-06,
+      "30": 0.03333333333333333,
+      "300": 0.0033333333333333335
+     }
+    },
+    "k=10": {
+     "constant_ranker_in_sample": 0.9642857142857143,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "cardiac glycoside reductase (Cgr)",
+      "sulfoxide reductase",
+      "dopamine dehydroxylase (Dadh)",
+      "pyrimidine nucleoside phosphorylase",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "triazine hydrolase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.8214285714285714,
+     "permutation_null_constant_ranker": {
+      "mean": 0.9642857142857143,
+      "p2.5": 0.9642857142857143,
+      "p97.5": 0.9642857142857143
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 1.0,
+      "100": 0.1,
+      "1000": 0.01,
+      "10000": 0.001,
+      "100000": 0.0001,
+      "1000000": 1e-05,
+      "30": 0.3333333333333333,
+      "300": 0.03333333333333333
+     }
+    },
+    "k=2": {
+     "constant_ranker_in_sample": 0.42857142857142855,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.25,
+     "permutation_null_constant_ranker": {
+      "mean": 0.42857142857142855,
+      "p2.5": 0.42857142857142855,
+      "p97.5": 0.42857142857142855
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.2,
+      "100": 0.02,
+      "1000": 0.002,
+      "10000": 0.0002,
+      "100000": 2e-05,
+      "1000000": 2e-06,
+      "30": 0.06666666666666667,
+      "300": 0.006666666666666667
+     }
+    },
+    "k=3": {
+     "constant_ranker_in_sample": 0.5714285714285714,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.5714285714285714,
+     "permutation_null_constant_ranker": {
+      "mean": 0.5714285714285714,
+      "p2.5": 0.5714285714285714,
+      "p97.5": 0.5714285714285714
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.3,
+      "100": 0.03,
+      "1000": 0.003,
+      "10000": 0.0003,
+      "100000": 3e-05,
+      "1000000": 3e-06,
+      "30": 0.1,
+      "300": 0.01
+     }
+    },
+    "k=4": {
+     "constant_ranker_in_sample": 0.6785714285714286,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.6785714285714286,
+     "permutation_null_constant_ranker": {
+      "mean": 0.6785714285714286,
+      "p2.5": 0.6785714285714286,
+      "p97.5": 0.6785714285714286
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.4,
+      "100": 0.04,
+      "1000": 0.004,
+      "10000": 0.0004,
+      "100000": 4e-05,
+      "1000000": 4e-06,
+      "30": 0.13333333333333333,
+      "300": 0.013333333333333334
+     }
+    },
+    "k=5": {
+     "constant_ranker_in_sample": 0.75,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "cardiac glycoside reductase (Cgr)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.6785714285714286,
+     "permutation_null_constant_ranker": {
+      "mean": 0.75,
+      "p2.5": 0.75,
+      "p97.5": 0.75
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.5,
+      "100": 0.05,
+      "1000": 0.005,
+      "10000": 0.0005,
+      "100000": 5e-05,
+      "1000000": 5e-06,
+      "30": 0.16666666666666666,
+      "300": 0.016666666666666666
+     }
+    }
+   },
+   "constant_ranker_ranking": [
+    "beta-glucuronidase (GUS)",
+    "nitroreductase",
+    "azoreductase",
+    "beta-glucosidase",
+    "cardiac glycoside reductase (Cgr)",
+    "sulfoxide reductase",
+    "dopamine dehydroxylase (Dadh)",
+    "pyrimidine nucleoside phosphorylase",
+    "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+    "triazine hydrolase",
+    "tyrosine decarboxylase (TyrDC)"
+   ],
+   "n_distinct_families": 11,
+   "n_rows": 28,
+   "permutation_note": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+   "saturates_at_k": 11
+  },
+  "therapeutic_and_host_effect": {
+   "by_k": {
+    "k=1": {
+     "constant_ranker_in_sample": 0.28,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.28,
+     "permutation_null_constant_ranker": {
+      "mean": 0.28,
+      "p2.5": 0.28,
+      "p97.5": 0.28
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.1,
+      "100": 0.01,
+      "1000": 0.001,
+      "10000": 0.0001,
+      "100000": 1e-05,
+      "1000000": 1e-06,
+      "30": 0.03333333333333333,
+      "300": 0.0033333333333333335
+     }
+    },
+    "k=10": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "cardiac glycoside reductase (Cgr)",
+      "sulfoxide reductase",
+      "beta-glucosidase",
+      "dopamine dehydroxylase (Dadh)",
+      "pyrimidine nucleoside phosphorylase",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.8,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 1.0,
+      "100": 0.1,
+      "1000": 0.01,
+      "10000": 0.001,
+      "100000": 0.0001,
+      "1000000": 1e-05,
+      "30": 0.3333333333333333,
+      "300": 0.03333333333333333
+     }
+    },
+    "k=2": {
+     "constant_ranker_in_sample": 0.48,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.28,
+     "permutation_null_constant_ranker": {
+      "mean": 0.48,
+      "p2.5": 0.48,
+      "p97.5": 0.48
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.2,
+      "100": 0.02,
+      "1000": 0.002,
+      "10000": 0.0002,
+      "100000": 2e-05,
+      "1000000": 2e-06,
+      "30": 0.06666666666666667,
+      "300": 0.006666666666666667
+     }
+    },
+    "k=3": {
+     "constant_ranker_in_sample": 0.64,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.64,
+     "permutation_null_constant_ranker": {
+      "mean": 0.64,
+      "p2.5": 0.64,
+      "p97.5": 0.64
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.3,
+      "100": 0.03,
+      "1000": 0.003,
+      "10000": 0.0003,
+      "100000": 3e-05,
+      "1000000": 3e-06,
+      "30": 0.1,
+      "300": 0.01
+     }
+    },
+    "k=4": {
+     "constant_ranker_in_sample": 0.72,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "cardiac glycoside reductase (Cgr)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.64,
+     "permutation_null_constant_ranker": {
+      "mean": 0.72,
+      "p2.5": 0.72,
+      "p97.5": 0.72
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.4,
+      "100": 0.04,
+      "1000": 0.004,
+      "10000": 0.0004,
+      "100000": 4e-05,
+      "1000000": 4e-06,
+      "30": 0.13333333333333333,
+      "300": 0.013333333333333334
+     }
+    },
+    "k=5": {
+     "constant_ranker_in_sample": 0.8,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "cardiac glycoside reductase (Cgr)",
+      "sulfoxide reductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.64,
+     "permutation_null_constant_ranker": {
+      "mean": 0.8,
+      "p2.5": 0.8,
+      "p97.5": 0.8
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.5,
+      "100": 0.05,
+      "1000": 0.005,
+      "10000": 0.0005,
+      "100000": 5e-05,
+      "1000000": 5e-06,
+      "30": 0.16666666666666666,
+      "300": 0.016666666666666666
+     }
+    }
+   },
+   "constant_ranker_ranking": [
+    "beta-glucuronidase (GUS)",
+    "nitroreductase",
+    "azoreductase",
+    "cardiac glycoside reductase (Cgr)",
+    "sulfoxide reductase",
+    "beta-glucosidase",
+    "dopamine dehydroxylase (Dadh)",
+    "pyrimidine nucleoside phosphorylase",
+    "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+    "tyrosine decarboxylase (TyrDC)"
+   ],
+   "n_distinct_families": 10,
+   "n_rows": 25,
+   "permutation_note": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+   "saturates_at_k": 10
+  },
+  "therapeutic_only": {
+   "by_k": {
+    "k=1": {
+     "constant_ranker_in_sample": 0.2692307692307692,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.2692307692307692,
+     "permutation_null_constant_ranker": {
+      "mean": 0.2692307692307692,
+      "p2.5": 0.2692307692307692,
+      "p97.5": 0.2692307692307692
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.1,
+      "100": 0.01,
+      "1000": 0.001,
+      "10000": 0.0001,
+      "100000": 1e-05,
+      "1000000": 1e-06,
+      "30": 0.03333333333333333,
+      "300": 0.0033333333333333335
+     }
+    },
+    "k=10": {
+     "constant_ranker_in_sample": 1.0,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "cardiac glycoside reductase (Cgr)",
+      "sulfoxide reductase",
+      "beta-glucosidase",
+      "dopamine dehydroxylase (Dadh)",
+      "pyrimidine nucleoside phosphorylase",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.8076923076923077,
+     "permutation_null_constant_ranker": {
+      "mean": 1.0,
+      "p2.5": 1.0,
+      "p97.5": 1.0
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 1.0,
+      "100": 0.1,
+      "1000": 0.01,
+      "10000": 0.001,
+      "100000": 0.0001,
+      "1000000": 1e-05,
+      "30": 0.3333333333333333,
+      "300": 0.03333333333333333
+     }
+    },
+    "k=2": {
+     "constant_ranker_in_sample": 0.5,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.5,
+     "permutation_null_constant_ranker": {
+      "mean": 0.5,
+      "p2.5": 0.5,
+      "p97.5": 0.5
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.2,
+      "100": 0.02,
+      "1000": 0.002,
+      "10000": 0.0002,
+      "100000": 2e-05,
+      "1000000": 2e-06,
+      "30": 0.06666666666666667,
+      "300": 0.006666666666666667
+     }
+    },
+    "k=3": {
+     "constant_ranker_in_sample": 0.6538461538461539,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.6538461538461539,
+     "permutation_null_constant_ranker": {
+      "mean": 0.6538461538461539,
+      "p2.5": 0.6538461538461539,
+      "p97.5": 0.6538461538461539
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.3,
+      "100": 0.03,
+      "1000": 0.003,
+      "10000": 0.0003,
+      "100000": 3e-05,
+      "1000000": 3e-06,
+      "30": 0.1,
+      "300": 0.01
+     }
+    },
+    "k=4": {
+     "constant_ranker_in_sample": 0.7307692307692307,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "cardiac glycoside reductase (Cgr)"
+     ],
+     "constant_ranker_leave_one_row_out": 0.6538461538461539,
+     "permutation_null_constant_ranker": {
+      "mean": 0.7307692307692307,
+      "p2.5": 0.7307692307692307,
+      "p97.5": 0.7307692307692307
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.4,
+      "100": 0.04,
+      "1000": 0.004,
+      "10000": 0.0004,
+      "100000": 4e-05,
+      "1000000": 4e-06,
+      "30": 0.13333333333333333,
+      "300": 0.013333333333333334
+     }
+    },
+    "k=5": {
+     "constant_ranker_in_sample": 0.8076923076923077,
+     "constant_ranker_in_sample_emits": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "cardiac glycoside reductase (Cgr)",
+      "sulfoxide reductase"
+     ],
+     "constant_ranker_leave_one_row_out": 0.6538461538461539,
+     "permutation_null_constant_ranker": {
+      "mean": 0.8076923076923077,
+      "p2.5": 0.8076923076923077,
+      "p97.5": 0.8076923076923077
+     },
+     "uniform_null_by_n_candidates": {
+      "10": 0.5,
+      "100": 0.05,
+      "1000": 0.005,
+      "10000": 0.0005,
+      "100000": 5e-05,
+      "1000000": 5e-06,
+      "30": 0.16666666666666666,
+      "300": 0.016666666666666666
+     }
+    }
+   },
+   "constant_ranker_ranking": [
+    "beta-glucuronidase (GUS)",
+    "nitroreductase",
+    "azoreductase",
+    "cardiac glycoside reductase (Cgr)",
+    "sulfoxide reductase",
+    "beta-glucosidase",
+    "dopamine dehydroxylase (Dadh)",
+    "pyrimidine nucleoside phosphorylase",
+    "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+    "tyrosine decarboxylase (TyrDC)"
+   ],
+   "n_distinct_families": 10,
+   "n_rows": 26,
+   "permutation_note": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+   "saturates_at_k": 10
+  }
+ },
+ "two_baselines": "constant_ranker_in_sample counts family frequencies over the very rows being scored: it is what a fixed guess achieves ON this set, and it is the binding null for a benchmark report. constant_ranker_leave_one_row_out estimates the frequencies from the other rows only: it is an independently estimated predictive baseline, and it is the honest comparator for a model. They are different quantities and the article reports both.",
+ "uniform_null_curvature": "For fixed k > 0 the uniform null k/n is CONVEX in n (second derivative 2k/n**3 > 0). By Jensen's inequality the per-row average therefore EXCEEDS the null evaluated at a mean candidate count, so using a mean n understates the null and flatters the model. The per-row value is computed first and averaged afterwards.",
+ "what_this_is": "Properties of the reference set and of the metric's definition. No model is scored."
+}

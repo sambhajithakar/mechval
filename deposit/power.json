@@ -1,0 +1,493 @@
+{
+ "by_stratum": {
+  "all_scoreable": {
+   "by_k": {
+    "k=1": {
+     "clopper_pearson_if_all_hit": [
+      0.8805551309304973,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.29448558295184424,
+      0.674685003638543
+     ],
+     "critical_value_alpha_0.05": 12,
+     "exact_alpha_at_critical": 0.030265595624367113,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.4827586206896552,
+     "null_p0_constant_ranker_in_sample": 0.2413793103448276,
+     "power_vs_true": {
+      "0.5": 0.867534551769495,
+      "0.6": 0.9865230989242805,
+      "0.7": 0.9996520626124343,
+      "0.8": 0.9999990924259052,
+      "0.9": 0.9999999999884039,
+      "0.95": 0.9999999999999999,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=3": {
+     "clopper_pearson_if_all_hit": [
+      0.8805551309304973,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.29448558295184424,
+      0.674685003638543
+     ],
+     "critical_value_alpha_0.05": 22,
+     "exact_alpha_at_critical": 0.041909393306925835,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.8275862068965517,
+     "null_p0_constant_ranker_in_sample": 0.5862068965517241,
+     "power_vs_true": {
+      "0.6": 0.056987344818832296,
+      "0.7": 0.3214143610124976,
+      "0.8": 0.7902729193354902,
+      "0.9": 0.9937533914907889,
+      "0.95": 0.9999350776895027,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=5": {
+     "clopper_pearson_if_all_hit": [
+      0.8805551309304973,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.29448558295184424,
+      0.674685003638543
+     ],
+     "critical_value_alpha_0.05": 27,
+     "exact_alpha_at_critical": 0.017025189858624026,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.9655172413793104,
+     "null_p0_constant_ranker_in_sample": 0.7586206896551724,
+     "power_vs_true": {
+      "0.8": 0.052032167276213695,
+      "0.9": 0.4349600327827398,
+      "0.95": 0.8248837757013896,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    }
+   },
+   "n_rows": 29
+  },
+  "enzyme_grade_A": {
+   "by_k": {
+    "k=1": {
+     "clopper_pearson_if_all_hit": [
+      0.6637328831200571,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.13699566226516657,
+      0.7879914932211318
+     ],
+     "critical_value_alpha_0.05": 8,
+     "exact_alpha_at_critical": 0.04133912752353168,
+     "minimum_detectable_hit_rate_at_80pct_power": 1.0,
+     "null_p0_constant_ranker_in_sample": 0.5555555555555556,
+     "power_vs_true": {
+      "0.6": 0.07054387199999998,
+      "0.7": 0.19600323399999994,
+      "0.8": 0.43620761600000013,
+      "0.9": 0.7748409780000001,
+      "0.95": 0.9287886038046873,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=3": {
+     "clopper_pearson_if_all_hit": [
+      0.6637328831200571,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.13699566226516657,
+      0.7879914932211318
+     ],
+     "critical_value_alpha_0.05": null,
+     "exact_alpha_at_critical": null,
+     "minimum_detectable_hit_rate_at_80pct_power": null,
+     "null_p0_constant_ranker_in_sample": 0.8888888888888888,
+     "power_vs_true": {
+      "0.9": null,
+      "0.95": null,
+      "1.0": null
+     },
+     "significance_reachable": false
+    },
+    "k=5": {
+     "clopper_pearson_if_all_hit": [
+      0.6637328831200571,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.13699566226516657,
+      0.7879914932211318
+     ],
+     "critical_value_alpha_0.05": null,
+     "exact_alpha_at_critical": null,
+     "minimum_detectable_hit_rate_at_80pct_power": null,
+     "null_p0_constant_ranker_in_sample": 1.0,
+     "power_vs_true": {},
+     "significance_reachable": false
+    }
+   },
+   "n_rows": 9
+  },
+  "enzyme_grade_A_therapeutic_and_host_effect": {
+   "by_k": {
+    "k=1": {
+     "clopper_pearson_if_all_hit": [
+      0.6637328831200571,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.13699566226516657,
+      0.7879914932211318
+     ],
+     "critical_value_alpha_0.05": 8,
+     "exact_alpha_at_critical": 0.04133912752353168,
+     "minimum_detectable_hit_rate_at_80pct_power": 1.0,
+     "null_p0_constant_ranker_in_sample": 0.5555555555555556,
+     "power_vs_true": {
+      "0.6": 0.07054387199999998,
+      "0.7": 0.19600323399999994,
+      "0.8": 0.43620761600000013,
+      "0.9": 0.7748409780000001,
+      "0.95": 0.9287886038046873,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=3": {
+     "clopper_pearson_if_all_hit": [
+      0.6637328831200571,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.13699566226516657,
+      0.7879914932211318
+     ],
+     "critical_value_alpha_0.05": null,
+     "exact_alpha_at_critical": null,
+     "minimum_detectable_hit_rate_at_80pct_power": null,
+     "null_p0_constant_ranker_in_sample": 0.8888888888888888,
+     "power_vs_true": {
+      "0.9": null,
+      "0.95": null,
+      "1.0": null
+     },
+     "significance_reachable": false
+    },
+    "k=5": {
+     "clopper_pearson_if_all_hit": [
+      0.6637328831200571,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.13699566226516657,
+      0.7879914932211318
+     ],
+     "critical_value_alpha_0.05": null,
+     "exact_alpha_at_critical": null,
+     "minimum_detectable_hit_rate_at_80pct_power": null,
+     "null_p0_constant_ranker_in_sample": 1.0,
+     "power_vs_true": {},
+     "significance_reachable": false
+    }
+   },
+   "n_rows": 9
+  },
+  "enzyme_grade_BC": {
+   "by_k": {
+    "k=1": {
+     "clopper_pearson_if_all_hit": [
+      0.8315665290169147,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.2719578495607916,
+      0.7280421504392083
+     ],
+     "critical_value_alpha_0.05": 10,
+     "exact_alpha_at_critical": 0.047961897331343435,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.6,
+     "null_p0_constant_ranker_in_sample": 0.3,
+     "power_vs_true": {
+      "0.5": 0.5880985260009766,
+      "0.6": 0.8724787538527833,
+      "0.7": 0.9828551835687416,
+      "0.8": 0.9994365863023398,
+      "0.9": 0.9999992911393668,
+      "0.95": 0.9999999994620399,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=3": {
+     "clopper_pearson_if_all_hit": [
+      0.8315665290169147,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.2719578495607916,
+      0.7280421504392083
+     ],
+     "critical_value_alpha_0.05": 17,
+     "exact_alpha_at_critical": 0.04437560344645175,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.9,
+     "null_p0_constant_ranker_in_sample": 0.65,
+     "power_vs_true": {
+      "0.7": 0.10708680450373093,
+      "0.8": 0.4114488619565687,
+      "0.9": 0.867046676565665,
+      "0.95": 0.9840984739802363,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=5": {
+     "clopper_pearson_if_all_hit": [
+      0.8315665290169147,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.2719578495607916,
+      0.7280421504392083
+     ],
+     "critical_value_alpha_0.05": 20,
+     "exact_alpha_at_critical": 0.03875953108451433,
+     "minimum_detectable_hit_rate_at_80pct_power": 1.0,
+     "null_p0_constant_ranker_in_sample": 0.85,
+     "power_vs_true": {
+      "0.9": 0.12157665459056935,
+      "0.95": 0.3584859224085419,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    }
+   },
+   "n_rows": 20
+  },
+  "host_effect_only": {
+   "by_k": {
+    "k=1": {
+     "clopper_pearson_if_all_hit": [
+      0.8765638814997367,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.3064709615323208,
+      0.6935290384676789
+     ],
+     "critical_value_alpha_0.05": 12,
+     "exact_alpha_at_critical": 0.02941102658810478,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.5,
+     "null_p0_constant_ranker_in_sample": 0.25,
+     "power_vs_true": {
+      "0.5": 0.8275357745587826,
+      "0.6": 0.9784924350957552,
+      "0.7": 0.9992682189278452,
+      "0.8": 0.9999971582037244,
+      "0.9": 0.9999999999277545,
+      "0.95": 0.999999999999999,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=3": {
+     "clopper_pearson_if_all_hit": [
+      0.8765638814997367,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.3064709615323208,
+      0.6935290384676789
+     ],
+     "critical_value_alpha_0.05": 21,
+     "exact_alpha_at_critical": 0.04018414002101992,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.8214285714285714,
+     "null_p0_constant_ranker_in_sample": 0.5714285714285714,
+     "power_vs_true": {
+      "0.6": 0.07400981424929795,
+      "0.7": 0.3648049207249883,
+      "0.8": 0.818230273387375,
+      "0.9": 0.9950489560897016,
+      "0.95": 0.9999508291968462,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=5": {
+     "clopper_pearson_if_all_hit": [
+      0.8765638814997367,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.3064709615323208,
+      0.6935290384676789
+     ],
+     "critical_value_alpha_0.05": 26,
+     "exact_alpha_at_critical": 0.016614748537299148,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.9642857142857143,
+     "null_p0_constant_ranker_in_sample": 0.75,
+     "power_vs_true": {
+      "0.8": 0.0611716464725003,
+      "0.9": 0.4593829223240166,
+      "0.95": 0.8373351001648961,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    }
+   },
+   "n_rows": 28
+  },
+  "therapeutic_and_host_effect": {
+   "by_k": {
+    "k=1": {
+     "clopper_pearson_if_all_hit": [
+      0.8628148284692876,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.27796800966994695,
+      0.6869429555429671
+     ],
+     "critical_value_alpha_0.05": 12,
+     "exact_alpha_at_critical": 0.026438166285646388,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.56,
+     "null_p0_constant_ranker_in_sample": 0.28,
+     "power_vs_true": {
+      "0.5": 0.6549810171127319,
+      "0.6": 0.922198936132927,
+      "0.7": 0.9940060124161815,
+      "0.8": 0.9999237028297219,
+      "0.9": 0.9999999847884159,
+      "0.95": 0.9999999999983907,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=3": {
+     "clopper_pearson_if_all_hit": [
+      0.8628148284692876,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.27796800966994695,
+      0.6869429555429671
+     ],
+     "critical_value_alpha_0.05": 21,
+     "exact_alpha_at_critical": 0.025487266012841448,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.88,
+     "null_p0_constant_ranker_in_sample": 0.64,
+     "power_vs_true": {
+      "0.7": 0.09047191855413647,
+      "0.8": 0.4206743092521318,
+      "0.9": 0.9020063788045354,
+      "0.95": 0.9928350520974134,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=5": {
+     "clopper_pearson_if_all_hit": [
+      0.8628148284692876,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.27796800966994695,
+      0.6869429555429671
+     ],
+     "critical_value_alpha_0.05": 24,
+     "exact_alpha_at_critical": 0.027389725600643976,
+     "minimum_detectable_hit_rate_at_80pct_power": 1.0,
+     "null_p0_constant_ranker_in_sample": 0.8,
+     "power_vs_true": {
+      "0.9": 0.27120590646136666,
+      "0.95": 0.6423758535452995,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    }
+   },
+   "n_rows": 25
+  },
+  "therapeutic_only": {
+   "by_k": {
+    "k=1": {
+     "clopper_pearson_if_all_hit": [
+      0.8677253955022455,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.2992721794415969,
+      0.7007278205584027
+     ],
+     "critical_value_alpha_0.05": 12,
+     "exact_alpha_at_critical": 0.0275046912102071,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.5384615384615384,
+     "null_p0_constant_ranker_in_sample": 0.2692307692307692,
+     "power_vs_true": {
+      "0.5": 0.7214014530181885,
+      "0.6": 0.9482446635987636,
+      "0.7": 0.9969569203156143,
+      "0.8": 0.9999738886921695,
+      "0.9": 0.99999999737743,
+      "0.95": 0.9999999999998609,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=3": {
+     "clopper_pearson_if_all_hit": [
+      0.8677253955022455,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.2992721794415969,
+      0.7007278205584027
+     ],
+     "critical_value_alpha_0.05": 22,
+     "exact_alpha_at_critical": 0.02654922989381437,
+     "minimum_detectable_hit_rate_at_80pct_power": 0.8846153846153846,
+     "null_p0_constant_ranker_in_sample": 0.6538461538461539,
+     "power_vs_true": {
+      "0.7": 0.07330249796514837,
+      "0.8": 0.3833380992469437,
+      "0.9": 0.888164876679399,
+      "0.95": 0.9914887694184932,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    },
+    "k=5": {
+     "clopper_pearson_if_all_hit": [
+      0.8677253955022455,
+      1.0
+     ],
+     "clopper_pearson_if_half_hit": [
+      0.2992721794415969,
+      0.7007278205584027
+     ],
+     "critical_value_alpha_0.05": 25,
+     "exact_alpha_at_critical": 0.027870981844793495,
+     "minimum_detectable_hit_rate_at_80pct_power": 1.0,
+     "null_p0_constant_ranker_in_sample": 0.8076923076923077,
+     "power_vs_true": {
+      "0.9": 0.2512642956921485,
+      "0.95": 0.6241265395241262,
+      "1.0": 1.0
+     },
+     "significance_reachable": true
+    }
+   },
+   "n_rows": 26
+  }
+ },
+ "caveat": "These are exact binomial calculations that assume INDEPENDENT ROWS. MechVal rows are not independent: several share one primary source, which is recorded in the evidence_unit field. True power is lower than stated here by an amount this calculation does not model. Read them as an upper bound on what the set can detect, alongside the cluster bootstrap in dependence.json.",
+ "status": "ILLUSTRATIVE"
+}

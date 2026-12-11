@@ -1,0 +1,53 @@
+# Blinded curation sheet - MechVal v1.1
+#
+# Grade each of the three claims SEPARATELY. They are different claims and
+# they do not move together.
+#   reaction_grade      the evidence that this transformation occurs
+#   enzyme_grade        the evidence that the named enzyme catalyses it
+#   host_outcome_grade  the evidence that a host consequence follows
+#
+# A = experimental identification by knockout, heterologous expression,
+#     purified assay or causal inhibitor rescue, with a citable primary
+#     report. For the host outcome, A requires a controlled comparison
+#     (germ-free vs conventional, antibiotic abolition, or clinical).
+# B = the family or the effect is established, but the specific assignment
+#     rests on inference.
+# C = the reaction is attributed to the microbiota and the enzyme inferred.
+#
+# Leave a cell empty rather than guessing. An empty cell is data; a guessed
+# grade is not. Record in grader_note anything that decided a borderline
+# call, and whether you could reach the full text or only the abstract.
+#
+# The first grader's decisions are deliberately absent from this file.
+row_id,drug,reaction,enzyme_or_gene,organism,source_type,source,source_doi,reaction_grade__SECOND_GRADER,enzyme_grade__SECOND_GRADER,host_outcome_grade__SECOND_GRADER,enzyme_family__SECOND_GRADER,scoreable__SECOND_GRADER,direction_of_effect__SECOND_GRADER,grader_initials,date_graded,grader_note
+1,Digoxin,"Reduction of the α,β-unsaturated lactone","Cardiac glycoside reductase, cgr2 (cgr operon)",Eggerthella lenta,primary report,Koppel et al. 2018,10.7554/eLife.33953,,,,,,,,,
+2,Digitoxin,Same lactone reduction,cgr-type reductase,E. lenta,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+3,Sulfasalazine,Azo bond reduction,Azoreductase (azoR),"Clostridium, Eubacterium, Bacteroides",compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+4,Balsalazide,Azo reduction,Azoreductase,Colonic anaerobes,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+5,Olsalazine,Azo reduction,Azoreductase,Colonic anaerobes,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+6,Prontosil,Azo reduction,Azoreductase,Enteric bacteria,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+7,Nitrazepam,Nitro reduction,Nitroreductase,"Clostridium, Bacteroides",compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+8,Clonazepam,Nitro reduction,Nitroreductase,Gut anaerobes,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+9,Metronidazole,Nitro reduction,Nitroreductase activity; reduction coupled to ferredoxin reduced by pyruvate:ferredoxin oxidoreductase (PFOR),Anaerobes,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+10,Chloramphenicol,Nitro reduction,Nitroreductase,Gut flora,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+11,Dantrolene,Nitro reduction,Nitroreductase,Gut flora,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+12,Misonidazole,Nitro reduction,Nitroreductase,Anaerobes,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+13,Sulfinpyrazone,Sulfoxide reduction,Sulfoxide reductase,Gut flora,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+14,Sulindac,Sulfoxide reduction,Sulfoxide reductase,Gut flora,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+15,Zonisamide,Reductive cleavage of the benzisoxazole ring,Reductase (unassigned),Gut flora,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+16,Irinotecan (SN-38G),Glucuronide hydrolysis,"β-glucuronidase (GUS, gus/uidA) — loop-1 and FMN-binding classes","E. coli, Clostridium perfringens, Bacteroides",primary report,Wallace et al. 2010; Pollet et al. 2017,10.1126/science.1191175; 10.1016/j.str.2017.05.003,,,,,,,,,
+17,Diclofenac acyl-glucuronide,Glucuronide hydrolysis,GUS,Gut bacteria,primary report,Saitta et al. 2014,10.3109/00498254.2013.811314,,,,,,,,,
+18,Indomethacin glucuronide,Glucuronide hydrolysis,GUS,Gut bacteria,primary report,Saitta et al. 2014,10.3109/00498254.2013.811314,,,,,,,,,
+19,Ketoprofen glucuronide,Glucuronide hydrolysis,GUS,Gut bacteria,primary report,Saitta et al. 2014,10.3109/00498254.2013.811314,,,,,,,,,
+20,Mycophenolate mofetil (substrate: MPAG),Hydrolysis of mycophenolic acid glucuronide (MPAG) to mycophenolic acid (MPA) in the gut lumen,GUS,Gut bacteria,primary report,Simpson et al. 2022,10.1080/19490976.2022.2107289,,,,,,,,,
+21,Regorafenib glucuronide,Glucuronide hydrolysis,GUS,Gut bacteria,compilation review,Simpson et al. 2024,10.1016/j.chom.2024.04.018,,,,,,,,,
+22,Morphine-3-glucuronide,Glucuronide hydrolysis,GUS,Gut bacteria,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+23,Amygdalin,Stepwise beta-glucosidic hydrolysis (amygdalin to prunasin to mandelonitrile) with subsequent release of HCN,β-glucosidase (Bacteroidetes),Gut bacteria,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+24,Cycasin,β-glucosidic cleavage,β-glucosidase,Gut bacteria,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+25,Sennosides,Glycoside hydrolysis,β-glucosidase,Bifidobacterium etc.,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+26,Melamine,Conversion to cyanuric acid,Unassigned (triazine hydrolase-type),Klebsiella terrigena,primary report,Zheng X et al. Melamine-induced renal toxicity is mediated by the gut microbiota. Sci Transl Med 2013;5(172):172ra22.,10.1126/scitranslmed.3005114,,,,,,,,,
+27,Levodopa,Decarboxylation,Tyrosine decarboxylase (tyrDC),Enterococcus faecalis,primary report,Maini Rekdal et al. 2019,10.1126/science.aau6323,,,,,,,,,
+28,Dopamine (from row 27),Dehydroxylation,Dopamine dehydroxylase (dadh); molybdenum-dependent,Eggerthella lenta,primary report,Maini Rekdal et al. 2019,10.1126/science.aau6323,,,,,,,,,
+29,5-ASA,N-acetylation,Microbial acetyltransferases (thiolase and acyl-CoA N-acyltransferase superfamilies); arylamine N-acetyltransferase,Gut bacteria,primary report,Mehta RS et al. Gut microbial metabolism of 5-ASA diminishes its clinical efficacy in inflammatory bowel disease. Nat Med 2023;29(3):700-709.,10.1038/s41591-023-02217-7,,,,,,,,,
+30,Brivudine / sorivudine,N-glycosidic phosphorolysis of sorivudine to (E)-5-(2-bromovinyl)uracil (BVU),Pyrimidine nucleoside phosphorylase / thymidine phosphorylase (EC 2.4.2.4),Gut bacteria,compilation review,Sousa et al. 2008; Spanogiannopoulos et al. 2016; Koppel et al. 2017,10.1016/j.ijpharm.2008.07.009; 10.1038/nrmicro.2016.17; 10.1126/science.aag2770,,,,,,,,,
+31,Tacrolimus,C-9 keto reduction of tacrolimus to the M1 metabolite,Unassigned,Faecalibacterium prausnitzii,primary report,Guo Y et al. Commensal gut bacteria convert the immunosuppressant tacrolimus to less potent metabolites. Drug Metab Dispos 2019;47(3):194-202.,10.1124/dmd.118.084772,,,,,,,,,
