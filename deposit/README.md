@@ -10,6 +10,14 @@ It is a seed set. It is not a sample of anything, it is not large, and the limit
 what any score computed on it can mean. They are stated here rather than left to be
 discovered.
 
+> **Amendment, 17 December 2026.** After version 1.2 was archived, one record was added to the
+> census (`CENSUS.md`) and one search string recorded, because a 2026 study was found that
+> publishes per-pair protein-level attributions — which three statements in the article had said
+> no study did. **No data file, code file, analysis output or grade changed**, so every number in
+> the article still comes from the archived release. The archived v1.2 at
+> `https://doi.org/10.5281/zenodo.25075019` does **not** contain the amended census; this folder
+> does, and it is to be deposited as version 1.3.
+
 ## What is in this release
 
 | File | What it is |

@@ -111,6 +111,7 @@ study appeared.
 | Query, as run | Tool | Why | Result |
 |---|---|---|---|
 | `LoGuidice A[Author] AND beta-glucuronidase AND diclofenac` | PubMed | Locate the study that actually contains the diclofenac-glucuronide evidence attributed to a later paper | PMID 22328575; row 17's citation corrected |
+| DOI lookup `10.1093/bib/bbag578` | PubMed, then PMC | Verify a record reported to contradict the claim that exactly one study publishes scoreable attributions | PMID 42894386 / PMC13677792; the claim was wrong and three statements were corrected |
 | DOI lookup `10.7554/eLife.33953` | PubMed ID converter | Reach the Cgr2 full text to decide whether digitoxin was assayed | PMID 29761785 / PMC5953540; row 2 upgraded |
 | DOI lookup `10.1126/science.aau6323` | PubMed ID converter | Decide whether Dadh was assayed as purified enzyme | PMID 31196984 / PMC7745125; row 28 enzyme grade downgraded |
 | DOI lookup `10.1038/s41591-023-02217-7` | PubMed ID converter | Decide which acetyltransferase representatives were characterised | PMID 36823301 / PMC10928503; row 29 upgraded |
@@ -136,7 +137,8 @@ Status codes match the **Status** column of Table 2 of the article.
 | Record | Status | Decision and ground | Source access |
 |---|---|---|---|
 | McCoubrey et al. 2021 | E | Descriptor ensemble with impurity importance offered as interpretation | Full text |
-| Elbadawi & Abdul Kafoor 2026 | E | The only record whose attributions are published at a resolution the metric can score | Full text |
+| Elbadawi & Abdul Kafoor 2026 | E | One of two records whose attributions are published at a resolution the metric can score; model-level rather than per-drug | Full text |
+| Park et al. 2026 | E | **Added 17 December 2026**, after the census closed. Cross-attention model whose attributions are per drug-strain pair and protein-level, and which reports where three experimentally established enzymes rank in its own output (33rd-65th percentile). The second record the metric can be applied to, and the only one resolved per drug. Also the only record reporting unseen-drug, unseen-bacteria and unseen-interaction splits separately | Full text, PMC13677792 |
 | Wang B. et al. 2024 | E | Association prediction with attention weights; no chemical outcome | Full text |
 | Xuan et al. 2024 | E | Hypergraph inference over known pairs | Full text |
 | Wang S. et al. 2025 | E | Graph convolution; no explanation reported | Abstract and stated inputs |

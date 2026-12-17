@@ -4,7 +4,7 @@ Every file in this deposit, with its size and md5 checksum. **Check the archive 
 
 | File | Bytes | md5 | What it is |
 |---|---|---|---|
-| `CENSUS.md` | 11779 | `6b461dd5f2f39ac8d533fccbf7ebb148` | The per-study census behind Table 2, with the search strings (Appendix A), the study-level screening decisions (B) and the source-access status of the reference set (C). |
+| `CENSUS.md` | 12553 | `c4ecbaa55eae00a713ff4fe4cd7a040f` | The per-study census behind Table 2, with the search strings (Appendix A), the study-level screening decisions (B) and the source-access status of the reference set (C). |
 | `CHANGELOG-v1.1.md` | 10945 | `b3ca7539ee080efcb97358c3d14af01e` | Every row-level change from v1.0, with its reason. |
 | `CHANGELOG-v1.2.md` | 12171 | `503061d7915ff9f2d2d6d3164c8d7e50` | Every row-level change from v1.1, each citing the passage of the primary source it rests on, with md5 before and after. |
 | `MechVal_v1.0.csv` | 9455 | `4844e7cada8f9e5bd67b159e750534bb` | The first release, unchanged, for comparison. |
@@ -12,9 +12,9 @@ Every file in this deposit, with its size and md5 checksum. **Check the archive 
 | `MechVal_v1.1_curation_sheet_BLINDED.csv` | 8877 | `09cdfd4a4b81ff874e6b8b4038e02f8c` | The set with every judgement column stripped, for a second grader. |
 | `MechVal_v1.2.csv` | 19349 | `4a9e1f9aaf401d7d3b49ba85ebdba6ab` | The reference set as this article reports it. 31 rows; three graded claims per row; evidence_unit, enzyme_assignment_level, source_access and adjudication carried per row. Cite this release by its own version DOI. |
 | `PROTOCOL.md` | 6955 | `d3e9376579df4728b9b61302946e56d7` | Prespecified evaluation protocol for MechVal hit@k. |
-| `README.md` | 12639 | `607b9ab5c7a248e8f8d26adbed9906e6` | What the set is, and the limits that bound any score on it. |
+| `README.md` | 13244 | `87e566ea48a69b853b78cb2dd2e4563d` | What the set is, and the limits that bound any score on it. |
 | `REPORT.md` | 5656 | `efaad46252dad6240fb3600c03a3a8f6` | Output of the analysis driver on v1.2, in prose. |
-| `TESTS-RUN.txt` | 27 | `dfecdbcc725cae9e3dbb9202cad03999` | Captured output of the test run performed by the build that produced this deposit. If it does not say OK, nothing here should be trusted. |
+| `TESTS-RUN.txt` | 27 | `219f6672e6483d8c0376bef1a7dc7301` | Captured output of the test run performed by the build that produced this deposit. If it does not say OK, nothing here should be trusted. |
 | `build_v1_1.py` | 21011 | `312bc5f8164d506ef030458299a3a7dc` | Produced v1.1 from v1.0. Declarative; never edits in place. |
 | `build_v1_2.py` | 19982 | `1c4ac01bb78868c2abe73cca00a81624` | Produced v1.2 from v1.1. Declarative; never edits in place. |
 | `code/make_figure.py` | 7441 | `1da46cfea4aaa5765dc79cd932de5abe` | Generates Figure 3 from the reference set. |
