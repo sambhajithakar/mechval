@@ -28,6 +28,11 @@ never instead:
 > label 1.1 while its files were still v1.0; that is what this deposit corrected. The published
 > record's keywords were carried over from that previous version and still differ from
 > the deposit metadata sheet kept with the manuscript package; the files and the DOI are unaffected.
+>
+> **Amendment, 17 December 2026.** `deposit/CENSUS.md` gained one screened record and one search
+> string, after a 2026 study was found publishing per-pair protein-level attributions. No data,
+> code, output or grade changed. The archived v1.2 does not carry this amendment; this repository
+> does, and it is to be deposited as version 1.3.
 
 ## What is in `deposit/`
 
