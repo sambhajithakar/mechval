@@ -13,8 +13,8 @@ import argparse
 import csv
 import math
 
-W, H = 760, 470
-L, R, T, B = 86, 232, 46, 62          # margins; R leaves room for the legend
+W, H = 845, 470
+L, R, T, B = 86, 310, 46, 62          # margins; R leaves room for the legend
 PW, PH = W - L - R, H - T - B
 
 Y_MIN, Y_MAX = 1e-6, 1.0              # log decades: 1e-6 .. 1e0

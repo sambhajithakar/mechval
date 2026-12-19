@@ -18,8 +18,10 @@ variable. Two frequently cited toxicity models were excluded on that second grou
 **at the level of their published feature lists** rather than their abstracts, because an
 abstract does not settle what a model's inputs were.
 
-English-language only. No lower date limit. Last search 10 December 2026, across PubMed, the
-OpenAlex metadata index and publisher pages, with bioRxiv searched for preprints. Reference
+English-language only. No lower date limit. Last search **19 December 2026**, across PubMed,
+Europe PMC, the OpenAlex metadata index and publisher pages, with bioRxiv searched for
+preprints. The searches run on that date, and the five records they added, are in Appendix D;
+the earlier closing date was 10 December 2026. Reference
 lists and citing articles of retained papers were followed in both directions until no further
 eligible studies were found.
 
@@ -35,9 +37,12 @@ Of the studies retained, the final column is almost entirely negative. Methods i
 permutation and impurity feature importance, SHAP, and attention weights. Where any follow-up
 occurs at all, it is homology annotation and docking of a single top hit.
 
-**One study validated an attribution against an independent mechanism at all**, and it did so
-for one enzyme, examined post hoc, with no metric, no negative control and no shuffled-label
-comparison. It is discussed in the article as the one serious attempt, not as a failure.
+**Two studies report an attribution at a resolution that can be compared with an independently
+established mechanism at all.** The first did so for one enzyme, examined post hoc, with no
+metric, no negative control and no shuffled-label comparison; it is discussed in the article as
+the one serious attempt, not as a failure. The second reports, descriptively, where three
+experimentally established enzymes fall in its own per-pair protein ranking. Neither reports the
+comparison as a metric against a null, which is the quantity the article defines.
 
 Three knowledge-based systems in the table are scored on whether they **predict** the right
 enzyme. That is a predictive-accuracy measurement on a task the system was built to perform,
@@ -61,7 +66,7 @@ is unreported in this field.
 
 Both review sets asked for the census to be surfaced rather than asserted, and they were
 right: the article makes a universal negative claim, and a reader is entitled to check it
-against the studies rather than take it. Table 2 of the article is this census.
+against the studies rather than take it. Table 2 of the article is the model census; Appendix B is the full screening record behind it and additionally carries records screened out as reviews or as carrying no learned model, which Table 2 does not list.
 
 ---
 
@@ -102,7 +107,7 @@ Composed searches:
 5. bioRxiv and medRxiv were searched by subject category and date for the same vocabulary;
    preprints are labelled as preprints everywhere they appear.
 
-No lower date limit. English only. Last run 10 December 2026. Reference lists and citing
+No lower date limit. English only. These five strings were last run on 10 December 2026; the 19 December 2026 amendment and its strings are in Appendix D. Reference lists and citing
 articles of every retained record were followed in both directions until no further eligible
 study appeared.
 
@@ -152,6 +157,11 @@ Status codes match the **Status** column of Table 2 of the article.
 | Bergen et al. 2025 | X | **No microbial variable.** Inputs are hepatocyte transcriptomics, plasma C~max~ and viability readouts, read from the published feature list | Full text |
 | Kolodnitsky et al. 2026 | X (context) | A review, so no model; cited as the systematic survey of the same landscape and as the redundancy risk it represents | Full text |
 | Mao et al. 2025 | X (context) | A review with no model, no attribution and no benchmark; cited as a supporting mechanism source | Abstract and scope |
+| GUTchetp (Nabhan Homsi & von Bergen 2026) | C | **Added 19 December 2026.** Predicted enzyme class and species are the **output**, scored against a published benchmark of 95 metabolism events, so it is predictive accuracy on an enzyme-labelling task and not attribution. The most important addition in this amendment: it is the closest published object to the reference set, and the article now states the difference explicitly rather than claiming priority | Abstract and stated evaluation; PMC13577295 not read in full |
+| BiotaPredictor (Naranjani et al. 2026) | E | **Added 19 December 2026.** Classical ML on molecular descriptors with no microbial input and no explanation reported. Retained because its label is defined as depletion by metabolism **or** bioaccumulation, which is a dated, decision-facing instance of the endpoint problem the article sets out | Abstract and stated inputs; PMC13679337 not read in full |
+| CRCGMMeta (Palanisamy & Vidyalakshmi 2026) | C | **Added 19 December 2026.** Predicted enzyme and species are the output; same ground as GutBug and MicrobeRX. Noted separately because the reported 99% headline accuracy sits well above its own 0.831 ± 0.068 cross-validated accuracy | Abstract; no PMC record |
+| Zhang K. et al. 2026 (crxnfp) | C (out of domain) | **Added 19 December 2026.** Environmental rather than gut biotransformation, so out of the census population; retained because it is the clearest existing demonstration that enzyme-class assignment can be validated experimentally, which is the measurement the article distinguishes attribution faithfulness from | Abstract; PMC13091653 not read in full |
+| Zheng Q. 2026 | X (context) | **Added 19 December 2026.** A review, so no model; cited because it proposes a causal-validation ladder for microbiota-activated prodrugs that parallels the graded evidence standard of Section 8, arrived at independently | Abstract; PMC13807029 not read in full |
 
 **Resources, screened separately from models** (Table 1): a resource was included if a model of
 the kind in scope could be trained on it. The decisive finding is negative and is recorded as
@@ -169,3 +179,57 @@ The deposited CSV carries a `source_access` field on every row, with three value
   in either direction on the strength of an abstract.** The melamine row is the clearest case.
 - `not re-read in this release` — the row carries its version 1.0 or 1.1 grade and the source
   was not re-opened. These rows are not presented as audited.
+
+
+# Appendix D. Census amendment, 19 December 2026
+
+The census was reopened before submission to check the novelty claims against work published
+between January 2025 and December 2026. The searches below were run on **19 December 2026**.
+Five records were added; none required a grade change, a data change or a code change, so the
+reference set itself is unaffected and only this document and the article changed.
+
+## Searches run
+
+**PubMed.** `machine learning gut microbial drug metabolism prediction`;
+`pharmacomicrobiomics artificial intelligence`;
+`drug microbe interaction prediction deep learning`;
+`microbiome drug biotransformation enzyme benchmark`;
+`graph neural network biotransformation prediction metabolite`;
+`explainable AI attribution faithfulness benchmark biology`;
+`microbiome mediated drug toxicity prediction machine learning`;
+`enzyme function prediction attention interpretability ground truth validation`;
+`curated reference set microbial enzymes xenobiotic metabolism gut` (0 hits);
+`gut microbiota drug activation prodrug azoreductase nitroreductase computational prediction
+tool` (0 hits);
+`gut microbiome drug interaction benchmark dataset evaluation negative controls` (0 hits).
+
+**Europe PMC**, sorted by publication date descending.
+`"gut microbiome" AND "drug metabolism" AND attribution`;
+`"microbial biotransformation" AND benchmark AND "machine learning"`;
+`"drug-microbe" AND interpretability`;
+`"gut microbiome" AND "host toxicity" AND "machine learning"`;
+`"drug depletion" AND "gut microbiota" AND "machine learning"`.
+
+**bioRxiv and arXiv indexes**, for mechanism-annotated benchmarks, attribution scored against
+curated ground truth, and null models for attribution ranking.
+
+## What the amendment changed in the article
+
+1. **The claim that MechVal is the first enzyme-annotated set of gut-microbial
+   biotransformations is not made, and never was made in print.** GUTchetp's 95-event benchmark
+   precedes it and is larger. Section 7.1 now states the difference — confidence grading,
+   evidence units and host-outcome grading, which a null model and a cluster bootstrap require —
+   instead of leaving a reader to find the comparison.
+2. **The endpoint argument gained a current example** rather than resting on 2018–2024 work.
+3. **Two reviews now in the citation list were checked for redundancy**: the computational
+   census in a sibling journal, and the prodrug causal-validation ladder. Neither scores an
+   attribution, and both are cited and positioned rather than ignored.
+
+## What the amendment did not find
+
+**No study was found that scores a drug–microbiome model's attributions against the enzyme that
+performs the reaction, with a null model.** That combination remains open, and it is the
+quantity the article defines. The design pattern itself is not new outside this field:
+attribution scored against curated biology with explicit nulls is established in single-cell
+perturbation benchmarking and in predictive genomics, both of which the article cites. The
+contribution claimed is the instantiation in this domain, not the invention of the pattern.

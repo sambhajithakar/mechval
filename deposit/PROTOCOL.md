@@ -1,6 +1,6 @@
 # MechVal hit@k — evaluation protocol
 
-Version 1.1, 10 December 2026. This protocol is prespecified. It describes how to score a
+Version 1.2, 19 December 2026. This protocol is prespecified; figures and strata below are those of MechVal v1.2. It describes how to score a
 model's **explanation** against an independently established mechanism. It is not a protocol
 for scoring predictions.
 
@@ -54,7 +54,9 @@ A hit@k reported without its nulls is uninterpretable on a set this concentrated
    count is a modelling choice and not a fact.
 2. **Constant-ranker (frequency-prior) null.** Emit the globally most frequent enzyme families
    for every drug, with no model, no training and no per-drug input. **This is the binding
-   null.** On the grade-A stratum it attains hit@1 = 0.625.
+   null.** On the v1.2 grade-A stratum it attains hit@1 = 0.556 and saturates at hit@4 = 1.000.
+   Report the in-sample value and the leave-one-row-out value together; they agree at k = 1 and
+   separate above it.
 3. **Row-permutation empirical null**, B = 10⁴, for the p-value. Note that this null is
    **degenerate against a constant ranker**: permuting labels leaves the family multiset
    unchanged and a constant ranker ignores the row, so it returns an identical mean and a
@@ -65,7 +67,7 @@ A hit@k reported without its nulls is uninterpretable on a set this concentrated
 - **Clopper–Pearson exact binomial intervals.** A row bootstrap is degenerate at these sample
   sizes: at n = 8 it returns [0.00, 1.00].
 - Clopper–Pearson assumes **independent rows**, which this set violates — several rows share a
-  single source study. Report an **enzyme-family cluster bootstrap** and a
+  single source study. Report an **evidence-unit cluster bootstrap**, together with a leave-one-family-out analysis and a
   **leave-one-family-out** analysis alongside it.
 - Test against the **constant-ranker null**, one-sided, exact binomial, α = 0.05. Report the
   critical value and the minimum detectable effect at 80% power alongside the result, so that a
@@ -79,7 +81,7 @@ and a high number is evidence of nothing. The scoreable set spans eleven familie
 at k = 11.
 
 Power on the grade-A stratum is correspondingly severe: significance at α = 0.05 against the
-constant-ranker null requires **8 of 8** at k = 1, and at k = 3 it is **unreachable at any
+constant-ranker null requires **8 of 9** at k = 1 on the v1.2 grade-A stratum, and at k = 3 it is **unreachable at any
 score**.
 
 ## 6. Controls that must accompany a reported hit@k
