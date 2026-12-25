@@ -17,7 +17,9 @@ The archived, citable version lives on Zenodo. **Cite the version-specific DOI o
 you used**, because the grades changed between releases; quote the concept DOI in addition,
 never instead:
 
-- **Version 1.2 — the release in this repository:**
+- **Version 1.3 — the release in this repository:**
+  <https://doi.org/10.5281/zenodo.25637808>
+- Version 1.2 (same data file, earlier documentation):
   <https://doi.org/10.5281/zenodo.25075019>
 - Concept DOI (always resolves to the latest version):
   <https://doi.org/10.5281/zenodo.23624422>
@@ -35,7 +37,8 @@ never instead:
 > note), `code/make_figure.py` and `figure-3-hitk-nulls.svg` (canvas widened so the legend is not
 > clipped; every plotted value unchanged), `README.md` and `MANIFEST.md`. **No data file, scoring
 > function, analysis output, test or grade changed**; `MechVal_v1.2.csv` is byte-identical to v1.2.
-> The Zenodo version DOI for 1.3 is added here once the record is published.
+> **Published on Zenodo 25 December 2026: version DOI 10.5281/zenodo.25637808**, record
+> <https://zenodo.org/records/25637808>, CC BY 4.0, open, 25 files, each md5 matching `deposit/`.
 
 ## What is in `deposit/`
 
