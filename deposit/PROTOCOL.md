@@ -84,6 +84,11 @@ Power on the grade-A stratum is correspondingly severe: significance at α = 0.0
 constant-ranker null requires **8 of 9** at k = 1 on the v1.2 grade-A stratum, and at k = 3 it is **unreachable at any
 score**.
 
+**Note, 25 December 2026.** Two of the nine grade-A rows were archived at `source_access =
+abstract only`, including the only grade A on the host outcome. All three of their sources have
+since been read in full text; every grade was confirmed and none moved, so every figure in this
+protocol stands unchanged. The record is Appendix E of `CENSUS.md`.
+
 ## 6. Controls that must accompany a reported hit@k
 
 - **Shuffled-label control.** Retrain on permuted labels. Expect collapse to approximately the

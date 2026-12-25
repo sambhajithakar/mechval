@@ -1,4 +1,6 @@
-# MechVal v1.2 — a confidence-graded reference set of gut-microbial drug biotransformations
+# MechVal v1.3 — a confidence-graded reference set of gut-microbial drug biotransformations
+
+**Deposit version 1.3, 25 December 2026. The reference set itself is unchanged: `MechVal_v1.2.csv` is still the file to score against, byte-identical to the one archived in version 1.2.**
 
 MechVal is a small, deliberately conservative reference set of drug biotransformations
 carried out by gut bacteria, in which the responsible enzyme is named and the evidence for
@@ -10,13 +12,29 @@ It is a seed set. It is not a sample of anything, it is not large, and the limit
 what any score computed on it can mean. They are stated here rather than left to be
 discovered.
 
-> **Amendment, 17 December 2026.** After version 1.2 was archived, one record was added to the
-> census (`CENSUS.md`) and one search string recorded, because a 2026 study was found that
-> publishes per-pair protein-level attributions — which three statements in the article had said
-> no study did. **No data file, code file, analysis output or grade changed**, so every number in
-> the article still comes from the archived release. The archived v1.2 at
-> `https://doi.org/10.5281/zenodo.25075019` does **not** contain the amended census; this folder
-> does, and it is to be deposited as version 1.3.
+> **What changed in 1.3 — documentation and one figure layout only.** Version 1.2
+> (`https://doi.org/10.5281/zenodo.25075019`) was archived on 11 December 2026. Since then:
+>
+> 1. `CENSUS.md` was amended twice. On 17 December one record was added, a 2026 study that
+>    publishes per-pair protein-level attributions, which three statements in the article had
+>    said no study did. On 19 December the census was reopened and five 2025–2026 records were
+>    added, with the searches run recorded in its new Appendix D.
+> 2. `PROTOCOL.md` was corrected to the v1.2 grade-A stratum: the constant-ranker hit@1 is
+>    0.556 (it had said 0.625), the critical value is 8 of 9 (it had said 8 of 8), and the cluster
+>    bootstrap is by evidence unit (it had said by enzyme family).
+> 3. `code/make_figure.py` widens the canvas of Figure 3 (760 → 845 px, right margin 232 → 310),
+>    because two legend entries were clipped at the right edge; `figure-3-hitk-nulls.svg` was
+>    regenerated. Every plotted value is unchanged.
+> 4. On 25 December the two grade-A rows that had been graded from abstracts — row 16
+>    (irinotecan), which is also the only grade A on the host outcome, and row 20 (MPAG) — were
+>    read in full text. **Every grade was confirmed and none moved.** The record is `CENSUS.md`
+>    Appendix E, with a dated note in `PROTOCOL.md` and a section of this README below. Two
+>    descriptive-field defects in row 16 and the `source_access` values for both rows are
+>    recorded there for correction in the data; the v1.2 CSV deposited here is unaltered.
+> 5. This README was updated to say so, and `MANIFEST.md` was regenerated.
+>
+> **No data file, scoring-code function, analysis output, test or grade changed**, so every
+> number in the article comes equally from version 1.2 or 1.3.
 
 ## What is in this release
 
@@ -55,6 +73,22 @@ re-read in this release) and `adjudication` (why the row carries its current gra
 **No grade was moved in either direction on the strength of an abstract.** The melamine row is
 the clearest case: its full text was not reachable, so it was left where it was and
 `source_access` says `abstract only`.
+
+## Full-text verification of the two `abstract only` grade-A rows, 25 December 2026
+
+Two rows of the grade-A enzyme stratum were archived at `source_access = abstract only`: row 16
+(irinotecan / SN-38G), which is also the only grade A on the host outcome, and row 20
+(mycophenolate / MPAG). All three of their cited sources were reached through PubMed Central on
+25 December 2026 and read in full. **Every grade was confirmed and none moved**, so no analysis
+output, null, interval or table value changes. Row 16's enzyme grade rests on a purified-enzyme
+assay of SN-38G hydrolysis and its host-outcome grade on causal inhibitor rescue in mice; row
+20's enzyme grade rests on a purified, heterologously expressed GUS panel assayed against MPAG,
+and its host-outcome B is correct because that paper's host evidence is correlative.
+
+The version 1.2 CSV deposited here is **unaltered** and still reads `abstract only` for both
+rows, because it is archived under a published DOI; the field is corrected in version 1.3. The
+verification record, including two descriptive-field defects found in row 16 and deferred to
+version 1.3, is Appendix E of `CENSUS.md`.
 
 ## The three grades, and why there are three
 

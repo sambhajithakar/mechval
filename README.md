@@ -29,10 +29,13 @@ never instead:
 > record's keywords were carried over from that previous version and still differ from
 > the deposit metadata sheet kept with the manuscript package; the files and the DOI are unaffected.
 >
-> **Amendment, 17 December 2026.** `deposit/CENSUS.md` gained one screened record and one search
-> string, after a 2026 study was found publishing per-pair protein-level attributions. No data,
-> code, output or grade changed. The archived v1.2 does not carry this amendment; this repository
-> does, and it is to be deposited as version 1.3.
+> **Version 1.3, 25 December 2026 — `deposit/` now holds version 1.3.** Documentation and one
+> figure layout only, relative to the archived v1.2: `CENSUS.md` (amended 17 and 19 December, and
+> Appendix E of 25 December), `PROTOCOL.md` (corrected to the v1.2 grade-A stratum, plus a dated
+> note), `code/make_figure.py` and `figure-3-hitk-nulls.svg` (canvas widened so the legend is not
+> clipped; every plotted value unchanged), `README.md` and `MANIFEST.md`. **No data file, scoring
+> function, analysis output, test or grade changed**; `MechVal_v1.2.csv` is byte-identical to v1.2.
+> The Zenodo version DOI for 1.3 is added here once the record is published.
 
 ## What is in `deposit/`
 

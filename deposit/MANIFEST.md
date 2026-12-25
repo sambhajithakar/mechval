@@ -4,17 +4,17 @@ Every file in this deposit, with its size and md5 checksum. **Check the archive 
 
 | File | Bytes | md5 | What it is |
 |---|---|---|---|
-| `CENSUS.md` | 18311 | `bf4525e17224175e839e941ffe944757` | The per-study census behind Table 2, with the search strings (Appendix A), the study-level screening decisions (B) and the source-access status of the reference set (C). |
+| `CENSUS.md` | 22335 | `081e42f487865817960c5917ee9be63f` | The per-study census behind Table 2, with the search strings (Appendix A), the study-level screening decisions (B) and the source-access status of the reference set (C). |
 | `CHANGELOG-v1.1.md` | 10945 | `b3ca7539ee080efcb97358c3d14af01e` | Every row-level change from v1.0, with its reason. |
 | `CHANGELOG-v1.2.md` | 12171 | `503061d7915ff9f2d2d6d3164c8d7e50` | Every row-level change from v1.1, each citing the passage of the primary source it rests on, with md5 before and after. |
 | `MechVal_v1.0.csv` | 9455 | `4844e7cada8f9e5bd67b159e750534bb` | The first release, unchanged, for comparison. |
 | `MechVal_v1.1.csv` | 12495 | `69e9deed7a65164d2715ca6a31ae307e` | The previous release, unchanged, for comparison. |
 | `MechVal_v1.1_curation_sheet_BLINDED.csv` | 8877 | `09cdfd4a4b81ff874e6b8b4038e02f8c` | The set with every judgement column stripped, for a second grader. |
 | `MechVal_v1.2.csv` | 19349 | `4a9e1f9aaf401d7d3b49ba85ebdba6ab` | The reference set as this article reports it. 31 rows; three graded claims per row; evidence_unit, enzyme_assignment_level, source_access and adjudication carried per row. Cite this release by its own version DOI. |
-| `PROTOCOL.md` | 7236 | `49e1015abff069e02729c6eb46ebd445` | Prespecified evaluation protocol for MechVal hit@k. |
-| `README.md` | 13244 | `87e566ea48a69b853b78cb2dd2e4563d` | What the set is, and the limits that bound any score on it. |
+| `PROTOCOL.md` | 7588 | `c6a32ef510308b11d89d38862990319c` | Prespecified evaluation protocol for MechVal hit@k. |
+| `README.md` | 15801 | `d67ce8072ddb7329fdfde6eb894b63a3` | What the set is, and the limits that bound any score on it. |
 | `REPORT.md` | 5656 | `efaad46252dad6240fb3600c03a3a8f6` | Output of the analysis driver on v1.2, in prose. |
-| `TESTS-RUN.txt` | 27 | `d3b8d84accb4d747939ec308470ba3c6` | Captured output of the test run performed by the build that produced this deposit. If it does not say OK, nothing here should be trusted. |
+| `TESTS-RUN.txt` | 27 | `fc7c93705bf2b1c2377aeef115dfa913` | Captured output of the test run performed by the build that produced this deposit. If it does not say OK, nothing here should be trusted. |
 | `build_v1_1.py` | 21011 | `312bc5f8164d506ef030458299a3a7dc` | Produced v1.1 from v1.0. Declarative; never edits in place. |
 | `build_v1_2.py` | 19982 | `1c4ac01bb78868c2abe73cca00a81624` | Produced v1.2 from v1.1. Declarative; never edits in place. |
 | `code/make_figure.py` | 7441 | `605c1b17ac2b55a6401f20426bc09766` | Generates Figure 3 from the reference set. |

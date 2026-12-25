@@ -233,3 +233,39 @@ quantity the article defines. The design pattern itself is not new outside this 
 attribution scored against curated biology with explicit nulls is established in single-cell
 perturbation benchmarking and in predictive genomics, both of which the article cites. The
 contribution claimed is the instantiation in this domain, not the invention of the pattern.
+
+# Appendix E. Full-text verification of the two `abstract only` grade-A rows, 25 December 2026
+
+Two rows of the version 1.2 grade-A enzyme stratum carried `source_access = abstract only`:
+row 16 (irinotecan / SN-38G), which is also the **only row in the set that reaches grade A on
+the host outcome**, and row 20 (mycophenolate mofetil / MPAG). Both are β-glucuronidase rows,
+the family that drives the 0.556 constant-ranker baseline, so an unverified grade here is the
+single most consequential one in the set.
+
+All three cited primary sources were reached in full text through PubMed Central on
+**25 December 2026** and read. **No grade moved, so no analysis output, null, interval, power
+figure or table value changes.** The archived version 1.2 CSV is therefore unaltered and
+remains byte-identical to the release under DOI 10.5281/zenodo.25075019; the `source_access`
+values in that file still read `abstract only`, which is what they were when it was archived.
+This appendix is the verification record, and the field itself is corrected in version 1.3.
+
+| Row | Source | PMCID | What the full text establishes | Grade |
+|---|---|---|---|---|
+| 16 | Wallace et al. 2010, *Science*, doi:10.1126/science.1191175 | PMC3110694 | Full-length *E. coli* β-glucuronidase was purified and shown to hydrolyse SN-38G to SN-38 in vitro (fig. S1), with crystal structures of the enzyme and of two inhibitor complexes, and a Δ360–376 "bacterial loop" deletion mutant. Oral Inhibitor 1 with intraperitoneal CPT-11 reduced diarrhoea and protected colonic glandular structure in Balb/cJ mice against a CPT-11-only arm that was euthanised by day 11. | `reaction` A and `enzyme` A on **purified assay**, gene-level; `host_outcome` A on **causal inhibitor rescue**. All three confirmed — these are two of the four named grade-A criteria, met directly. |
+| 16 | Pollet et al. 2017, *Structure*, doi:10.1016/j.str.2017.05.003 | PMC5533298 | The GUS atlas: 3,013 total and 279 unique microbiome-encoded GUS proteins, Loop 1 defined as the "bacterial loop" of Wallace et al., and an in vitro panel of the commonest GUS proteins. | Supports the Loop 1 classification only. Two descriptive-field defects found — see below. |
+| 20 | Simpson et al. 2022, *Gut Microbes*, doi:10.1080/19490976.2022.2107289 | PMC9377255 | A panel of GUS enzymes heterologously expressed in *E. coli* and purified was assayed for MPAG → MPA specific activity; two FMN-binding enzymes (Rh2GUS, RiGUS) were at least twofold faster than every other structural class (Tukey, *p* < .05), and removing the C-terminal domain of Rh2GUS (Stop644) cut activity eightfold. Host evidence is correlative: FMN-binding GUS abundance against ex vivo reactivation rate in nine donors (Wald, *p* = .013), with GI toxicity in about 45% of MMF recipients cited rather than measured. | `reaction` A and `enzyme` A on **purified assay plus heterologous expression**, family level — confirmed. `host_outcome` **B** is correct and was not upgraded: no causal host intervention is reported. |
+
+## Two descriptive-field defects found in row 16, recorded for version 1.3
+
+Neither touches a grade, a score, a null or any reported number. Both are recorded here rather
+than patched, because version 1.2 is archived under a published DOI.
+
+1. **`enzyme_or_gene` reads "loop-1 and FMN-binding classes".** The FMN-binding GUS class is
+   **not** described in either cited source: Pollet et al. 2017 defines six structural
+   categories and the string "FMN" does not occur in it. The FMN-binding class is a later
+   finding and is cited correctly on row 20. Row 16's enzyme description should read Loop 1
+   alone.
+2. **`organism` lists *Clostridium perfringens*.** Wallace et al. 2010 assayed *E. coli*,
+   *Bacteroides vulgatus* and *Clostridium ramosum*; *C. perfringens* appears in Pollet et al.
+   2017 only as one of four GUS enzymes of known crystal structure used to seed the homology
+   screen, not as an organism shown to hydrolyse SN-38G. The field should read *C. ramosum*.
