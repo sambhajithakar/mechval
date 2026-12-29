@@ -1,0 +1,226 @@
+[
+ {
+  "drug": "Artemisinin",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 1,
+  "best_rank": 3059
+ },
+ {
+  "drug": "Bisacodyl",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 8,
+  "best_rank": 1017
+ },
+ {
+  "drug": "Bisacodyl",
+  "assembly": "GCF_010509075.1",
+  "n_candidates": 2037,
+  "m_true": 1,
+  "best_rank": 1580
+ },
+ {
+  "drug": "Bisacodyl",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 4,
+  "best_rank": 669
+ },
+ {
+  "drug": "Danazol",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 1,
+  "best_rank": 1642
+ },
+ {
+  "drug": "Deflazacort",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 2,
+  "best_rank": 1342
+ },
+ {
+  "drug": "Diacetamate",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 9,
+  "best_rank": 986
+ },
+ {
+  "drug": "Diacetamate",
+  "assembly": "GCF_010509075.1",
+  "n_candidates": 2037,
+  "m_true": 1,
+  "best_rank": 1527
+ },
+ {
+  "drug": "Diacetamate",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 4,
+  "best_rank": 670
+ },
+ {
+  "drug": "Diflorasone Diacetate",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 2,
+  "best_rank": 359
+ },
+ {
+  "drug": "Diltiazem",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 1,
+  "best_rank": 2828
+ },
+ {
+  "drug": "Drospirenone",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 1,
+  "best_rank": 2429
+ },
+ {
+  "drug": "Entacapone",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 2,
+  "best_rank": 2989
+ },
+ {
+  "drug": "Entacapone",
+  "assembly": "GCF_010509075.1",
+  "n_candidates": 2037,
+  "m_true": 1,
+  "best_rank": 1762
+ },
+ {
+  "drug": "Famciclovir",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 5,
+  "best_rank": 411
+ },
+ {
+  "drug": "Famciclovir",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 3,
+  "best_rank": 811
+ },
+ {
+  "drug": "Levonorgestrel",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 1,
+  "best_rank": 3024
+ },
+ {
+  "drug": "Levonorgestrel",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 1,
+  "best_rank": 1855
+ },
+ {
+  "drug": "Nitrendipine",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 2,
+  "best_rank": 2302
+ },
+ {
+  "drug": "Nitrendipine",
+  "assembly": "GCF_010509075.1",
+  "n_candidates": 2037,
+  "m_true": 1,
+  "best_rank": 1608
+ },
+ {
+  "drug": "Nitrendipine",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 2,
+  "best_rank": 2236
+ },
+ {
+  "drug": "Norethindrone acetate",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 1,
+  "best_rank": 3284
+ },
+ {
+  "drug": "Norethindrone acetate",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 1,
+  "best_rank": 2157
+ },
+ {
+  "drug": "Pantoprazole",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 4,
+  "best_rank": 664
+ },
+ {
+  "drug": "Pericyazine",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 1,
+  "best_rank": 2821
+ },
+ {
+  "drug": "Pericyazine",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 1,
+  "best_rank": 2058
+ },
+ {
+  "drug": "Phenazopyridine",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 1,
+  "best_rank": 3198
+ },
+ {
+  "drug": "Racecadotril",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 8,
+  "best_rank": 824
+ },
+ {
+  "drug": "Roxatidine acetate",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 5,
+  "best_rank": 410
+ },
+ {
+  "drug": "Sulfasalazine",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 2,
+  "best_rank": 3023
+ },
+ {
+  "drug": "Tinidazole",
+  "assembly": "GCF_000011065.1",
+  "n_candidates": 4645,
+  "m_true": 3,
+  "best_rank": 3030
+ },
+ {
+  "drug": "Tinidazole",
+  "assembly": "GCF_013009555.1",
+  "n_candidates": 4338,
+  "m_true": 2,
+  "best_rank": 2234
+ }
+]
