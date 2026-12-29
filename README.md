@@ -39,6 +39,25 @@ never instead:
 > function, analysis output, test or grade changed**; `MechVal_v1.2.csv` is byte-identical to v1.2.
 > **Published on Zenodo 25 December 2026: version DOI 10.5281/zenodo.25637808**, record
 > <https://zenodo.org/records/25637808>, CC BY 4.0, open, 25 files, each md5 matching `deposit/`.
+>
+> **Version 1.3.1, 29 December 2026 — the Paper 2 stage 07–08 outputs are deposited.** The
+> reference set is untouched: `MechVal_v1.2.csv` is still the file to score against and every
+> v1.3 file is carried over byte-for-byte. Six files were added, the authoritative stage 07–08
+> outputs of the companion attribution benchmark: `ATTRIBUTION-RANKS-drughead.json`,
+> `ATTRIBUTION-RANKS-attnonly.json`, `SCORES-drughead.json`, `SCORES-attnonly.json`,
+> `TRAIN-REPORT-drughead.json` and `TRAIN-REPORT-attnonly.json`. Each was taken from
+> `DEPOSIT-MANIFEST.md` of 29 December and verified by sha256 and byte count against it before
+> upload, **not from a directory listing** — two files in the source directory carry
+> authoritative-looking names but hold a superseded pre-bracket-fix run. The `SCORES-*.json`
+> files carry both endpoints: endpoint A, and endpoint B at 17,461 pooled candidates with
+> `best_rank_distribution`; the `ATTRIBUTION-RANKS-*.json` files carry endpoint A's 32 rows.
+> This supersedes the 813-bag ranking files reported in `deposit/paper-2/MERGED-REVIEW-REPORT.md`
+> as P1 item 6. The record's description was corrected in the same release: it had stated that no
+> model-performance result existed, which these files contradict. **Published on Zenodo
+> 29 December 2026: version DOI 10.5281/zenodo.25735176**, record
+> <https://zenodo.org/records/25735176>, CC BY 4.0, open, 31 files, each md5 matching the
+> deposited copy. The same six files, with `PRESPEC.md`, `RESULTS-TIER1.md` and
+> `MERGED-REVIEW-REPORT.md`, are in this repository under `deposit/paper-2/`.
 
 ## What is in `deposit/`
 
