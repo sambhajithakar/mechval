@@ -17,7 +17,11 @@ The archived, citable version lives on Zenodo. **Cite the version-specific DOI o
 you used**, because the grades changed between releases; quote the concept DOI in addition,
 never instead:
 
-- **Version 1.3 — the release in this repository:**
+- **Version 1.4 — the release in this repository:**
+  <https://doi.org/10.5281/zenodo.25764785>
+- Version 1.3.1 (the same data file, plus Paper 2's outputs):
+  <https://doi.org/10.5281/zenodo.25735176>
+- Version 1.3 (documentation only, relative to 1.2):
   <https://doi.org/10.5281/zenodo.25637808>
 - Version 1.2 (same data file, earlier documentation):
   <https://doi.org/10.5281/zenodo.25075019>
@@ -59,11 +63,30 @@ never instead:
 > deposited copy. The same six files, with `PRESPEC.md`, `RESULTS-TIER1.md` and
 > `MERGED-REVIEW-REPORT.md`, are in this repository under `deposit/paper-2/`.
 
+> **Deposit status, 30 December 2026.** Version 1.4 is published on Zenodo at version DOI
+> **10.5281/zenodo.25764785** — record <https://zenodo.org/records/25764785>, CC BY 4.0, open,
+> 34 files, every one checked against this repository by byte count and md5 after publishing.
+> It is a **data** release: `ec_number`, `ec_basis` and `ec_note` are appended to the reference
+> set and **no pre-existing value changed**, verified column by column across all 31 rows rather
+> than asserted. 16 rows carry an EC; 13 scoreable rows are deliberately empty, each with its
+> reason in `ec_note`. No grade changed. A defect in the previous release is corrected in the
+> open rather than silently: version 1.3.1 added six Paper 2 output files to the record but left
+> its manifest saying 24 files and listing none of them, so the record held 31 files while the
+> manifest described 25. `deposit/MANIFEST.md` now covers every file on the record and is
+> byte-identical to the published copy. One difference is of layout, not of content: that
+> manifest lists the six Paper 2 output files at the flat paths they occupy on Zenodo, while
+> in this mirror they sit under `deposit/paper-2/`, alongside three further Paper 2 files
+> that are not on the record.
+> **If you scored a model against 1.2, 1.3 or 1.3.1, your score stands.**
+
 ## What is in `deposit/`
 
 | Path | What it is |
 |---|---|
-| `MechVal_v1.2.csv` | The reference set. 31 rows, 25 columns. **Score against this one.** |
+| `MechVal_v1.4.csv` | The reference set. 31 rows, 28 columns. **Score against this one.** |
+| `MechVal_v1.4_RELEASE.md` | What the three EC columns are, which 16 rows carry one, and why each empty row is empty. |
+| `EXTRA-SMILES-PUBCHEM.json` | PubChem CIDs and SMILES for the 22 drugs whose structures are not in the Zimmermann et al. deposit. |
+| `MechVal_v1.2.csv` | The same set without the EC columns — what versions 1.2, 1.3 and 1.3.1 were scored against, unchanged. |
 | `MechVal_v1.1.csv`, `MechVal_v1.0.csv` | Previous releases, unchanged, for comparison. |
 | `CHANGELOG-v1.2.md` | Every row-level change from v1.1, **quoting the passage of the primary source it rests on**, with the file's md5 before and after. |
 | `CHANGELOG-v1.1.md` | Every row-level change from v1.0. |

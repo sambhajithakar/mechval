@@ -1,6 +1,6 @@
-# MechVal v1.3 — a confidence-graded reference set of gut-microbial drug biotransformations
+# MechVal v1.4 — a confidence-graded reference set of gut-microbial drug biotransformations
 
-**Deposit version 1.3, 25 December 2026. The reference set itself is unchanged: `MechVal_v1.2.csv` is still the file to score against, byte-identical to the one archived in version 1.2.**
+**Deposit version 1.4, 30 December 2026. `MechVal_v1.4.csv` is the file to score against. It is `MechVal_v1.2.csv` with three EC columns appended and nothing else changed — every pre-existing value in all 31 rows is identical, checked column by column rather than asserted.**
 
 MechVal is a small, deliberately conservative reference set of drug biotransformations
 carried out by gut bacteria, in which the responsible enzyme is named and the evidence for
@@ -12,6 +12,26 @@ It is a seed set. It is not a sample of anything, it is not large, and the limit
 what any score computed on it can mean. They are stated here rather than left to be
 discovered.
 
+> **What changed in 1.4 — a data change, which is why it is not folded into 1.3.** Three
+> columns were appended to the reference set: `ec_number`, `ec_basis` and `ec_note`. 16 of the
+> 31 rows carry an EC number and all 16 are scoreable rows; 13 scoreable rows are deliberately
+> empty, because the enzyme the row names does not correspond to one EC entry, and the reason
+> is recorded per row in `ec_note`. No grade changed and no other value changed; assigning an
+> EC is a nomenclature act, not an evidential one. The full account, including what the column
+> was expected to buy and what it actually bought, is `MechVal_v1.4_RELEASE.md`.
+>
+> `EXTRA-SMILES-PUBCHEM.json` is also new: the PubChem CIDs and SMILES for the 22 drugs in the
+> set whose structures are not in the Zimmermann et al. deposit, recorded so that a featuriser
+> built on this set does not have to resolve them again.
+>
+> `MANIFEST.md` was also regenerated to cover **every file on the record**. Version 1.3.1's
+> manifest still said 24 files and listed none of the six Paper 2 outputs it had just added, so
+> the record held 31 files while the manifest described 25; the correction is recorded in the
+> manifest itself rather than made silently.
+>
+> **If you scored a model against 1.2 or 1.3, your score stands**: the rows, the grades and the
+> enzyme fields are the same bytes.
+>
 > **What changed in 1.3 — documentation and one figure layout only.** Version 1.2
 > (`https://doi.org/10.5281/zenodo.25075019`) was archived on 11 December 2026. Since then:
 >
@@ -40,8 +60,11 @@ discovered.
 
 | File | What it is |
 |---|---|
-| `MechVal_v1.2.csv` | The reference set. 31 rows, 25 columns. **This is the release to score against.** |
-| `MechVal_v1.1.csv`, `MechVal_v1.0.csv` | The previous releases, unchanged, for comparison. |
+| `MechVal_v1.4.csv` | The reference set. 31 rows, 28 columns. **This is the release to score against.** |
+| `MechVal_v1.4_RELEASE.md` | What the three EC columns are, which rows carry one, and why each empty row is empty. |
+| `EXTRA-SMILES-PUBCHEM.json` | PubChem CIDs and SMILES for the 22 drugs whose structures are not in the Zimmermann et al. deposit. |
+| `MechVal_v1.2.csv` | The same set without the EC columns — the file versions 1.2 and 1.3 were scored against, unchanged. |
+| `MechVal_v1.1.csv`, `MechVal_v1.0.csv` | The earlier releases, unchanged, for comparison. |
 | `CHANGELOG-v1.2.md` | Every row-level change from v1.1, each **quoting the passage of the primary source it rests on**, with the file's md5 before and after. |
 | `CHANGELOG-v1.1.md` | Every row-level change from v1.0 to v1.1, with the reason for each. |
 | `build_v1_2.py`, `build_v1_1.py` | The scripts that produced each release from its predecessor. Declarative; they never edit in place. |
@@ -53,6 +76,7 @@ discovered.
 | `code/run_analysis.py` | Reads the CSV, stratifies on `enzyme_grade`, writes every output file. **Scores no model.** |
 | `REPORT.md`, `composition.json`, `nulls.json`, `power.json`, `dependence.json`, `sensitivity.csv` | The outputs, all regenerable. |
 | `PROTOCOL.md`, `CENSUS.md` | The prespecified protocol, and the per-study census with its search strings, screening decisions and source-access status. |
+| `SCORES-*.json`, `TRAIN-REPORT-*.json`, `ATTRIBUTION-RANKS-*.json` | Paper 2's stage 07 and 08 outputs, archived on this record in version 1.3.1. They are results **computed against** this set, not part of it. |
 
 ## What changed in 1.2
 
@@ -204,8 +228,10 @@ Report coverage separately from score: how many rows the model could be scored o
 
 ## Citing it
 
-This release, version 1.2, is archived at **https://doi.org/10.5281/zenodo.25075019**. The
-concept identifier https://doi.org/10.5281/zenodo.23624422 resolves to the current version.
+Version 1.2 is archived at https://doi.org/10.5281/zenodo.25075019 and version 1.3 at
+https://doi.org/10.5281/zenodo.25637808. This release, version 1.4, takes its own version
+identifier when it is published; the concept identifier
+https://doi.org/10.5281/zenodo.23624422 resolves to the current version.
 
 Cite the **version-specific identifier of the release you scored against**, because the grades
 changed between releases and a concept identifier alone cannot say which grades you used. Quote

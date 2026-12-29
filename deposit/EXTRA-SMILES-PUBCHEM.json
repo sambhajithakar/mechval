@@ -1,0 +1,144 @@
+{
+ "4": {
+  "query": "Balsalazide",
+  "cid": 54585,
+  "title": "5-((4-((2-Carboxyethyl)carbamoyl)phenyl)diazenyl)-2-hydroxybenzoic acid",
+  "smiles": "C1=CC(=CC=C1C(=O)NCCC(=O)O)N=NC2=CC(=C(C=C2)O)C(=O)O"
+ },
+ "5": {
+  "query": "Olsalazine",
+  "cid": 22419,
+  "title": "Olsalazine",
+  "smiles": "C1=CC(=C(C=C1N=NC2=CC(=C(C=C2)O)C(=O)O)C(=O)O)O"
+ },
+ "6": {
+  "query": "Prontosil",
+  "cid": 66895,
+  "title": "4-((2,4-Diaminophenyl)diazenyl)benzene-1-sulfonamide",
+  "smiles": "C1=CC(=CC=C1N=NC2=C(C=C(C=C2)N)N)S(=O)(=O)N"
+ },
+ "7": {
+  "query": "Nitrazepam",
+  "cid": 4506,
+  "title": "Nitrazepam",
+  "smiles": "C1C(=O)NC2=C(C=C(C=C2)[N+](=O)[O-])C(=N1)C3=CC=CC=C3"
+ },
+ "8": {
+  "query": "Clonazepam",
+  "cid": 2802,
+  "title": "Clonazepam",
+  "smiles": "C1C(=O)NC2=C(C=C(C=C2)[N+](=O)[O-])C(=N1)C3=CC=CC=C3Cl"
+ },
+ "9": {
+  "query": "Metronidazole",
+  "cid": 4173,
+  "title": "Metronidazole",
+  "smiles": "CC1=NC=C(N1CCO)[N+](=O)[O-]"
+ },
+ "10": {
+  "query": "Chloramphenicol",
+  "cid": 5959,
+  "title": "Chloramphenicol",
+  "smiles": "C1=CC(=CC=C1[C@H]([C@@H](CO)NC(=O)C(Cl)Cl)O)[N+](=O)[O-]"
+ },
+ "11": {
+  "query": "Dantrolene",
+  "cid": 6914273,
+  "title": "Dantrolene",
+  "smiles": "C1C(=O)NC(=O)N1/N=C/C2=CC=C(O2)C3=CC=C(C=C3)[N+](=O)[O-]"
+ },
+ "12": {
+  "query": "Misonidazole",
+  "cid": 26105,
+  "title": "Misonidazole",
+  "smiles": "COCC(CN1C=CN=C1[N+](=O)[O-])O"
+ },
+ "15": {
+  "query": "Zonisamide",
+  "cid": 5734,
+  "title": "Zonisamide",
+  "smiles": "C1=CC=C2C(=C1)C(=NO2)CS(=O)(=O)N"
+ },
+ "16": {
+  "query": "SN-38 glucuronide",
+  "cid": 443154,
+  "title": "SN-38G",
+  "smiles": "CCC1=C2CN3C(=CC4=C(C3=O)COC(=O)[C@@]4(CC)O)C2=NC5=C1C=C(C=C5)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)C(=O)O)O)O)O"
+ },
+ "17": {
+  "query": "Diclofenac acyl glucuronide",
+  "cid": 16084218,
+  "title": "Diclofenac glucuronide",
+  "smiles": "C1=CC=C(C(=C1)CC(=O)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)C(=O)O)O)O)O)NC3=C(C=CC=C3Cl)Cl"
+ },
+ "18": {
+  "query": "Indomethacin acyl glucuronide",
+  "cid": 70691027,
+  "title": "Indomethacin glucuronide",
+  "smiles": "CC1=C(C2=C(N1C(=O)C3=CC=C(C=C3)Cl)C=CC(=C2)OC)CC(=O)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)C(=O)O)O)O)O"
+ },
+ "19": {
+  "query": "Ketoprofen glucuronide",
+  "cid": 131281,
+  "title": "Ketoprofen glucuronide",
+  "smiles": "CC(C1=CC(=CC=C1)C(=O)C2=CC=CC=C2)C(=O)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)C(=O)O)O)O)O"
+ },
+ "21": {
+  "query": "Regorafenib glucuronide",
+  "error": "HTTPError: HTTP Error 404: PUGREST.NotFound"
+ },
+ "22": {
+  "query": "Morphine-3-glucuronide",
+  "cid": 5484731,
+  "title": "(-)-Morphine 3-glucuronide",
+  "smiles": "CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)C(=O)O)O)O)O)O[C@H]3[C@H](C=C4)O"
+ },
+ "23": {
+  "query": "Amygdalin",
+  "cid": 656516,
+  "title": "Amygdalin",
+  "smiles": "C1=CC=C(C=C1)[C@H](C#N)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O)O"
+ },
+ "24": {
+  "query": "Cycasin",
+  "cid": 5459896,
+  "title": "Cycasin",
+  "smiles": "C/[N+](=N/CO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)O)/[O-]"
+ },
+ "25": {
+  "query": "Sennoside A",
+  "cid": 73111,
+  "title": "Senna",
+  "smiles": "C1=CC2=C(C(=C1)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)C(=O)C4=C([C@@H]2[C@@H]5C6=C(C(=CC=C6)O[C@H]7[C@@H]([C@H]([C@@H]([C@H](O7)CO)O)O)O)C(=O)C8=C5C=C(C=C8O)C(=O)O)C=C(C=C4O)C(=O)O"
+ },
+ "26": {
+  "query": "Melamine",
+  "cid": 7955,
+  "title": "Melamine",
+  "smiles": "C1(=NC(=NC(=N1)N)N)N"
+ },
+ "27": {
+  "query": "Levodopa",
+  "cid": 6047,
+  "title": "Levodopa",
+  "smiles": "C1=CC(=C(C=C1C[C@@H](C(=O)O)N)O)O"
+ },
+ "28": {
+  "query": "Dopamine",
+  "cid": 681,
+  "title": "Dopamine",
+  "smiles": "C1=CC(=C(C=C1CCN)O)O"
+ },
+ "29": {
+  "query": "Mesalamine",
+  "cid": 4075,
+  "title": "5-Aminosalicylic Acid",
+  "smiles": "C1=CC(=C(C=C1N)C(=O)O)O"
+ },
+ "30": {
+  "query": "Sorivudine",
+  "cid": 5282192,
+  "title": "Sorivudine",
+  "smiles": "C1=C(C(=O)NC(=O)N1[C@H]2[C@H]([C@@H]([C@H](O2)CO)O)O)/C=C/Br"
+ }
+}
