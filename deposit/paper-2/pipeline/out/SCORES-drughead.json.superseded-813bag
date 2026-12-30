@@ -1,0 +1,156 @@
+{
+ "endpoint_A": {
+  "what": "protein-level hit@k over the resolved gain-of-function pairs",
+  "variant": "drughead",
+  "n_scored": 32,
+  "n_skipped": 0,
+  "skipped": [],
+  "evidence_units": 1,
+  "cluster_bootstrap_ci": null,
+  "cluster_bootstrap_note": "Undefined: all pairs come from one primary source, so the cluster bootstrap has n = 1. No interval is reported and no per-pair bootstrap is substituted.",
+  "by_k": {
+   "k=1": {
+    "hits": 0,
+    "n": 32,
+    "hit_at_k": 0.0,
+    "permutation_null_mean": 0.000796875,
+    "permutation_p_one_sided": 1.0
+   },
+   "k=3": {
+    "hits": 0,
+    "n": 32,
+    "hit_at_k": 0.0,
+    "permutation_null_mean": 0.00184375,
+    "permutation_p_one_sided": 1.0
+   },
+   "k=5": {
+    "hits": 0,
+    "n": 32,
+    "hit_at_k": 0.0,
+    "permutation_null_mean": 0.0028125,
+    "permutation_p_one_sided": 1.0
+   }
+  },
+  "nulls": {
+   "row_definition": "one (drug, assembly) pair",
+   "n_rows": 32,
+   "n_resolved_protein_pairs": 82,
+   "n_pairs_in_source_table": 89,
+   "n_gene_products_unresolved": 3,
+   "evidence_units": 1,
+   "candidates_min": 2037,
+   "candidates_max": 4645,
+   "m_true_distribution": {
+    "1": 15,
+    "8": 2,
+    "4": 3,
+    "2": 7,
+    "9": 1,
+    "5": 2,
+    "3": 2
+   },
+   "uniform_null_per_row_mean": {
+    "1": 0.0005970732331243748,
+    "3": 0.0017899478680390804,
+    "5": 0.002981129633059552
+   },
+   "constant_ranker_insample_over_product_names": {
+    "n_rows": 82,
+    "ranking": [
+     "sgnh/gdsl hydrolase family protein",
+     "alpha/beta hydrolase",
+     "gdsl-type esterase/lipase family protein",
+     "sialate o-acetylesterase",
+     "nitroreductase family protein",
+     "duf1295 domain-containing protein",
+     "sagb/thcox family dehydrogenase",
+     "pyridoxamine 5'-phosphate oxidase family protein",
+     "acyltransferase family protein",
+     "crp/fnr family transcriptional regulator",
+     "nadph-dependent oxidoreductase",
+     "alpha/beta hydrolase family protein"
+    ],
+    "by_k": {
+     "k=1": {
+      "hit_at_k": 0.36585365853658536,
+      "emitted": [
+       "sgnh/gdsl hydrolase family protein"
+      ]
+     },
+     "k=3": {
+      "hit_at_k": 0.5853658536585366,
+      "emitted": [
+       "sgnh/gdsl hydrolase family protein",
+       "alpha/beta hydrolase",
+       "gdsl-type esterase/lipase family protein"
+      ]
+     },
+     "k=5": {
+      "hit_at_k": 0.7682926829268293,
+      "emitted": [
+       "sgnh/gdsl hydrolase family protein",
+       "alpha/beta hydrolase",
+       "gdsl-type esterase/lipase family protein",
+       "sialate o-acetylesterase",
+       "nitroreductase family protein"
+      ]
+     }
+    }
+   },
+   "constant_ranker_loo_over_product_names": {
+    "n_rows": 82,
+    "by_k": {
+     "k=1": {
+      "hit_at_k": 0.36585365853658536
+     },
+     "k=3": {
+      "hit_at_k": 0.5853658536585366
+     },
+     "k=5": {
+      "hit_at_k": 0.7682926829268293
+     }
+    }
+   },
+   "n_distinct_product_names": 12,
+   "caveats": [
+    "All pairs come from one primary source: one evidence unit in a cluster bootstrap.",
+    "A gain-of-function screen shows a gene is sufficient when expressed, not that it is the native catalyst.",
+    "Candidate sets are whole proteomes. Park et al. first keep only proteins in metabolism-related KEGG pathways, which needs www.genome.jp; that host is not reachable here, so the filtered candidate counts are NOT COMPUTED and the uniform null below is the unfiltered one."
+   ]
+  },
+  "post_hoc_rank_diagnostic": {
+   "status": "POST HOC, not the prespecified endpoint",
+   "statistic": "median over rows of (best true protein's rank / candidate set size)",
+   "observed_median_percentile": 15.022,
+   "best_percentile": 1.916,
+   "worst_percentile": 66.695,
+   "null_median_percentile": 31.281,
+   "p_one_sided": 0.004199580041995801,
+   "reading": "A low percentile with hit@k = 0 means the ranking orders enzymes better than chance but never places one in the top k. Those are not in conflict, and only the second is what a user of an attribution method would act on."
+  },
+  "attention_degeneracy": {
+   "status": "POST HOC diagnostic",
+   "per_assembly_distinct_top1_over_drugs": {
+    "GCF_000011065.1": {
+     "drugs": 18,
+     "distinct_top1": 1
+    },
+    "GCF_010509075.1": {
+     "drugs": 4,
+     "distinct_top1": 1
+    },
+    "GCF_013009555.1": {
+     "drugs": 10,
+     "distinct_top1": 1
+    }
+   },
+   "reading": "distinct_top1 near 1 would mean the attention barely depends on the drug, which would make the attribution claim vacuous whatever hit@k said."
+  }
+ },
+ "endpoint_B": {
+  "what": "MechVal v1.2 hit@1 over 29 scoreable rows, on enzyme-family rankings",
+  "status": "NOT COMPUTED",
+  "why": "Ranking enzyme FAMILIES needs a family label per protein. The published route is KofamScan against the KOfam database at www.genome.jp, which this container cannot reach, and MechVal v1.2 carries no ec_number column (a defect recorded for v1.3). Assigning families by RefSeq product-name string would make the score depend on a text match nobody prespecified, so no number is produced here rather than a number that cannot be defended.",
+  "nulls": {}
+ }
+}

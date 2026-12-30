@@ -272,3 +272,43 @@ recorded for provenance only.
 in `NULLS.json` were computed on v1.2 and are keyed `mechval_v1_2`; since the data are
 identical, re-running step 05 against v1.4 cannot move them, and they were not re-run.
 `lib/mechval_score.py` is untouched and its sha256 still matches `SCORER_SHA256`.
+
+---
+
+## Amendment 7 — 29 December 2026, the Park arm's candidate set is theirs alone
+
+Decided by Sambhaji on 29 December 2026, **before any Park-model score exists**, after reading
+the upstream code. It settles the one thing `park-arm/PROTOCOL-AND-PRESPEC.md` left open.
+
+**The decision.** The Park arm's `input.txt` carries **no `target protein:` line**. Each record
+is the three required lines only: drug, drug SMILES, bacterial strain name.
+
+**Why it is a prespecification and not a formatting detail.** `prediction.py` calls
+`ko_filtering(bacteria_list, include_dict)`, and `utils/bacteria_rep_generate.py:ko_filtering`
+builds each strain's candidate set as the union of (1) proteins carrying a KO listed in
+`valid metabolism kos (260513).txt` and (2) the user-supplied proteins, which it adds "even if
+they were dropped by the automatic filter". A `target protein:` line therefore changes the pool
+the attention ranking is produced over, and it would do so **only on the rows where their filter
+had excluded the right answer** — raising hit@k by altering the denominator, per row, in their
+model's favour. That is the protocol defect this paper exists to object to, so it is not done to
+the comparator either.
+
+**What follows.**
+- The candidate set is their published KO filter alone, and
+  `protein_attention_ranking.csv` is scored as emitted, as the Park protocol already required.
+- A row whose reference protein the KO filter drops is **uncoverable**: it is reported in the
+  coverage denominator and is **not scored as a miss**, exactly as our own uncoverable rows are.
+- Coverage is reported beside every Park-arm score with its own n.
+- `park-arm/make_input.py` has no default for `--target-proteins`; this amendment fixes it at
+  `none` for the reported run. The `gold` mode remains implemented, and any use of it would be a
+  separate, clearly labelled sensitivity analysis, never the headline number.
+
+**A denominator caveat that is reported with every comparison.** Their candidate pool is the
+KO-filtered set (a few hundred proteins per strain); ours is the whole proteome (2,037–4,645).
+The two hit@k figures are not on the same denominator, and neither arm's number is quoted beside
+the other's without that sentence.
+
+**Unchanged by this amendment:** the endpoints, the matching ladder, the four nulls, the
+all-five-checkpoints rule, the frozen scorer, and the committed outcomes in
+`park-arm/PROTOCOL-AND-PRESPEC.md`. The 12/29 threshold is ours and is still not applied to
+Park's model.

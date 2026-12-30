@@ -1,0 +1,300 @@
+{
+ "prespecification": "PRESPEC-ADDENDUM-INTERVALS.md",
+ "n_bootstrap": 2000,
+ "seed": 20261229,
+ "mcc_threshold": 0.5,
+ "variants": {
+  "drughead": {
+   "unseen_strain": {
+    "n": 2604,
+    "n_positive": 290,
+    "positive_rate": 0.11136712749615975,
+    "auroc": 0.8892885882037374,
+    "auroc_published": 0.8892885882037374,
+    "auroc_matches_published": true,
+    "average_precision": 0.7514065736869076,
+    "mcc_at_0.5": 0.510663206458276,
+    "confusion_at_0.5": {
+     "tp": 232,
+     "fp": 318,
+     "tn": 1996,
+     "fn": 58
+    },
+    "cluster_unit": "strain",
+    "n_clusters": 12,
+    "ci95_cluster_auroc": [
+     0.7825319430982756,
+     0.9833185387880007
+    ],
+    "ci95_cluster_auroc_discarded": 0,
+    "ci95_cluster_average_precision": [
+     0.6186654161376598,
+     0.9045724970392977
+    ],
+    "ci95_cluster_average_precision_discarded": 0,
+    "ci95_cluster_mcc_at_0.5": [
+     0.3846400856292206,
+     0.6378261874545657
+    ],
+    "ci95_cluster_mcc_at_0.5_discarded": 0,
+    "ci95_naive_auroc": [
+     0.8623618111465537,
+     0.9135298310506493
+    ],
+    "ci95_naive_auroc_discarded": 0,
+    "ci95_naive_average_precision": [
+     0.7068149341595279,
+     0.7946148223634876
+    ],
+    "ci95_naive_average_precision_discarded": 0,
+    "ci95_naive_mcc_at_0.5": [
+     0.46848477896901414,
+     0.5518414138702445
+    ],
+    "ci95_naive_mcc_at_0.5_discarded": 0
+   },
+   "unseen_drug": {
+    "n": 2808,
+    "n_positive": 198,
+    "positive_rate": 0.07051282051282051,
+    "auroc": 0.73914625178993,
+    "auroc_published": 0.73914625178993,
+    "auroc_matches_published": true,
+    "average_precision": 0.19350786307863424,
+    "mcc_at_0.5": 0.23426079199817407,
+    "confusion_at_0.5": {
+     "tp": 122,
+     "fp": 576,
+     "tn": 2034,
+     "fn": 76
+    },
+    "cluster_unit": "drug",
+    "n_clusters": 54,
+    "ci95_cluster_auroc": [
+     0.6424463825117926,
+     0.809660191649981
+    ],
+    "ci95_cluster_auroc_discarded": 0,
+    "ci95_cluster_average_precision": [
+     0.09665350755034097,
+     0.3680856125074406
+    ],
+    "ci95_cluster_average_precision_discarded": 0,
+    "ci95_cluster_mcc_at_0.5": [
+     0.14126650042040606,
+     0.31871293832201275
+    ],
+    "ci95_cluster_mcc_at_0.5_discarded": 0,
+    "ci95_naive_auroc": [
+     0.6991712502358247,
+     0.7754981825580872
+    ],
+    "ci95_naive_auroc_discarded": 0,
+    "ci95_naive_average_precision": [
+     0.15748164850528076,
+     0.23848760123358045
+    ],
+    "ci95_naive_average_precision_discarded": 0,
+    "ci95_naive_mcc_at_0.5": [
+     0.19131456994299176,
+     0.27390884989642555
+    ],
+    "ci95_naive_mcc_at_0.5_discarded": 0
+   },
+   "unseen_pair": {
+    "n": 648,
+    "n_positive": 48,
+    "positive_rate": 0.07407407407407407,
+    "auroc": 0.7004861111111111,
+    "auroc_published": 0.7004861111111111,
+    "auroc_matches_published": true,
+    "average_precision": 0.18282253024431497,
+    "mcc_at_0.5": 0.18898223650461363,
+    "confusion_at_0.5": {
+     "tp": 24,
+     "fp": 120,
+     "tn": 480,
+     "fn": 24
+    },
+    "cluster_unit": "drug",
+    "n_clusters": 54,
+    "ci95_cluster_auroc": [
+     0.5999451619356376,
+     0.7836052718643911
+    ],
+    "ci95_cluster_auroc_discarded": 0,
+    "ci95_cluster_average_precision": [
+     0.09358884082452484,
+     0.3405885662130026
+    ],
+    "ci95_cluster_average_precision_discarded": 0,
+    "ci95_cluster_mcc_at_0.5": [
+     0.07662650277008289,
+     0.3056838143550033
+    ],
+    "ci95_cluster_mcc_at_0.5_discarded": 0,
+    "ci95_naive_auroc": [
+     0.6174330222757375,
+     0.7847625292276829
+    ],
+    "ci95_naive_auroc_discarded": 0,
+    "ci95_naive_average_precision": [
+     0.11908020124271793,
+     0.28062383005576946
+    ],
+    "ci95_naive_average_precision_discarded": 0,
+    "ci95_naive_mcc_at_0.5": [
+     0.09609551376150768,
+     0.28489529134196717
+    ],
+    "ci95_naive_mcc_at_0.5_discarded": 0
+   }
+  },
+  "attnonly": {
+   "unseen_strain": {
+    "n": 2604,
+    "n_positive": 290,
+    "positive_rate": 0.11136712749615975,
+    "auroc": 0.8875152743420857,
+    "auroc_published": 0.8875152743420857,
+    "auroc_matches_published": true,
+    "average_precision": 0.7341352500893442,
+    "mcc_at_0.5": 0.5622806769477777,
+    "confusion_at_0.5": {
+     "tp": 224,
+     "fp": 225,
+     "tn": 2089,
+     "fn": 66
+    },
+    "cluster_unit": "strain",
+    "n_clusters": 12,
+    "ci95_cluster_auroc": [
+     0.7886619142574421,
+     0.9816721309528675
+    ],
+    "ci95_cluster_auroc_discarded": 0,
+    "ci95_cluster_average_precision": [
+     0.620667143311713,
+     0.9018657024528351
+    ],
+    "ci95_cluster_average_precision_discarded": 0,
+    "ci95_cluster_mcc_at_0.5": [
+     0.4212179039982856,
+     0.7160804908048407
+    ],
+    "ci95_cluster_mcc_at_0.5_discarded": 0,
+    "ci95_naive_auroc": [
+     0.8613155654577848,
+     0.912015758689294
+    ],
+    "ci95_naive_auroc_discarded": 0,
+    "ci95_naive_average_precision": [
+     0.6874276825434817,
+     0.7786638192568127
+    ],
+    "ci95_naive_average_precision_discarded": 0,
+    "ci95_naive_mcc_at_0.5": [
+     0.5172686074556606,
+     0.60729039613769
+    ],
+    "ci95_naive_mcc_at_0.5_discarded": 0
+   },
+   "unseen_drug": {
+    "n": 2808,
+    "n_positive": 198,
+    "positive_rate": 0.07051282051282051,
+    "auroc": 0.7714172375091916,
+    "auroc_published": 0.7714172375091916,
+    "auroc_matches_published": true,
+    "average_precision": 0.3962570759237268,
+    "mcc_at_0.5": 0.27950634645229133,
+    "confusion_at_0.5": {
+     "tp": 130,
+     "fp": 515,
+     "tn": 2095,
+     "fn": 68
+    },
+    "cluster_unit": "drug",
+    "n_clusters": 54,
+    "ci95_cluster_auroc": [
+     0.622901844935573,
+     0.8783673452356934
+    ],
+    "ci95_cluster_auroc_discarded": 0,
+    "ci95_cluster_average_precision": [
+     0.07889296375985039,
+     0.699606185763626
+    ],
+    "ci95_cluster_average_precision_discarded": 0,
+    "ci95_cluster_mcc_at_0.5": [
+     0.1212602606868129,
+     0.4448947155798618
+    ],
+    "ci95_cluster_mcc_at_0.5_discarded": 0,
+    "ci95_naive_auroc": [
+     0.7311906323755153,
+     0.8117363874162157
+    ],
+    "ci95_naive_auroc_discarded": 0,
+    "ci95_naive_average_precision": [
+     0.3331887157201497,
+     0.4608119999709151
+    ],
+    "ci95_naive_average_precision_discarded": 0,
+    "ci95_naive_mcc_at_0.5": [
+     0.23623234107229532,
+     0.3242296123666853
+    ],
+    "ci95_naive_mcc_at_0.5_discarded": 0
+   },
+   "unseen_pair": {
+    "n": 648,
+    "n_positive": 48,
+    "positive_rate": 0.07407407407407407,
+    "auroc": 0.7496875,
+    "auroc_published": 0.7496875,
+    "auroc_matches_published": true,
+    "average_precision": 0.36826200605449827,
+    "mcc_at_0.5": 0.27378259641259217,
+    "confusion_at_0.5": {
+     "tp": 26,
+     "fp": 87,
+     "tn": 513,
+     "fn": 22
+    },
+    "cluster_unit": "drug",
+    "n_clusters": 54,
+    "ci95_cluster_auroc": [
+     0.611959672942047,
+     0.8573336037395879
+    ],
+    "ci95_cluster_auroc_discarded": 0,
+    "ci95_cluster_average_precision": [
+     0.09077477995290063,
+     0.649642313724347
+    ],
+    "ci95_cluster_average_precision_discarded": 0,
+    "ci95_cluster_mcc_at_0.5": [
+     0.11031961728862742,
+     0.45693581219415974
+    ],
+    "ci95_cluster_mcc_at_0.5_discarded": 0,
+    "ci95_naive_auroc": [
+     0.6654409539009856,
+     0.8322410482246865
+    ],
+    "ci95_naive_auroc_discarded": 0,
+    "ci95_naive_average_precision": [
+     0.23885181773224942,
+     0.5061030988996719
+    ],
+    "ci95_naive_average_precision_discarded": 0,
+    "ci95_naive_mcc_at_0.5": [
+     0.17088869992421865,
+     0.3739800391924518
+    ],
+    "ci95_naive_mcc_at_0.5_discarded": 0
+   }
+  }
+ }
+}

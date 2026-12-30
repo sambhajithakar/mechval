@@ -1,0 +1,940 @@
+{
+ "what": "enzyme-ablation control (prespecified) and positive control (post hoc)",
+ "prespecification": "controls/PRESPEC-ADDENDUM-CONTROLS.md, written before this ran",
+ "seed": 20261229,
+ "n_random_draws": 200,
+ "variants": {
+  "drughead": {
+   "ablation": {
+    "n_rows_scored": 32,
+    "n_rows_missing": 0,
+    "missing": [],
+    "median_delta_true": 0.0,
+    "max_abs_delta_true": 7.987022399902344e-06,
+    "n_rows_p_le_0.05": 0,
+    "per_row": [
+     {
+      "drug": "Artemisinin",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.9994118213653564,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 2.384185791015625e-07,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 8,
+      "n_proteins": 4645,
+      "p_full": 0.9999499320983887,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 0.0,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_010509075.1",
+      "n_reference": 1,
+      "n_proteins": 2037,
+      "p_full": 0.9999383687973022,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 1.1920928955078125e-07,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 4,
+      "n_proteins": 4338,
+      "p_full": 0.9999494552612305,
+      "delta_true": 1.1920928955078125e-07,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 1.1920928955078125e-07,
+      "p_empirical_two_sided": 0.255
+     },
+     {
+      "drug": "Danazol",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.9922264814376831,
+      "delta_true": 0.0,
+      "delta_random_median": -1.1920928955078125e-07,
+      "delta_random_absmax": 2.2649765014648438e-06,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Deflazacort",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.5467629432678223,
+      "delta_true": -7.152557373046875e-06,
+      "delta_random_median": -6.705522537231445e-06,
+      "delta_random_absmax": 0.0017992854118347168,
+      "p_empirical_two_sided": 0.485
+     },
+     {
+      "drug": "Diacetamate",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 9,
+      "n_proteins": 4645,
+      "p_full": 0.9968055486679077,
+      "delta_true": 1.1920928955078125e-07,
+      "delta_random_median": -2.384185791015625e-07,
+      "delta_random_absmax": 2.384185791015625e-06,
+      "p_empirical_two_sided": 0.955
+     },
+     {
+      "drug": "Diacetamate",
+      "assembly": "GCF_010509075.1",
+      "n_reference": 1,
+      "n_proteins": 2037,
+      "p_full": 0.9959558248519897,
+      "delta_true": 7.152557373046875e-07,
+      "delta_random_median": -5.960464477539063e-08,
+      "delta_random_absmax": 4.649162292480469e-06,
+      "p_empirical_two_sided": 0.305
+     },
+     {
+      "drug": "Diacetamate",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 4,
+      "n_proteins": 4338,
+      "p_full": 0.9967754483222961,
+      "delta_true": 2.384185791015625e-07,
+      "delta_random_median": -1.1920928955078125e-07,
+      "delta_random_absmax": 5.066394805908203e-06,
+      "p_empirical_two_sided": 0.765
+     },
+     {
+      "drug": "Diflorasone Diacetate",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.9503369331359863,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 3.165006637573242e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Diltiazem",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.5301356911659241,
+      "delta_true": -1.1920928955078125e-07,
+      "delta_random_median": -5.960464477539063e-08,
+      "delta_random_absmax": 0.00021594762802124023,
+      "p_empirical_two_sided": 0.465
+     },
+     {
+      "drug": "Drospirenone",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 1,
+      "n_proteins": 4338,
+      "p_full": 0.4685492515563965,
+      "delta_true": -1.043081283569336e-06,
+      "delta_random_median": -1.1920928955078125e-07,
+      "delta_random_absmax": 0.00011089444160461426,
+      "p_empirical_two_sided": 0.205
+     },
+     {
+      "drug": "Entacapone",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.997361958026886,
+      "delta_true": -1.1920928955078125e-07,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 3.6954879760742188e-06,
+      "p_empirical_two_sided": 0.665
+     },
+     {
+      "drug": "Entacapone",
+      "assembly": "GCF_010509075.1",
+      "n_reference": 1,
+      "n_proteins": 2037,
+      "p_full": 0.9958712458610535,
+      "delta_true": 5.960464477539062e-07,
+      "delta_random_median": -1.1920928955078125e-07,
+      "delta_random_absmax": 1.3113021850585938e-05,
+      "p_empirical_two_sided": 0.345
+     },
+     {
+      "drug": "Famciclovir",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 5,
+      "n_proteins": 4645,
+      "p_full": 0.9788154363632202,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 7.808208465576172e-06,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Famciclovir",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 3,
+      "n_proteins": 4338,
+      "p_full": 0.9689710140228271,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 0.0015009045600891113,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Levonorgestrel",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.9094333648681641,
+      "delta_true": -1.1920928955078125e-07,
+      "delta_random_median": -1.1920928955078125e-07,
+      "delta_random_absmax": 0.00019556283950805664,
+      "p_empirical_two_sided": 0.775
+     },
+     {
+      "drug": "Levonorgestrel",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 1,
+      "n_proteins": 4338,
+      "p_full": 0.8714872002601624,
+      "delta_true": -5.960464477539063e-08,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 0.0001506805419921875,
+      "p_empirical_two_sided": 0.415
+     },
+     {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.980732262134552,
+      "delta_true": -1.7285346984863281e-06,
+      "delta_random_median": -1.1324882507324219e-06,
+      "delta_random_absmax": 5.21540641784668e-05,
+      "p_empirical_two_sided": 0.455
+     },
+     {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_010509075.1",
+      "n_reference": 1,
+      "n_proteins": 2037,
+      "p_full": 0.975404679775238,
+      "delta_true": -2.384185791015625e-07,
+      "delta_random_median": -3.5762786865234375e-07,
+      "delta_random_absmax": 8.946657180786133e-05,
+      "p_empirical_two_sided": 0.67
+     },
+     {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 2,
+      "n_proteins": 4338,
+      "p_full": 0.9831827878952026,
+      "delta_true": -1.8477439880371094e-06,
+      "delta_random_median": -7.748603820800781e-07,
+      "delta_random_absmax": 0.0006857514381408691,
+      "p_empirical_two_sided": 0.405
+     },
+     {
+      "drug": "Norethindrone acetate",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.9842478036880493,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 1.4901161193847656e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Norethindrone acetate",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 1,
+      "n_proteins": 4338,
+      "p_full": 0.9784653782844543,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 4.947185516357422e-06,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Pantoprazole",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 4,
+      "n_proteins": 4338,
+      "p_full": 0.9999997615814209,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 0.0,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Pericyazine",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.4734824597835541,
+      "delta_true": -4.76837158203125e-07,
+      "delta_random_median": -2.384185791015625e-07,
+      "delta_random_absmax": 2.5898218154907227e-05,
+      "p_empirical_two_sided": 0.39
+     },
+     {
+      "drug": "Pericyazine",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 1,
+      "n_proteins": 4338,
+      "p_full": 0.42002061009407043,
+      "delta_true": -6.854534149169922e-07,
+      "delta_random_median": -4.172325134277344e-07,
+      "delta_random_absmax": 0.008838027715682983,
+      "p_empirical_two_sided": 0.455
+     },
+     {
+      "drug": "Phenazopyridine",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.9749450087547302,
+      "delta_true": 0.0,
+      "delta_random_median": -1.7881393432617188e-07,
+      "delta_random_absmax": 1.9729137420654297e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Racecadotril",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 8,
+      "n_proteins": 4645,
+      "p_full": 0.9828422665596008,
+      "delta_true": -7.987022399902344e-06,
+      "delta_random_median": -4.291534423828125e-06,
+      "delta_random_absmax": 0.0001271367073059082,
+      "p_empirical_two_sided": 0.305
+     },
+     {
+      "drug": "Roxatidine acetate",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 5,
+      "n_proteins": 4645,
+      "p_full": 0.9754026532173157,
+      "delta_true": 0.0,
+      "delta_random_median": -1.1920928955078125e-07,
+      "delta_random_absmax": 6.181001663208008e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Sulfasalazine",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.9790159463882446,
+      "delta_true": -5.364418029785156e-07,
+      "delta_random_median": -5.364418029785156e-07,
+      "delta_random_absmax": 2.193450927734375e-05,
+      "p_empirical_two_sided": 0.565
+     },
+     {
+      "drug": "Tinidazole",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 3,
+      "n_proteins": 4645,
+      "p_full": 0.9897560477256775,
+      "delta_true": -4.76837158203125e-07,
+      "delta_random_median": -8.344650268554688e-07,
+      "delta_random_absmax": 1.3887882232666016e-05,
+      "p_empirical_two_sided": 0.765
+     },
+     {
+      "drug": "Tinidazole",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 2,
+      "n_proteins": 4338,
+      "p_full": 0.9904325604438782,
+      "delta_true": -1.1324882507324219e-06,
+      "delta_random_median": -5.364418029785156e-07,
+      "delta_random_absmax": 1.6391277313232422e-05,
+      "p_empirical_two_sided": 0.355
+     }
+    ]
+   }
+  },
+  "attnonly": {
+   "ablation": {
+    "n_rows_scored": 32,
+    "n_rows_missing": 0,
+    "missing": [],
+    "median_delta_true": 0.0,
+    "max_abs_delta_true": 0.0002942383289337158,
+    "n_rows_p_le_0.05": 0,
+    "per_row": [
+     {
+      "drug": "Artemisinin",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.9955239295959473,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 7.450580596923828e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 8,
+      "n_proteins": 4645,
+      "p_full": 0.9955459833145142,
+      "delta_true": -1.1920928955078125e-07,
+      "delta_random_median": -1.1920928955078125e-07,
+      "delta_random_absmax": 0.0007069706916809082,
+      "p_empirical_two_sided": 0.845
+     },
+     {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_010509075.1",
+      "n_reference": 1,
+      "n_proteins": 2037,
+      "p_full": 0.997480571269989,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 1.1920928955078125e-07,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 4,
+      "n_proteins": 4338,
+      "p_full": 0.9966896772384644,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 2.855062484741211e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Danazol",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.9873752593994141,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 4.661083221435547e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Deflazacort",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.33109498023986816,
+      "delta_true": 0.0002942383289337158,
+      "delta_random_median": 8.046627044677734e-05,
+      "delta_random_absmax": 0.0008557736873626709,
+      "p_empirical_two_sided": 0.175
+     },
+     {
+      "drug": "Diacetamate",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 9,
+      "n_proteins": 4645,
+      "p_full": 0.9946348667144775,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 0.00014668703079223633,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Diacetamate",
+      "assembly": "GCF_010509075.1",
+      "n_reference": 1,
+      "n_proteins": 2037,
+      "p_full": 0.9968439340591431,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 0.002525031566619873,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Diacetamate",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 4,
+      "n_proteins": 4338,
+      "p_full": 0.9953998923301697,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 2.855062484741211e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Diflorasone Diacetate",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.8464951515197754,
+      "delta_true": 4.5418739318847656e-05,
+      "delta_random_median": -8.851289749145508e-06,
+      "delta_random_absmax": 0.00014603137969970703,
+      "p_empirical_two_sided": 0.215
+     },
+     {
+      "drug": "Diltiazem",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.3961348533630371,
+      "delta_true": 0.00013384222984313965,
+      "delta_random_median": 3.953278064727783e-05,
+      "delta_random_absmax": 0.0007395744323730469,
+      "p_empirical_two_sided": 0.33
+     },
+     {
+      "drug": "Drospirenone",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 1,
+      "n_proteins": 4338,
+      "p_full": 0.41572579741477966,
+      "delta_true": 4.801154136657715e-05,
+      "delta_random_median": 2.9921531677246094e-05,
+      "delta_random_absmax": 0.0006683468818664551,
+      "p_empirical_two_sided": 0.61
+     },
+     {
+      "drug": "Entacapone",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.993732750415802,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 9.202957153320312e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Entacapone",
+      "assembly": "GCF_010509075.1",
+      "n_reference": 1,
+      "n_proteins": 2037,
+      "p_full": 0.9964099526405334,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 0.00011152029037475586,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Famciclovir",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 5,
+      "n_proteins": 4645,
+      "p_full": 0.8612731099128723,
+      "delta_true": 1.1920928955078125e-07,
+      "delta_random_median": -1.0699033737182617e-05,
+      "delta_random_absmax": 0.0003412961959838867,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Famciclovir",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 3,
+      "n_proteins": 4338,
+      "p_full": 0.8507419228553772,
+      "delta_true": 1.3887882232666016e-05,
+      "delta_random_median": -1.4066696166992188e-05,
+      "delta_random_absmax": 0.0004729032516479492,
+      "p_empirical_two_sided": 0.78
+     },
+     {
+      "drug": "Levonorgestrel",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.8243927955627441,
+      "delta_true": -1.9669532775878906e-05,
+      "delta_random_median": -4.857778549194336e-06,
+      "delta_random_absmax": 0.0002276897430419922,
+      "p_empirical_two_sided": 0.585
+     },
+     {
+      "drug": "Levonorgestrel",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 1,
+      "n_proteins": 4338,
+      "p_full": 0.8076549768447876,
+      "delta_true": -1.5854835510253906e-05,
+      "delta_random_median": -1.5527009963989258e-05,
+      "delta_random_absmax": 0.00016772747039794922,
+      "p_empirical_two_sided": 0.725
+     },
+     {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.9428689479827881,
+      "delta_true": -7.748603820800781e-07,
+      "delta_random_median": -4.6193599700927734e-06,
+      "delta_random_absmax": 0.00012451410293579102,
+      "p_empirical_two_sided": 0.78
+     },
+     {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_010509075.1",
+      "n_reference": 1,
+      "n_proteins": 2037,
+      "p_full": 0.9454964399337769,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 0.001733243465423584,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 2,
+      "n_proteins": 4338,
+      "p_full": 0.9462240934371948,
+      "delta_true": -4.76837158203125e-07,
+      "delta_random_median": -3.993511199951172e-06,
+      "delta_random_absmax": 0.00013899803161621094,
+      "p_empirical_two_sided": 0.825
+     },
+     {
+      "drug": "Norethindrone acetate",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.8860775828361511,
+      "delta_true": -8.106231689453125e-06,
+      "delta_random_median": -5.841255187988281e-06,
+      "delta_random_absmax": 0.00010603666305541992,
+      "p_empirical_two_sided": 0.49
+     },
+     {
+      "drug": "Norethindrone acetate",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 1,
+      "n_proteins": 4338,
+      "p_full": 0.8799678087234497,
+      "delta_true": -1.233816146850586e-05,
+      "delta_random_median": -6.586313247680664e-06,
+      "delta_random_absmax": 0.00011610984802246094,
+      "p_empirical_two_sided": 0.35
+     },
+     {
+      "drug": "Pantoprazole",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 4,
+      "n_proteins": 4338,
+      "p_full": 0.9965223073959351,
+      "delta_true": 0.0,
+      "delta_random_median": 0.0,
+      "delta_random_absmax": 6.127357482910156e-05,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Pericyazine",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.16404208540916443,
+      "delta_true": 4.042685031890869e-05,
+      "delta_random_median": 2.987682819366455e-05,
+      "delta_random_absmax": 0.0007134079933166504,
+      "p_empirical_two_sided": 0.515
+     },
+     {
+      "drug": "Pericyazine",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 1,
+      "n_proteins": 4338,
+      "p_full": 0.14985956251621246,
+      "delta_true": 4.1112303733825684e-05,
+      "delta_random_median": 2.925097942352295e-05,
+      "delta_random_absmax": 0.000707581639289856,
+      "p_empirical_two_sided": 0.445
+     },
+     {
+      "drug": "Phenazopyridine",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 1,
+      "n_proteins": 4645,
+      "p_full": 0.9402551054954529,
+      "delta_true": -5.960464477539063e-08,
+      "delta_random_median": -5.364418029785156e-07,
+      "delta_random_absmax": 0.0003281831741333008,
+      "p_empirical_two_sided": 0.785
+     },
+     {
+      "drug": "Racecadotril",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 8,
+      "n_proteins": 4645,
+      "p_full": 0.9147908091545105,
+      "delta_true": -6.604194641113281e-05,
+      "delta_random_median": -1.627206802368164e-05,
+      "delta_random_absmax": 0.00014162063598632812,
+      "p_empirical_two_sided": 0.06
+     },
+     {
+      "drug": "Roxatidine acetate",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 5,
+      "n_proteins": 4645,
+      "p_full": 0.8607771992683411,
+      "delta_true": -1.043081283569336e-05,
+      "delta_random_median": -1.4066696166992188e-05,
+      "delta_random_absmax": 0.0002970695495605469,
+      "p_empirical_two_sided": 0.88
+     },
+     {
+      "drug": "Sulfasalazine",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 2,
+      "n_proteins": 4645,
+      "p_full": 0.9516753554344177,
+      "delta_true": -1.1920928955078125e-07,
+      "delta_random_median": -3.0994415283203125e-06,
+      "delta_random_absmax": 0.0007186532020568848,
+      "p_empirical_two_sided": 0.86
+     },
+     {
+      "drug": "Tinidazole",
+      "assembly": "GCF_000011065.1",
+      "n_reference": 3,
+      "n_proteins": 4645,
+      "p_full": 0.9746811389923096,
+      "delta_true": 0.0,
+      "delta_random_median": -2.3245811462402344e-06,
+      "delta_random_absmax": 0.00019407272338867188,
+      "p_empirical_two_sided": 1.0
+     },
+     {
+      "drug": "Tinidazole",
+      "assembly": "GCF_013009555.1",
+      "n_reference": 2,
+      "n_proteins": 4338,
+      "p_full": 0.9787028431892395,
+      "delta_true": 0.0,
+      "delta_random_median": -4.76837158203125e-07,
+      "delta_random_absmax": 0.0002186894416809082,
+      "p_empirical_two_sided": 1.0
+     }
+    ]
+   }
+  }
+ },
+ "positive_control": {
+  "status": "POST HOC - not in the original prespecification",
+  "what": "leave-one-row-out logistic probe on the frozen ESM-C vectors, scored on the same rows and the same candidate sets as endpoint A",
+  "caveat": "the probe is supervised on the reference class, which the model never was; it bounds what these rows can detect, it is not a comparison with the model",
+  "n_rows": 32,
+  "hit_at_1": 0.0,
+  "hit_at_3": 0.0,
+  "hit_at_5": 0.09375,
+  "median_best_rank": 12.0,
+  "per_row": [
+   {
+    "drug": "Artemisinin",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 3682,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Bisacodyl",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 7,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Bisacodyl",
+    "assembly": "GCF_010509075.1",
+    "best_rank": 12,
+    "n_candidates": 2037
+   },
+   {
+    "drug": "Bisacodyl",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 6,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Danazol",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 16,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Deflazacort",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 16,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Diacetamate",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 7,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Diacetamate",
+    "assembly": "GCF_010509075.1",
+    "best_rank": 12,
+    "n_candidates": 2037
+   },
+   {
+    "drug": "Diacetamate",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 6,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Diflorasone Diacetate",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 16,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Diltiazem",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 34,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Drospirenone",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 9,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Entacapone",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 24,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Entacapone",
+    "assembly": "GCF_010509075.1",
+    "best_rank": 5,
+    "n_candidates": 2037
+   },
+   {
+    "drug": "Famciclovir",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 4,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Famciclovir",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 10,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Levonorgestrel",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 17,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Levonorgestrel",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 9,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Nitrendipine",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 25,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Nitrendipine",
+    "assembly": "GCF_010509075.1",
+    "best_rank": 5,
+    "n_candidates": 2037
+   },
+   {
+    "drug": "Nitrendipine",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 38,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Norethindrone acetate",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 17,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Norethindrone acetate",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 9,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Pantoprazole",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 6,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Pericyazine",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 13,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Pericyazine",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 9,
+    "n_candidates": 4338
+   },
+   {
+    "drug": "Phenazopyridine",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 3682,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Racecadotril",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 8,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Roxatidine acetate",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 8,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Sulfasalazine",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 29,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Tinidazole",
+    "assembly": "GCF_000011065.1",
+    "best_rank": 25,
+    "n_candidates": 4645
+   },
+   {
+    "drug": "Tinidazole",
+    "assembly": "GCF_013009555.1",
+    "best_rank": 38,
+    "n_candidates": 4338
+   }
+  ]
+ }
+}
