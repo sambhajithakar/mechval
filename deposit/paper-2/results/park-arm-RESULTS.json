@@ -1,0 +1,374 @@
+{
+  "run": "Kaggle drsambhajithakar/notebookf3e752b83b version 3, finished 2026-12-29, 4 h 23 m, 0 errors",
+  "zip_sha256": "471bacdfaf96054e1353206a24b104d71a2ee0e18efe9e5e25319481697d5162",
+  "prespec": "Amendment 7: no target-protein line; candidate set is Park et al.'s own KO filter; a row whose reference protein the filter drops is uncoverable, counted in the coverage denominator and never scored as a miss.",
+  "rows_total": 32,
+  "scored": 0,
+  "uncoverable": 32,
+  "hit_at_k": "UNDEFINED - coverage is zero, so hit@1/3/5 cannot be computed. This is not a hit@k of zero.",
+  "candidate_pool_sizes": {
+    "GCF_000011065.1": 660,
+    "GCF_010509075.1": 361,
+    "GCF_013009555.1": 645
+  },
+  "proteome_sizes": {
+    "GCF_000011065.1": 4645,
+    "GCF_010509075.1": 2037,
+    "GCF_013009555.1": 4338
+  },
+  "reference_proteins_in_pool": 0,
+  "reference_proteins_total": 26,
+  "user_defined_proteins_anywhere": 0,
+  "cross_check_against_their_shipped_example": {
+    "example": "Diltiazem x Bacteroides thetaiotaomicron VPI-5482 (= GCF_000011065.1), shipped in the repository and included in this zip",
+    "their_pool": 672,
+    "our_pool": 660,
+    "shared": 657,
+    "note": "The one reference protein in that example, WP_008760980.1, is marked user_defined=True there, i.e. it entered the pool only because it was injected. Their own automatic filter does not select it either. The 15/3 difference between the pools is KOfam database drift (ours: archive 2026-01-01), not a different method."
+  },
+  "denominator_caveat": "Park et al. rank within their KO-filtered set (361-660 proteins); our own endpoint A ranks within the whole proteome (2,037-4,645). The denominators are not the same.",
+  "rows": [
+    {
+      "drug": "Artemisinin",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 8,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_010509075.1",
+      "pool": 361,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Bisacodyl",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 4,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Danazol",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Deflazacort",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 2,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Diacetamate",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 9,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Diacetamate",
+      "assembly": "GCF_010509075.1",
+      "pool": 361,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Diacetamate",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 4,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Diflorasone_Diacetate",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 2,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Diltiazem",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Drospirenone",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Entacapone",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 2,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Entacapone",
+      "assembly": "GCF_010509075.1",
+      "pool": 361,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Famciclovir",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 5,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Famciclovir",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 3,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Levonorgestrel",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Levonorgestrel",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 2,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_010509075.1",
+      "pool": 361,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Nitrendipine",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 2,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Norethindrone_acetate",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Norethindrone_acetate",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Pantoprazole",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 4,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Pericyazine",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Pericyazine",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Phenazopyridine",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 1,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Racecadotril",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 8,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Roxatidine_acetate",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 5,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Sulfasalazine",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 2,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Tinidazole",
+      "assembly": "GCF_000011065.1",
+      "pool": 660,
+      "n_reference": 3,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    },
+    {
+      "drug": "Tinidazole",
+      "assembly": "GCF_013009555.1",
+      "pool": 645,
+      "n_reference": 2,
+      "reference_in_pool": [],
+      "status": "uncoverable"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-29",
+      "what": "n_reference was 0 for four rows whose drug name contains a space; the per-row join used the output directory name (underscored) and so found no reference proteins for them.",
+      "rows_corrected": [
+        {
+          "drug": "Diflorasone_Diacetate",
+          "assembly": "GCF_000011065.1",
+          "was": 0,
+          "now": 2
+        },
+        {
+          "drug": "Norethindrone_acetate",
+          "assembly": "GCF_000011065.1",
+          "was": 0,
+          "now": 1
+        },
+        {
+          "drug": "Norethindrone_acetate",
+          "assembly": "GCF_013009555.1",
+          "was": 0,
+          "now": 1
+        },
+        {
+          "drug": "Roxatidine_acetate",
+          "assembly": "GCF_000011065.1",
+          "was": 0,
+          "now": 5
+        }
+      ],
+      "effect_on_the_result": "None. Coverage is 0 scored / 32 uncoverable either way: the zero rests on the assembly-level check of all 26 distinct reference accessions against the three KO-filtered pools, which does not use drug names at all. reference_in_pool stays empty for every row."
+    }
+  ],
+  "why_uncoverable": {
+    "method": "KofamScan annotation re-run here with pyhmmer over all 28,036 KOfam profiles, each KO at its own ko_list threshold and score_type, then Park et al.'s shipped \"valid metabolism kos (260513).txt\" allow-list of 6,552 KOs. Script ko_scan.py, per-protein evidence in ko-scan-reference-proteins.json.",
+    "database_caveat": "The pinned archive 2026-01-01 returns 403 to this container, so the current KOfam release (2026-11-30) was used.",
+    "validation": {
+      "pool_controls": "176 of 180 pass the allow-list",
+      "nonpool_controls": "0 of 180 pass the allow-list",
+      "note": "The four pool-control misses are attributed to the database-version difference. The separation is otherwise clean, so the filter is reproduced."
+    },
+    "reference_proteins": {
+      "total": 26,
+      "no_ko_at_all": 21,
+      "ko_outside_allow_list": 5,
+      "ko_in_allow_list": 0
+    },
+    "the_five": [
+      {
+        "protein": "WP_008760470.1",
+        "assembly": "GCF_000011065.1",
+        "ko": "K03930",
+        "score": 197.4,
+        "definition": "putative tributyrin esterase [EC:3.1.1.-]"
+      },
+      {
+        "protein": "WP_008764318.1",
+        "assembly": "GCF_000011065.1",
+        "ko": "K05970",
+        "score": 634.6,
+        "definition": "sialate O-acetylesterase [EC:3.1.1.53]"
+      },
+      {
+        "protein": "WP_011108638.1",
+        "assembly": "GCF_000011065.1",
+        "ko": "K06889",
+        "score": 194.3,
+        "definition": "uncharacterized protein"
+      },
+      {
+        "protein": "WP_011108647.1",
+        "assembly": "GCF_000011065.1",
+        "ko": "K05970",
+        "score": 534.5,
+        "definition": "sialate O-acetylesterase [EC:3.1.1.53]"
+      },
+      {
+        "protein": "WP_007837630.1",
+        "assembly": "GCF_013009555.1",
+        "ko": "K03930",
+        "score": 191.6,
+        "definition": "putative tributyrin esterase [EC:3.1.1.-]"
+      }
+    ],
+    "conclusion": "The dominant cause is no confident KO assignment at all (21 of 26), not mis-categorisation. WP_008760980.1, the reference protein for the Diltiazem row Park et al. ship as their worked example, is one of the 21."
+  }
+}

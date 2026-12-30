@@ -1,0 +1,48 @@
+{
+ "seed": 20261217,
+ "epochs": 8,
+ "scope": {
+  "assemblies_embedded": 64,
+  "assemblies_mapped": 64,
+  "bags_buildable_with_a_full_embedding_set": 17344,
+  "bags_used": 17344,
+  "bags_dropped_for_want_of_an_embedding": 0
+ },
+ "variant": "drughead",
+ "drug_in_head": true,
+ "n_bags": 17344,
+ "n_depleted": 1791,
+ "pos_weight": 8.683975219726562,
+ "drug_features": "Morgan r=2 2048 bits",
+ "note": "AUROC on depletion is a sanity check, never the paper's claim. The claim is the attribution, scored in step 08 against reference sets this model never saw.",
+ "epoch_loss": [
+  0.72929,
+  0.55007,
+  0.52483,
+  0.50928,
+  0.49113,
+  0.47963,
+  0.46984,
+  0.4562
+ ],
+ "regimes": {
+  "unseen_strain": {
+   "n": 2604,
+   "n_positive": 290,
+   "loss": 1.04253,
+   "auroc": 0.8892885882037374
+  },
+  "unseen_drug": {
+   "n": 2808,
+   "n_positive": 198,
+   "loss": 1.17552,
+   "auroc": 0.73914625178993
+  },
+  "unseen_pair": {
+   "n": 648,
+   "n_positive": 48,
+   "loss": 1.33193,
+   "auroc": 0.7004861111111111
+  }
+ }
+}

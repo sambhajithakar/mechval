@@ -1,0 +1,4906 @@
+{
+ "GCF_000011065.1|REF|WP_008760470.1": {
+  "kos": [
+   [
+    "K03930",
+    197.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_008760532.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_008760980.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_008761827.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_008764054.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_008764318.1": {
+  "kos": [
+   [
+    "K05970",
+    634.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_008765867.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_008765905.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_008766053.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_011107566.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_011107774.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_011108120.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_011108257.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_011108638.1": {
+  "kos": [
+   [
+    "K06889",
+    194.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_011108647.1": {
+  "kos": [
+   [
+    "K05970",
+    534.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|REF|WP_016267339.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|POOL|WP_008767053.1": {
+  "kos": [
+   [
+    "K00796",
+    385.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00796",
+    385.7,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008762922.1": {
+  "kos": [
+   [
+    "K00215",
+    207.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00215",
+    207.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011107289.1": {
+  "kos": [
+   [
+    "K16870",
+    166.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K16870",
+    166.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760642.1": {
+  "kos": [
+   [
+    "K01804",
+    648.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01804",
+    648.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008761037.1": {
+  "kos": [
+   [
+    "K00053",
+    413.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00053",
+    413.5,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108626.1": {
+  "kos": [
+   [
+    "K05988",
+    669.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05988",
+    669.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008761512.1": {
+  "kos": [
+   [
+    "K00041",
+    649.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00041",
+    649.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_010538528.1": {
+  "kos": [
+   [
+    "K02121",
+    109.2,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02121",
+    109.2,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011109092.1": {
+  "kos": [
+   [
+    "K00331",
+    305.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00331",
+    305.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760838.1": {
+  "kos": [
+   [
+    "K03474",
+    341.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03474",
+    341.0,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108282.1": {
+  "kos": [
+   [
+    "K12524",
+    1055.6,
+    "full"
+   ],
+   [
+    "K00928",
+    391.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K12524",
+    1055.6,
+    "full"
+   ],
+   [
+    "K00928",
+    391.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008764493.1": {
+  "kos": [
+   [
+    "K07405",
+    559.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K07405",
+    559.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760379.1": {
+  "kos": [
+   [
+    "K06001",
+    769.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K06001",
+    769.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008761391.1": {
+  "kos": [
+   [
+    "K02109",
+    102.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02109",
+    102.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011107660.1": {
+  "kos": [
+   [
+    "K00033",
+    738.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00033",
+    738.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011107411.1": {
+  "kos": [
+   [
+    "K02108",
+    253.2,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02108",
+    253.2,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008761033.1": {
+  "kos": [
+   [
+    "K01687",
+    857.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01687",
+    857.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008765067.1": {
+  "kos": [
+   [
+    "K00820",
+    852.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00820",
+    852.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008761416.1": {
+  "kos": [
+   [
+    "K00609",
+    353.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00609",
+    353.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108784.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|POOL|WP_011107447.1": {
+  "kos": [
+   [
+    "K01805",
+    707.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01805",
+    707.0,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760845.1": {
+  "kos": [
+   [
+    "K00940",
+    178.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00940",
+    178.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108918.1": {
+  "kos": [
+   [
+    "K01929",
+    466.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01929",
+    466.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008762395.1": {
+  "kos": [
+   [
+    "K01433",
+    432.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01433",
+    432.0,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008764707.1": {
+  "kos": [
+   [
+    "K00757",
+    102.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00757",
+    102.7,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_105100225.1": {
+  "kos": [
+   [
+    "K00525",
+    537.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00525",
+    537.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_062695757.1": {
+  "kos": [
+   [
+    "K07407",
+    349.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K07407",
+    349.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760854.1": {
+  "kos": [
+   [
+    "K04516",
+    566.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K04516",
+    566.0,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011109031.1": {
+  "kos": [
+   [
+    "K01783",
+    305.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01783",
+    305.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011109102.1": {
+  "kos": [
+   [
+    "K02775",
+    526.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02775",
+    526.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011107307.1": {
+  "kos": [
+   [
+    "K01657",
+    481.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01657",
+    481.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760658.1": {
+  "kos": [
+   [
+    "K01809",
+    183.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01809",
+    183.9,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008764612.1": {
+  "kos": [
+   [
+    "K01737",
+    114.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01737",
+    114.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760623.1": {
+  "kos": [
+   [
+    "K00175",
+    254.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00175",
+    254.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108842.1": {
+  "kos": [
+   [
+    "K01129",
+    324.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01129",
+    324.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008762649.1": {
+  "kos": [
+   [
+    "K01921",
+    323.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01921",
+    323.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008766155.1": {
+  "kos": [
+   [
+    "K00382",
+    491.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00382",
+    491.0,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011107412.1": {
+  "kos": [
+   [
+    "K02111",
+    820.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02111",
+    820.8,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008762826.1": {
+  "kos": [
+   [
+    "K00789",
+    562.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00789",
+    562.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108688.1": {
+  "kos": [
+   [
+    "K15923",
+    1008.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K15923",
+    1008.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008762228.1": {
+  "kos": [
+   [
+    "K01489",
+    148.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01489",
+    148.9,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108947.1": {
+  "kos": [
+   [
+    "K01776",
+    277.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01776",
+    277.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008766746.1": {
+  "kos": [
+   [
+    "K18331",
+    1013.3,
+    "domain"
+   ],
+   [
+    "K00335",
+    827.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00335",
+    827.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108888.1": {
+  "kos": [
+   [
+    "K05349",
+    773.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05349",
+    773.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008763604.1": {
+  "kos": [
+   [
+    "K01588",
+    252.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01588",
+    252.7,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008761731.1": {
+  "kos": [
+   [
+    "K00240",
+    216.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00240",
+    216.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011109091.1": {
+  "kos": [
+   [
+    "K00337",
+    455.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00337",
+    455.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_162303178.1": {
+  "kos": [
+   [
+    "K12373",
+    437.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K12373",
+    437.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008763773.1": {
+  "kos": [
+   [
+    "K01740",
+    764.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01740",
+    764.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011107210.1": {
+  "kos": [
+   [
+    "K01209",
+    469.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01209",
+    469.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008761539.1": {
+  "kos": [
+   [
+    "K07029",
+    241.2,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K07029",
+    241.2,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108750.1": {
+  "kos": [
+   [
+    "K05349",
+    757.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05349",
+    757.0,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760868.1": {
+  "kos": [
+   [
+    "K06881",
+    306.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K06881",
+    306.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108906.1": {
+  "kos": [
+   [
+    "K01787",
+    511.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01787",
+    511.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008760849.1": {
+  "kos": [
+   [
+    "K01803",
+    361.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01803",
+    361.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_048698132.1": {
+  "kos": [
+   [
+    "K07407",
+    102.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K07407",
+    102.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_008764405.1": {
+  "kos": [
+   [
+    "K03644",
+    470.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03644",
+    470.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108085.1": {
+  "kos": [
+   [
+    "K00790",
+    506.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00790",
+    506.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011108613.1": {
+  "kos": [
+   [
+    "K07407",
+    420.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K07407",
+    420.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|POOL|WP_011107554.1": {
+  "kos": [
+   [
+    "K01190",
+    625.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01190",
+    625.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108809.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008765097.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008767386.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011107516.1": {
+  "kos": [
+   [
+    "K03110",
+    464.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_162303076.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008767227.1": {
+  "kos": [
+   [
+    "K18954",
+    154.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008765869.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008764821.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008764147.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108932.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008762699.1": {
+  "kos": [
+   [
+    "K03402",
+    172.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108333.1": {
+  "kos": [
+   [
+    "K03092",
+    489.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108824.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008764107.1": {
+  "kos": [
+   [
+    "K07040",
+    78.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008760389.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011107448.1": {
+  "kos": [
+   [
+    "K08138",
+    622.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008764881.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011107079.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008767799.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_022470046.1": {
+  "kos": [
+   [
+    "K18954",
+    180.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008765632.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108518.1": {
+  "kos": [
+   [
+    "K01991",
+    105.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008767192.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008764645.1": {
+  "kos": [
+   [
+    "K06975",
+    92.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011107696.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008760094.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008761105.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_009039977.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008766760.1": {
+  "kos": [
+   [
+    "K07783",
+    498.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008762345.1": {
+  "kos": [
+   [
+    "K02342",
+    143.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108686.1": {
+  "kos": [
+   [
+    "K05970",
+    505.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008765612.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008762043.1": {
+  "kos": [
+   [
+    "K02994",
+    162.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_162303141.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008767692.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008766786.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_005842196.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_225011954.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108129.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008760336.1": {
+  "kos": [
+   [
+    "K04762",
+    136.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108734.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011107327.1": {
+  "kos": [
+   [
+    "K25180",
+    455.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011107441.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108892.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_022470082.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011109080.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008765092.1": {
+  "kos": [
+   [
+    "K13985",
+    254.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008765585.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108309.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008765741.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011107575.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008767818.1": {
+  "kos": [
+   [
+    "K03328",
+    318.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011107478.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011108950.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008767245.1": {
+  "kos": [
+   [
+    "K03490",
+    266.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008760005.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_011109217.1": {
+  "kos": [
+   [
+    "K01873",
+    1173.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008760630.1": {
+  "kos": [
+   [
+    "K09793",
+    140.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_172461656.1": {
+  "kos": [
+   [
+    "K21573",
+    816.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_000011065.1|NONPOOL|WP_008764437.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|REF|WP_006234232.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|REF|WP_006235630.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|POOL|WP_006236115.1": {
+  "kos": [
+   [
+    "K00099",
+    539.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00099",
+    539.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_239057643.1": {
+  "kos": [
+   [
+    "K13038",
+    599.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K13038",
+    599.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_187367068.1": {
+  "kos": [
+   [
+    "K17836",
+    179.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K17836",
+    179.7,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234135.1": {
+  "kos": [
+   [
+    "K03750",
+    439.4,
+    "domain"
+   ],
+   [
+    "K07219",
+    277.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03750",
+    439.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234098.1": {
+  "kos": [
+   [
+    "K00262",
+    747.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00262",
+    747.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_370510491.1": {
+  "kos": [
+   [
+    "K01595",
+    851.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01595",
+    851.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235308.1": {
+  "kos": [
+   [
+    "K00615",
+    380.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00615",
+    380.3,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_115596153.1": {
+  "kos": [
+   [
+    "K00796",
+    246.2,
+    "domain"
+   ],
+   [
+    "K00950",
+    148.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00796",
+    246.2,
+    "domain"
+   ],
+   [
+    "K00950",
+    148.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_040358993.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|POOL|WP_229026295.1": {
+  "kos": [
+   [
+    "K03526",
+    516.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03526",
+    516.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006236026.1": {
+  "kos": [
+   [
+    "K01783",
+    311.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01783",
+    311.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235142.1": {
+  "kos": [
+   [
+    "K01620",
+    179.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01620",
+    179.0,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235794.1": {
+  "kos": [
+   [
+    "K00266",
+    661.2,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00266",
+    661.2,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_203572364.1": {
+  "kos": [
+   [
+    "K23393",
+    496.9,
+    "domain"
+   ],
+   [
+    "K07009",
+    290.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K23393",
+    496.9,
+    "domain"
+   ],
+   [
+    "K07009",
+    290.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235592.1": {
+  "kos": [
+   [
+    "K01835",
+    406.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01835",
+    406.3,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006233943.1": {
+  "kos": [
+   [
+    "K19221",
+    155.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K19221",
+    155.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006236049.1": {
+  "kos": [
+   [
+    "K14170",
+    373.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K14170",
+    373.8,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235618.1": {
+  "kos": [
+   [
+    "K00615",
+    288.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00615",
+    288.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234694.1": {
+  "kos": [
+   [
+    "K03431",
+    607.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03431",
+    607.5,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_040359773.1": {
+  "kos": [
+   [
+    "K06153",
+    327.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K06153",
+    327.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234337.1": {
+  "kos": [
+   [
+    "K01586",
+    553.1,
+    "full"
+   ],
+   [
+    "K01714",
+    365.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01586",
+    553.1,
+    "full"
+   ],
+   [
+    "K01714",
+    365.0,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006236149.1": {
+  "kos": [
+   [
+    "K00927",
+    621.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00927",
+    621.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234049.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|POOL|WP_006234859.1": {
+  "kos": [
+   [
+    "K00656",
+    1210.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00656",
+    1210.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235182.1": {
+  "kos": [
+   [
+    "K05364",
+    651.5,
+    "full"
+   ],
+   [
+    "K03588",
+    374.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05364",
+    651.5,
+    "full"
+   ],
+   [
+    "K03588",
+    374.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234406.1": {
+  "kos": [
+   [
+    "K01633",
+    123.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01633",
+    123.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234975.1": {
+  "kos": [
+   [
+    "K01770",
+    243.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01770",
+    243.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235820.1": {
+  "kos": [
+   [
+    "K01955",
+    1675.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01955",
+    1675.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235805.1": {
+  "kos": [
+   [
+    "K01933",
+    502.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01933",
+    502.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006236154.1": {
+  "kos": [
+   [
+    "K01788",
+    318.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01788",
+    318.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234166.1": {
+  "kos": [
+   [
+    "K00941",
+    409.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00941",
+    409.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234692.1": {
+  "kos": [
+   [
+    "K02564",
+    343.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02564",
+    343.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006236027.1": {
+  "kos": [
+   [
+    "K00057",
+    420.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00057",
+    420.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235824.1": {
+  "kos": [
+   [
+    "K01515",
+    198.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01515",
+    198.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_040358166.1": {
+  "kos": [
+   [
+    "K03621",
+    344.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03621",
+    344.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235121.1": {
+  "kos": [
+   [
+    "K01934",
+    147.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01934",
+    147.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234444.1": {
+  "kos": [
+   [
+    "K00003",
+    528.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00003",
+    528.3,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235915.1": {
+  "kos": [
+   [
+    "K00602",
+    747.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00602",
+    747.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235885.1": {
+  "kos": [
+   [
+    "K02502",
+    317.7,
+    "domain"
+   ],
+   [
+    "K00765",
+    186.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02502",
+    317.7,
+    "domain"
+   ],
+   [
+    "K00765",
+    186.0,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235640.1": {
+  "kos": [
+   [
+    "K00826",
+    378.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00826",
+    378.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_230318723.1": {
+  "kos": [
+   [
+    "K03587",
+    576.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03587",
+    576.0,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235783.1": {
+  "kos": [
+   [
+    "K12410",
+    287.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K12410",
+    287.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234919.1": {
+  "kos": [
+   [
+    "K03525",
+    218.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03525",
+    218.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234576.1": {
+  "kos": [
+   [
+    "K10536",
+    252.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K10536",
+    252.5,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234253.1": {
+  "kos": [
+   [
+    "K05810",
+    228.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05810",
+    228.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234734.1": {
+  "kos": [
+   [
+    "K01915",
+    257.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01915",
+    257.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_162010693.1": {
+  "kos": [
+   [
+    "K03752",
+    174.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03752",
+    174.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234945.1": {
+  "kos": [
+   [
+    "K00145",
+    427.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00145",
+    427.0,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006233928.1": {
+  "kos": [
+   [
+    "K00604",
+    275.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00604",
+    275.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006236129.1": {
+  "kos": [
+   [
+    "K01591",
+    241.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01591",
+    241.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_040359280.1": {
+  "kos": [
+   [
+    "K01874",
+    222.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01874",
+    222.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234748.1": {
+  "kos": [
+   [
+    "K01687",
+    640.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01687",
+    640.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235025.1": {
+  "kos": [
+   [
+    "K02372",
+    149.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02372",
+    149.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235137.1": {
+  "kos": [
+   [
+    "K02794",
+    246.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02794",
+    246.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006233919.1": {
+  "kos": [
+   [
+    "K00688",
+    1121.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00688",
+    1121.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006234503.1": {
+  "kos": [
+   [
+    "K14260",
+    732.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K14260",
+    732.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235888.1": {
+  "kos": [
+   [
+    "K01693",
+    321.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01693",
+    321.9,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_022094263.1": {
+  "kos": [
+   [
+    "K02108",
+    229.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02108",
+    229.8,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_006235714.1": {
+  "kos": [
+   [
+    "K02111",
+    838.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02111",
+    838.8,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|POOL|WP_040358623.1": {
+  "kos": [
+   [
+    "K01187",
+    329.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01187",
+    329.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235327.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234502.1": {
+  "kos": [
+   [
+    "K01462",
+    105.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_050766086.1": {
+  "kos": [
+   [
+    "K21498",
+    117.2,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006236244.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040358977.1": {
+  "kos": [
+   [
+    "K28868",
+    368.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040359573.1": {
+  "kos": [
+   [
+    "K07667",
+    311.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040359998.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_115596242.1": {
+  "kos": [
+   [
+    "K22900",
+    239.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234177.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235883.1": {
+  "kos": [
+   [
+    "K19509",
+    338.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_203572363.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040360058.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_239057629.1": {
+  "kos": [
+   [
+    "K03589",
+    123.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_035136794.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235605.1": {
+  "kos": [
+   [
+    "K02030",
+    176.2,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235634.1": {
+  "kos": [
+   [
+    "K18887",
+    756.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235639.1": {
+  "kos": [
+   [
+    "K03975",
+    247.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235619.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234403.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006236029.1": {
+  "kos": [
+   [
+    "K03977",
+    636.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040359241.1": {
+  "kos": [
+   [
+    "K03070",
+    1259.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235646.1": {
+  "kos": [
+   [
+    "K18888",
+    853.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234209.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234784.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234230.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234889.1": {
+  "kos": [
+   [
+    "K07814",
+    391.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235814.1": {
+  "kos": [
+   [
+    "K03710",
+    182.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234645.1": {
+  "kos": [
+   [
+    "K08600",
+    180.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234439.1": {
+  "kos": [
+   [
+    "K01995",
+    436.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235404.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040358735.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234172.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234399.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006233915.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040358120.1": {
+  "kos": [
+   [
+    "K01462",
+    166.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234609.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006236351.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234394.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235486.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040358954.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234066.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234238.1": {
+  "kos": [
+   [
+    "K07220",
+    161.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234883.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040358955.1": {
+  "kos": [
+   [
+    "K25232",
+    165.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235530.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234598.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235082.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235433.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_040358742.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235487.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235978.1": {
+  "kos": [
+   [
+    "K03565",
+    97.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234492.1": {
+  "kos": [
+   [
+    "K00375",
+    409.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234460.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006236075.1": {
+  "kos": [
+   [
+    "K02899",
+    126.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235928.1": {
+  "kos": [
+   [
+    "K03313",
+    492.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006236017.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006236038.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006235301.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234328.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_010509075.1|NONPOOL|WP_006234574.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|REF|WP_007831862.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|REF|WP_007832017.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|REF|WP_007836177.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|REF|WP_007836707.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|REF|WP_007837208.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|REF|WP_007837627.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|REF|WP_007837630.1": {
+  "kos": [
+   [
+    "K03930",
+    191.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|REF|WP_007837700.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|POOL|WP_007831570.1": {
+  "kos": [
+   [
+    "K01730",
+    240.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01730",
+    240.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835676.1": {
+  "kos": [
+   [
+    "K00768",
+    396.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00768",
+    396.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007834315.1": {
+  "kos": [
+   [
+    "K00759",
+    235.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00759",
+    235.5,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007837949.1": {
+  "kos": [
+   [
+    "K00971",
+    456.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00971",
+    456.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007832434.1": {
+  "kos": [
+   [
+    "K00978",
+    424.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00978",
+    424.0,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007838649.1": {
+  "kos": [
+   [
+    "K01190",
+    605.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01190",
+    605.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_005842869.1": {
+  "kos": [
+   [
+    "K00338",
+    160.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00338",
+    160.7,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833190.1": {
+  "kos": [
+   [
+    "K00605",
+    502.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00605",
+    502.4,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007839094.1": {
+  "kos": [
+   [
+    "K00762",
+    189.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00762",
+    189.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835805.1": {
+  "kos": [
+   [
+    "K01685",
+    740.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01685",
+    740.9,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007832313.1": {
+  "kos": [
+   [
+    "K00265",
+    2234.5,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00265",
+    2234.5,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007840347.1": {
+  "kos": [
+   [
+    "K00226",
+    245.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00226",
+    245.3,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_005843459.1": {
+  "kos": [
+   [
+    "K01918",
+    381.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01918",
+    381.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007834966.1": {
+  "kos": [
+   [
+    "K03783",
+    400.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03783",
+    400.7,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007831351.1": {
+  "kos": [
+   [
+    "K03340",
+    382.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03340",
+    382.5,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007834273.1": {
+  "kos": [
+   [
+    "K01719",
+    82.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01719",
+    82.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007838855.1": {
+  "kos": [
+   [
+    "K01785",
+    355.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01785",
+    355.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007836146.1": {
+  "kos": [
+   [
+    "K20509",
+    491.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K20509",
+    491.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007832567.1": {
+  "kos": [
+   [
+    "K01744",
+    783.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01744",
+    783.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835737.1": {
+  "kos": [
+   [
+    "K05936",
+    359.9,
+    "domain"
+   ],
+   [
+    "K02189",
+    275.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05936",
+    359.9,
+    "domain"
+   ],
+   [
+    "K02189",
+    275.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833638.1": {
+  "kos": [
+   [
+    "K01627",
+    425.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01627",
+    425.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007839134.1": {
+  "kos": [
+   [
+    "K03786",
+    216.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03786",
+    216.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007840096.1": {
+  "kos": [
+   [
+    "K01209",
+    480.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01209",
+    480.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007838384.1": {
+  "kos": [
+   [
+    "K00656",
+    1217.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00656",
+    1217.5,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835474.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|POOL|WP_032935984.1": {
+  "kos": [
+   [
+    "K19302",
+    110.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K19302",
+    110.7,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833042.1": {
+  "kos": [
+   [
+    "K00925",
+    608.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00925",
+    608.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833838.1": {
+  "kos": [
+   [
+    "K01912",
+    347.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01912",
+    347.0,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007836642.1": {
+  "kos": [
+   [
+    "K01206",
+    378.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01206",
+    378.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833719.1": {
+  "kos": [
+   [
+    "K01610",
+    755.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01610",
+    755.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833103.1": {
+  "kos": [
+   [
+    "K12308",
+    443.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K12308",
+    443.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007838313.1": {
+  "kos": [
+   [
+    "K02169",
+    223.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02169",
+    223.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_005843829.1": {
+  "kos": [
+   [
+    "K00793",
+    250.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00793",
+    250.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_005843461.1": {
+  "kos": [
+   [
+    "K01579",
+    200.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01579",
+    200.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007834611.1": {
+  "kos": [
+   [
+    "K00930",
+    263.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00930",
+    263.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007837752.1": {
+  "kos": [
+   [
+    "K03525",
+    193.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03525",
+    193.9,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007834252.1": {
+  "kos": [
+   [
+    "K06153",
+    286.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K06153",
+    286.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833040.1": {
+  "kos": [
+   [
+    "K03269",
+    190.0,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03269",
+    190.0,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_022186034.1": {
+  "kos": [
+   [
+    "K01443",
+    356.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01443",
+    356.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835680.1": {
+  "kos": [
+   [
+    "K02226",
+    166.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02226",
+    166.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007837306.1": {
+  "kos": [
+   [
+    "K01089",
+    574.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01089",
+    574.9,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835688.1": {
+  "kos": [
+   [
+    "K02224",
+    528.9,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K02224",
+    528.9,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835908.1": {
+  "kos": [
+   [
+    "K03885",
+    433.4,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K03885",
+    433.4,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007831209.1": {
+  "kos": [
+   [
+    "K00024",
+    380.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00024",
+    380.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833629.1": {
+  "kos": [
+   [
+    "K01951",
+    672.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01951",
+    672.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007837725.1": {
+  "kos": [
+   [
+    "K00053",
+    420.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00053",
+    420.2,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833053.1": {
+  "kos": [
+   [
+    "K01929",
+    456.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01929",
+    456.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835634.1": {
+  "kos": [
+   [
+    "K00654",
+    413.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00654",
+    413.5,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007833188.1": {
+  "kos": [
+   [
+    "K00764",
+    304.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00764",
+    304.5,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007838025.1": {
+  "kos": [
+   [
+    "K01190",
+    410.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01190",
+    410.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_085930143.1": {
+  "kos": [
+   [
+    "K01813",
+    677.8,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01813",
+    677.8,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_032935776.1": {
+  "kos": [
+   [
+    "K01629",
+    260.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01629",
+    260.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_004295279.1": {
+  "kos": [
+   [
+    "K00850",
+    411.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00850",
+    411.1,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007831305.1": {
+  "kos": [
+   [
+    "K01770",
+    242.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K01770",
+    242.3,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007831873.1": {
+  "kos": [
+   [
+    "K19355",
+    343.6,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K19355",
+    343.6,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007836442.1": {
+  "kos": [
+   [
+    "K05837",
+    388.3,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05837",
+    388.3,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007837944.1": {
+  "kos": [
+   [
+    "K05989",
+    264.1,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05989",
+    264.1,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007832658.1": {
+  "kos": [
+   [
+    "K05275",
+    267.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K05275",
+    267.6,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007837179.1": {
+  "kos": [
+   [
+    "K00174",
+    405.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00174",
+    405.7,
+    "full"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|POOL|WP_007835528.1": {
+  "kos": [
+   [
+    "K00615",
+    311.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [
+   [
+    "K00615",
+    311.7,
+    "domain"
+   ]
+  ],
+  "in_allow": true
+ },
+ "GCF_013009555.1|NONPOOL|WP_005846211.1": {
+  "kos": [
+   [
+    "K03687",
+    188.7,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_008767280.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007839424.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007834819.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007835633.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007834909.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007842229.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_005845823.1": {
+  "kos": [
+   [
+    "K06213",
+    465.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007839812.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007831598.1": {
+  "kos": [
+   [
+    "K15532",
+    354.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007831754.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007831153.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_005802644.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007831510.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007837578.1": {
+  "kos": [
+   [
+    "K01151",
+    350.0,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007835692.1": {
+  "kos": [
+   [
+    "K02014",
+    253.9,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_022185936.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007838402.1": {
+  "kos": [
+   [
+    "K03218",
+    275.3,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007831408.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007837871.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_032935918.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007837638.1": {
+  "kos": [
+   [
+    "K01604",
+    852.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007835844.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007838439.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007834228.1": {
+  "kos": [
+   [
+    "K21572",
+    250.4,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007831569.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007836948.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007836945.1": {
+  "kos": [
+   [
+    "K21572",
+    235.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007831188.1": {
+  "kos": [
+   [
+    "K06079",
+    113.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_005641942.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_004295290.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_008674310.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007839873.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007838317.1": {
+  "kos": [
+   [
+    "K04751",
+    137.6,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007215983.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007836630.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007842993.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007831292.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007835287.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_157443240.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007832110.1": {
+  "kos": [
+   [
+    "K01448",
+    104.2,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_032935913.1": {
+  "kos": [
+   [
+    "K22278",
+    206.8,
+    "domain"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_170272830.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007832382.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_005812854.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007832943.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007832410.1": {
+  "kos": [
+   [
+    "K03975",
+    104.1,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007833476.1": {
+  "kos": [
+   [
+    "K00661",
+    207.7,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007836288.1": {
+  "kos": [
+   [
+    "K08316",
+    162.5,
+    "full"
+   ]
+  ],
+  "any_ko": true,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007832806.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007844435.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007837539.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007833920.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007833061.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007836895.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007835129.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_032936187.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_005841327.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007841739.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ },
+ "GCF_013009555.1|NONPOOL|WP_007834272.1": {
+  "kos": [],
+  "any_ko": false,
+  "allowed": [],
+  "in_allow": false
+ }
+}

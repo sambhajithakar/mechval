@@ -1,0 +1,373 @@
+{
+ "what": "tier 1 of the matching ladder, scored at exact EC and at EC sub-subclass",
+ "variant": "drughead",
+ "supersedes": "TIER1-drughead.json of 28 Dec 2026, whose ranks were out of 10,712 annotated proteins rather than out of the distinct EC levels ranked",
+ "annotated_assemblies": 15,
+ "panel_assemblies": 64,
+ "candidate_set_sizes": {
+  "distinct_ec": 1597,
+  "distinct_subsubclass": 225,
+  "note": "labels actually ranked; two ECs carried only by proteins absent from the ranking export are excluded"
+ },
+ "rows": [
+  {
+   "row_id": "1",
+   "drug": "Digoxin",
+   "ec": "",
+   "enzyme_family": "cardiac glycoside reductase (Cgr)",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "2",
+   "drug": "Digitoxin",
+   "ec": "",
+   "enzyme_family": "cardiac glycoside reductase (Cgr)",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "3",
+   "drug": "Sulfasalazine",
+   "ec": "1.7.1.6",
+   "enzyme_family": "azoreductase",
+   "best_rank_exact": null,
+   "best_rank_subsubclass": 44,
+   "abundance_rank_exact": null,
+   "abundance_rank_subsubclass": 86,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "4",
+   "drug": "Balsalazide",
+   "ec": "1.7.1.6",
+   "enzyme_family": "azoreductase",
+   "best_rank_exact": null,
+   "best_rank_subsubclass": 46,
+   "abundance_rank_exact": null,
+   "abundance_rank_subsubclass": 86,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "5",
+   "drug": "Olsalazine",
+   "ec": "1.7.1.6",
+   "enzyme_family": "azoreductase",
+   "best_rank_exact": null,
+   "best_rank_subsubclass": 45,
+   "abundance_rank_exact": null,
+   "abundance_rank_subsubclass": 86,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "6",
+   "drug": "Prontosil",
+   "ec": "1.7.1.6",
+   "enzyme_family": "azoreductase",
+   "best_rank_exact": null,
+   "best_rank_subsubclass": 47,
+   "abundance_rank_exact": null,
+   "abundance_rank_subsubclass": 86,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "7",
+   "drug": "Nitrazepam",
+   "ec": "",
+   "enzyme_family": "nitroreductase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "8",
+   "drug": "Clonazepam",
+   "ec": "",
+   "enzyme_family": "nitroreductase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "9",
+   "drug": "Metronidazole",
+   "ec": "",
+   "enzyme_family": "nitroreductase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "10",
+   "drug": "Chloramphenicol",
+   "ec": "",
+   "enzyme_family": "nitroreductase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "11",
+   "drug": "Dantrolene",
+   "ec": "",
+   "enzyme_family": "nitroreductase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "12",
+   "drug": "Misonidazole",
+   "ec": "",
+   "enzyme_family": "nitroreductase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "13",
+   "drug": "Sulfinpyrazone",
+   "ec": "",
+   "enzyme_family": "sulfoxide reductase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "14",
+   "drug": "Sulindac",
+   "ec": "",
+   "enzyme_family": "sulfoxide reductase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "16",
+   "drug": "Irinotecan (SN-38G)",
+   "ec": "3.2.1.31",
+   "enzyme_family": "beta-glucuronidase (GUS)",
+   "best_rank_exact": 328,
+   "best_rank_subsubclass": 1,
+   "abundance_rank_exact": 1158,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "17",
+   "drug": "Diclofenac acyl-glucuronide",
+   "ec": "3.2.1.31",
+   "enzyme_family": "beta-glucuronidase (GUS)",
+   "best_rank_exact": 328,
+   "best_rank_subsubclass": 1,
+   "abundance_rank_exact": 1158,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "18",
+   "drug": "Indomethacin glucuronide",
+   "ec": "3.2.1.31",
+   "enzyme_family": "beta-glucuronidase (GUS)",
+   "best_rank_exact": 337,
+   "best_rank_subsubclass": 1,
+   "abundance_rank_exact": 1158,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "19",
+   "drug": "Ketoprofen glucuronide",
+   "ec": "3.2.1.31",
+   "enzyme_family": "beta-glucuronidase (GUS)",
+   "best_rank_exact": 327,
+   "best_rank_subsubclass": 1,
+   "abundance_rank_exact": 1158,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "20",
+   "drug": "Mycophenolate mofetil (substrate: MPAG)",
+   "ec": "3.2.1.31",
+   "enzyme_family": "beta-glucuronidase (GUS)",
+   "best_rank_exact": 360,
+   "best_rank_subsubclass": 3,
+   "abundance_rank_exact": 1158,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "21",
+   "drug": "Regorafenib glucuronide",
+   "ec": "3.2.1.31",
+   "enzyme_family": "beta-glucuronidase (GUS)",
+   "best_rank_exact": null,
+   "best_rank_subsubclass": null,
+   "abundance_rank_exact": 1158,
+   "abundance_rank_subsubclass": 5,
+   "status": "unscoreable: no EC match in the annotated panel"
+  },
+  {
+   "row_id": "22",
+   "drug": "Morphine-3-glucuronide",
+   "ec": "3.2.1.31",
+   "enzyme_family": "beta-glucuronidase (GUS)",
+   "best_rank_exact": 346,
+   "best_rank_subsubclass": 1,
+   "abundance_rank_exact": 1158,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "23",
+   "drug": "Amygdalin",
+   "ec": "3.2.1.21",
+   "enzyme_family": "beta-glucosidase",
+   "best_rank_exact": 19,
+   "best_rank_subsubclass": 1,
+   "abundance_rank_exact": 65,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "24",
+   "drug": "Cycasin",
+   "ec": "3.2.1.21",
+   "enzyme_family": "beta-glucosidase",
+   "best_rank_exact": 19,
+   "best_rank_subsubclass": 1,
+   "abundance_rank_exact": 65,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "25",
+   "drug": "Sennosides",
+   "ec": "3.2.1.21",
+   "enzyme_family": "beta-glucosidase",
+   "best_rank_exact": 19,
+   "best_rank_subsubclass": 1,
+   "abundance_rank_exact": 65,
+   "abundance_rank_subsubclass": 5,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "26",
+   "drug": "Melamine",
+   "ec": "",
+   "enzyme_family": "triazine hydrolase",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "27",
+   "drug": "Levodopa",
+   "ec": "4.1.1.25",
+   "enzyme_family": "tyrosine decarboxylase (TyrDC)",
+   "best_rank_exact": 367,
+   "best_rank_subsubclass": 17,
+   "abundance_rank_exact": 1364,
+   "abundance_rank_subsubclass": 17,
+   "status": "scoreable"
+  },
+  {
+   "row_id": "28",
+   "drug": "Dopamine (from row 27)",
+   "ec": "",
+   "enzyme_family": "dopamine dehydroxylase (Dadh)",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "29",
+   "drug": "5-ASA",
+   "ec": "",
+   "enzyme_family": "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+   "status": "no EC on the benchmark side"
+  },
+  {
+   "row_id": "30",
+   "drug": "Brivudine / sorivudine",
+   "ec": "2.4.2.4",
+   "enzyme_family": "pyrimidine nucleoside phosphorylase",
+   "best_rank_exact": 504,
+   "best_rank_subsubclass": 22,
+   "abundance_rank_exact": 823,
+   "abundance_rank_subsubclass": 15,
+   "status": "scoreable"
+  }
+ ],
+ "hit_at_k_exact": {
+  "n_scoreable": 11,
+  "k=1": 0.0,
+  "k=3": 0.0,
+  "k=5": 0.0,
+  "ranks": [
+   19,
+   19,
+   19,
+   327,
+   328,
+   328,
+   337,
+   346,
+   360,
+   367,
+   504
+  ],
+  "abundance_comparator": {
+   "n": 11,
+   "k=1": 0.0,
+   "k=3": 0.0,
+   "k=5": 0.0,
+   "ranks": [
+    65,
+    65,
+    65,
+    823,
+    1158,
+    1158,
+    1158,
+    1158,
+    1158,
+    1158,
+    1364
+   ]
+  }
+ },
+ "hit_at_k_subsubclass": {
+  "n_scoreable": 15,
+  "k=1": 0.5333333333333333,
+  "k=3": 0.6,
+  "k=5": 0.6,
+  "ranks": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   3,
+   17,
+   22,
+   44,
+   45,
+   46,
+   47
+  ],
+  "abundance_comparator": {
+   "n": 15,
+   "k=1": 0.0,
+   "k=3": 0.0,
+   "k=5": 0.6,
+   "ranks": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    15,
+    17,
+    86,
+    86,
+    86,
+    86
+   ]
+  }
+ },
+ "class_3_2_1_constancy": {
+  "n_fingerprints": 28,
+  "n_at_rank_1": 27,
+  "other_ranks": [
+   3
+  ],
+  "abundance_rank_of_3.2.1": 5
+ }
+}

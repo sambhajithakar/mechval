@@ -1,0 +1,1171 @@
+{
+ "endpoint_A": {
+  "what": "protein-level hit@k over the resolved gain-of-function pairs",
+  "variant": "drughead",
+  "n_scored": 32,
+  "n_skipped": 0,
+  "skipped": [],
+  "evidence_units": 1,
+  "cluster_bootstrap_ci": null,
+  "cluster_bootstrap_note": "Undefined: all pairs come from one primary source, so the cluster bootstrap has n = 1. No interval is reported and no per-pair bootstrap is substituted.",
+  "by_k": {
+   "k=1": {
+    "hits": 0,
+    "n": 32,
+    "hit_at_k": 0.0,
+    "permutation_null_mean": 0.000796875,
+    "permutation_p_one_sided": 1.0
+   },
+   "k=3": {
+    "hits": 0,
+    "n": 32,
+    "hit_at_k": 0.0,
+    "permutation_null_mean": 0.00184375,
+    "permutation_p_one_sided": 1.0
+   },
+   "k=5": {
+    "hits": 0,
+    "n": 32,
+    "hit_at_k": 0.0,
+    "permutation_null_mean": 0.0028125,
+    "permutation_p_one_sided": 1.0
+   }
+  },
+  "nulls": {
+   "row_definition": "one (drug, assembly) pair",
+   "n_rows": 32,
+   "n_resolved_protein_pairs": 82,
+   "n_pairs_in_source_table": 89,
+   "n_gene_products_unresolved": 3,
+   "evidence_units": 1,
+   "candidates_min": 2037,
+   "candidates_max": 4645,
+   "m_true_distribution": {
+    "1": 15,
+    "8": 2,
+    "4": 3,
+    "2": 7,
+    "9": 1,
+    "5": 2,
+    "3": 2
+   },
+   "uniform_null_per_row_mean": {
+    "1": 0.0005970732331243748,
+    "3": 0.0017899478680390804,
+    "5": 0.002981129633059552
+   },
+   "constant_ranker_insample_over_product_names": {
+    "n_rows": 82,
+    "ranking": [
+     "sgnh/gdsl hydrolase family protein",
+     "alpha/beta hydrolase",
+     "gdsl-type esterase/lipase family protein",
+     "sialate o-acetylesterase",
+     "nitroreductase family protein",
+     "duf1295 domain-containing protein",
+     "sagb/thcox family dehydrogenase",
+     "pyridoxamine 5'-phosphate oxidase family protein",
+     "acyltransferase family protein",
+     "crp/fnr family transcriptional regulator",
+     "nadph-dependent oxidoreductase",
+     "alpha/beta hydrolase family protein"
+    ],
+    "by_k": {
+     "k=1": {
+      "hit_at_k": 0.36585365853658536,
+      "emitted": [
+       "sgnh/gdsl hydrolase family protein"
+      ]
+     },
+     "k=3": {
+      "hit_at_k": 0.5853658536585366,
+      "emitted": [
+       "sgnh/gdsl hydrolase family protein",
+       "alpha/beta hydrolase",
+       "gdsl-type esterase/lipase family protein"
+      ]
+     },
+     "k=5": {
+      "hit_at_k": 0.7682926829268293,
+      "emitted": [
+       "sgnh/gdsl hydrolase family protein",
+       "alpha/beta hydrolase",
+       "gdsl-type esterase/lipase family protein",
+       "sialate o-acetylesterase",
+       "nitroreductase family protein"
+      ]
+     }
+    }
+   },
+   "constant_ranker_loo_over_product_names": {
+    "n_rows": 82,
+    "by_k": {
+     "k=1": {
+      "hit_at_k": 0.36585365853658536
+     },
+     "k=3": {
+      "hit_at_k": 0.5853658536585366
+     },
+     "k=5": {
+      "hit_at_k": 0.7682926829268293
+     }
+    }
+   },
+   "n_distinct_product_names": 12,
+   "caveats": [
+    "All pairs come from one primary source: one evidence unit in a cluster bootstrap.",
+    "A gain-of-function screen shows a gene is sufficient when expressed, not that it is the native catalyst.",
+    "Candidate sets are whole proteomes. Park et al. first keep only proteins in metabolism-related KEGG pathways, which needs www.genome.jp; that host is not reachable here, so the filtered candidate counts are NOT COMPUTED and the uniform null below is the unfiltered one."
+   ]
+  },
+  "post_hoc_rank_diagnostic": {
+   "status": "POST HOC, not the prespecified endpoint",
+   "statistic": "median over rows of (best true protein's rank / candidate set size)",
+   "observed_median_percentile": 33.735,
+   "best_percentile": 5.404,
+   "worst_percentile": 88.762,
+   "null_median_percentile": 31.281,
+   "p_one_sided": 0.6552344765523448,
+   "reading": "A low percentile with hit@k = 0 means the ranking orders enzymes better than chance but never places one in the top k. Those are not in conflict, and only the second is what a user of an attribution method would act on."
+  },
+  "attention_degeneracy": {
+   "status": "POST HOC diagnostic",
+   "per_assembly_distinct_top1_over_drugs": {
+    "GCF_000011065.1": {
+     "drugs": 18,
+     "distinct_top1": 2
+    },
+    "GCF_010509075.1": {
+     "drugs": 4,
+     "distinct_top1": 2
+    },
+    "GCF_013009555.1": {
+     "drugs": 10,
+     "distinct_top1": 1
+    }
+   },
+   "reading": "distinct_top1 near 1 would mean the attention barely depends on the drug, which would make the attribution claim vacuous whatever hit@k said."
+  }
+ },
+ "endpoint_B": {
+  "what": "MechVal hit@1 over the scoreable rows, on rankings of enzyme families",
+  "benchmark": "MechVal_v1.4.csv",
+  "variant": "drughead",
+  "scorer": "lib/mechval_score.py, unmodified",
+  "matching_tier_used": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+  "why_not_ec": "0 of 226,635 RefSeq protein headers in the 64-genome panel carry an EC number, and none carries a gene symbol, so tiers 1 and 2 of the PRESPEC.md section 4 ladder cannot fire on this corpus. MechVal v1.4 supplies the EC on the benchmark side only.",
+  "prespecified_threshold": {
+   "hit_at_1": 0.41379310344827586,
+   "as_written": "12/29",
+   "and_must_exceed": "the leave-one-row-out prior"
+  },
+  "regimes": {
+   "strain_matched": {
+    "n_rows": 29,
+    "n_with_a_prediction": 5,
+    "n_missing_prediction": 24,
+    "coverage": 0.1724137931034483,
+    "by_k": {
+     "k=1": {
+      "hit_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "recall_at_k": NaN,
+      "n_exact_hits": 0,
+      "n_fractional": 0
+     },
+     "k=3": {
+      "hit_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "recall_at_k": NaN,
+      "n_exact_hits": 0,
+      "n_fractional": 0
+     },
+     "k=5": {
+      "hit_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "recall_at_k": NaN,
+      "n_exact_hits": 0,
+      "n_fractional": 0
+     }
+    },
+    "uniform_null_mean_per_row": {
+     "k=1": 0.0003516468911228374,
+     "k=3": 0.001054940673368512,
+     "k=5": 0.0017582344556141868
+    },
+    "constant_ranker_insample": {
+     "n_rows": 29,
+     "ranking": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "cardiac glycoside reductase (Cgr)",
+      "sulfoxide reductase",
+      "dopamine dehydroxylase (Dadh)",
+      "pyrimidine nucleoside phosphorylase",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "triazine hydrolase",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "by_k": {
+      "k=1": {
+       "hit_at_k": 0.2413793103448276,
+       "emitted": [
+        "beta-glucuronidase (GUS)"
+       ]
+      },
+      "k=3": {
+       "hit_at_k": 0.5862068965517241,
+       "emitted": [
+        "beta-glucuronidase (GUS)",
+        "nitroreductase",
+        "azoreductase"
+       ]
+      },
+      "k=5": {
+       "hit_at_k": 0.7586206896551724,
+       "emitted": [
+        "beta-glucuronidase (GUS)",
+        "nitroreductase",
+        "azoreductase",
+        "beta-glucosidase",
+        "cardiac glycoside reductase (Cgr)"
+       ]
+      }
+     }
+    },
+    "constant_ranker_loo": {
+     "n_rows": 29,
+     "by_k": {
+      "k=1": {
+       "hit_at_k": 0.2413793103448276
+      },
+      "k=3": {
+       "hit_at_k": 0.5862068965517241
+      },
+      "k=5": {
+       "hit_at_k": 0.6896551724137931
+      }
+     }
+    },
+    "permutation_null_constant": {
+     "degenerate": true,
+     "why": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+     "by_k": {
+      "k=1": {
+       "mean": 0.2413793103448276,
+       "p2.5": 0.2413793103448276,
+       "p97.5": 0.2413793103448276
+      },
+      "k=3": {
+       "mean": 0.5862068965517241,
+       "p2.5": 0.5862068965517241,
+       "p97.5": 0.5862068965517241
+      },
+      "k=5": {
+       "mean": 0.7586206896551724,
+       "p2.5": 0.7586206896551724,
+       "p97.5": 0.7586206896551724
+      }
+     }
+    },
+    "median_candidates": 4231.0,
+    "best_rank_distribution": {
+     "n": 5,
+     "min": 804,
+     "median": 1564.0,
+     "max": 4086
+    }
+   },
+   "pooled": {
+    "n_rows": 29,
+    "n_with_a_prediction": 24,
+    "n_missing_prediction": 5,
+    "coverage": 0.8275862068965517,
+    "by_k": {
+     "k=1": {
+      "hit_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "recall_at_k": NaN,
+      "n_exact_hits": 0,
+      "n_fractional": 0
+     },
+     "k=3": {
+      "hit_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "recall_at_k": NaN,
+      "n_exact_hits": 0,
+      "n_fractional": 0
+     },
+     "k=5": {
+      "hit_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "recall_at_k": NaN,
+      "n_exact_hits": 0,
+      "n_fractional": 0
+     }
+    },
+    "uniform_null_mean_per_row": {
+     "k=1": 5.727048851726705e-05,
+     "k=3": 0.0001718114655518012,
+     "k=5": 0.0002863524425863353
+    },
+    "constant_ranker_insample": {
+     "n_rows": 29,
+     "ranking": [
+      "beta-glucuronidase (GUS)",
+      "nitroreductase",
+      "azoreductase",
+      "beta-glucosidase",
+      "cardiac glycoside reductase (Cgr)",
+      "sulfoxide reductase",
+      "dopamine dehydroxylase (Dadh)",
+      "pyrimidine nucleoside phosphorylase",
+      "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+      "triazine hydrolase",
+      "tyrosine decarboxylase (TyrDC)"
+     ],
+     "by_k": {
+      "k=1": {
+       "hit_at_k": 0.2413793103448276,
+       "emitted": [
+        "beta-glucuronidase (GUS)"
+       ]
+      },
+      "k=3": {
+       "hit_at_k": 0.5862068965517241,
+       "emitted": [
+        "beta-glucuronidase (GUS)",
+        "nitroreductase",
+        "azoreductase"
+       ]
+      },
+      "k=5": {
+       "hit_at_k": 0.7586206896551724,
+       "emitted": [
+        "beta-glucuronidase (GUS)",
+        "nitroreductase",
+        "azoreductase",
+        "beta-glucosidase",
+        "cardiac glycoside reductase (Cgr)"
+       ]
+      }
+     }
+    },
+    "constant_ranker_loo": {
+     "n_rows": 29,
+     "by_k": {
+      "k=1": {
+       "hit_at_k": 0.2413793103448276
+      },
+      "k=3": {
+       "hit_at_k": 0.5862068965517241
+      },
+      "k=5": {
+       "hit_at_k": 0.6896551724137931
+      }
+     }
+    },
+    "permutation_null_constant": {
+     "degenerate": true,
+     "why": "permuting row labels leaves the family multiset unchanged and a constant ranker ignores the row, so every permutation gives the same score and the interval has zero width",
+     "by_k": {
+      "k=1": {
+       "mean": 0.2413793103448276,
+       "p2.5": 0.2413793103448276,
+       "p97.5": 0.2413793103448276
+      },
+      "k=3": {
+       "mean": 0.5862068965517241,
+       "p2.5": 0.5862068965517241,
+       "p97.5": 0.5862068965517241
+      },
+      "k=5": {
+       "mean": 0.7586206896551724,
+       "p2.5": 0.7586206896551724,
+       "p97.5": 0.7586206896551724
+      }
+     }
+    },
+    "median_candidates": 17461.0,
+    "best_rank_distribution": {
+     "n": 24,
+     "min": 1090,
+     "median": 3011.0,
+     "max": 12717
+    }
+   }
+  },
+  "per_row": [
+   {
+    "row_id": "1",
+    "drug": "Digoxin",
+    "family": "cardiac glycoside reductase (Cgr)",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "Zimmermann 2019 deposit, TableS2 SMILES column (DIGOXIN)",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 0,
+    "relevant_labels": [],
+    "organism_field": "Eggerthella lenta",
+    "organism_resolution": "species",
+    "strain_matched_assemblies": [
+     "GCF_003340105.1"
+    ],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 0,
+    "pooled_best_rank": null
+   },
+   {
+    "row_id": "2",
+    "drug": "Digitoxin",
+    "family": "cardiac glycoside reductase (Cgr)",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "Zimmermann 2019 deposit, TableS2 SMILES column (DIGITOXIN)",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 0,
+    "relevant_labels": [],
+    "organism_field": "E. lenta",
+    "organism_resolution": "species",
+    "strain_matched_assemblies": [
+     "GCF_003340105.1"
+    ],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 0,
+    "pooled_best_rank": null
+   },
+   {
+    "row_id": "3",
+    "drug": "Sulfasalazine",
+    "family": "azoreductase",
+    "ec_number": "1.7.1.6",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "Zimmermann 2019 deposit, TableS2 SMILES column (SULFASALAZINE)",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 1,
+    "relevant_labels": [
+     "fmn dependent nadh azoreductase"
+    ],
+    "organism_field": "Clostridium, Eubacterium, Bacteroides",
+    "organism_resolution": "genus",
+    "strain_matched_assemblies": [
+     "GCF_000011065.1",
+     "GCF_000012825.1",
+     "GCF_000020605.1",
+     "GCF_000025985.1",
+     "GCF_000154525.1",
+     "GCF_000155085.1",
+     "GCF_000156195.1",
+     "GCF_000157915.1",
+     "GCF_000172175.1",
+     "GCF_000173975.1",
+     "GCF_000210435.1",
+     "GCF_000297735.1",
+     "GCF_000463315.1",
+     "GCF_000598445.1",
+     "GCF_000598505.1",
+     "GCF_001314975.1",
+     "GCF_001314995.1",
+     "GCF_002222615.2",
+     "GCF_002234575.2",
+     "GCF_013009555.1",
+     "GCF_014131695.1",
+     "GCF_014131755.1",
+     "GCF_018289135.1",
+     "GCF_025146565.1",
+     "GCF_025147485.1",
+     "GCF_025149285.1",
+     "GCF_025149465.1",
+     "GCF_025150745.1",
+     "GCF_057368395.1"
+    ],
+    "strain_matched_n_candidates": 6708,
+    "strain_matched_best_rank": 4086,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 8337
+   },
+   {
+    "row_id": "4",
+    "drug": "Balsalazide",
+    "family": "azoreductase",
+    "ec_number": "1.7.1.6",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 54585 (5-((4-((2-Carboxyethyl)carbamoyl)phenyl)diazenyl)-2-hydroxybenzoic acid), queried as 'Balsalazide'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 1,
+    "relevant_labels": [
+     "fmn dependent nadh azoreductase"
+    ],
+    "organism_field": "Colonic anaerobes",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 8469
+   },
+   {
+    "row_id": "5",
+    "drug": "Olsalazine",
+    "family": "azoreductase",
+    "ec_number": "1.7.1.6",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 22419 (Olsalazine), queried as 'Olsalazine'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 1,
+    "relevant_labels": [
+     "fmn dependent nadh azoreductase"
+    ],
+    "organism_field": "Colonic anaerobes",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 8463
+   },
+   {
+    "row_id": "6",
+    "drug": "Prontosil",
+    "family": "azoreductase",
+    "ec_number": "1.7.1.6",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 66895 (4-((2,4-Diaminophenyl)diazenyl)benzene-1-sulfonamide), queried as 'Prontosil'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 1,
+    "relevant_labels": [
+     "fmn dependent nadh azoreductase"
+    ],
+    "organism_field": "Enteric bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 8370
+   },
+   {
+    "row_id": "7",
+    "drug": "Nitrazepam",
+    "family": "nitroreductase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 4506 (Nitrazepam), queried as 'Nitrazepam'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 9,
+    "relevant_labels": [
+     "nad p h dependent nitroreductase nfsb",
+     "nad p h nitroreductase",
+     "nitrophenyl compound nitroreductase subunit arsf family protein",
+     "nitroreductase",
+     "nitroreductase family protein",
+     "nitroreductase family protein partial",
+     "nitroreductase nfsa",
+     "oxygen insensitive nad p h nitroreductase",
+     "oxygen insensitive nadph nitroreductase"
+    ],
+    "organism_field": "Clostridium, Bacteroides",
+    "organism_resolution": "genus",
+    "strain_matched_assemblies": [
+     "GCF_000011065.1",
+     "GCF_000012825.1",
+     "GCF_000025985.1",
+     "GCF_000154525.1",
+     "GCF_000155085.1",
+     "GCF_000156195.1",
+     "GCF_000157915.1",
+     "GCF_000172175.1",
+     "GCF_000210435.1",
+     "GCF_000297735.1",
+     "GCF_000463315.1",
+     "GCF_000598445.1",
+     "GCF_000598505.1",
+     "GCF_001314975.1",
+     "GCF_001314995.1",
+     "GCF_002222615.2",
+     "GCF_002234575.2",
+     "GCF_013009555.1",
+     "GCF_014131695.1",
+     "GCF_014131755.1",
+     "GCF_018289135.1",
+     "GCF_025146565.1",
+     "GCF_025147485.1",
+     "GCF_025149285.1",
+     "GCF_025149465.1",
+     "GCF_057368395.1"
+    ],
+    "strain_matched_n_candidates": 6419,
+    "strain_matched_best_rank": 819,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2216
+   },
+   {
+    "row_id": "8",
+    "drug": "Clonazepam",
+    "family": "nitroreductase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 2802 (Clonazepam), queried as 'Clonazepam'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 9,
+    "relevant_labels": [
+     "nad p h dependent nitroreductase nfsb",
+     "nad p h nitroreductase",
+     "nitrophenyl compound nitroreductase subunit arsf family protein",
+     "nitroreductase",
+     "nitroreductase family protein",
+     "nitroreductase family protein partial",
+     "nitroreductase nfsa",
+     "oxygen insensitive nad p h nitroreductase",
+     "oxygen insensitive nadph nitroreductase"
+    ],
+    "organism_field": "Gut anaerobes",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2196
+   },
+   {
+    "row_id": "9",
+    "drug": "Metronidazole",
+    "family": "nitroreductase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 4173 (Metronidazole), queried as 'Metronidazole'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 9,
+    "relevant_labels": [
+     "nad p h dependent nitroreductase nfsb",
+     "nad p h nitroreductase",
+     "nitrophenyl compound nitroreductase subunit arsf family protein",
+     "nitroreductase",
+     "nitroreductase family protein",
+     "nitroreductase family protein partial",
+     "nitroreductase nfsa",
+     "oxygen insensitive nad p h nitroreductase",
+     "oxygen insensitive nadph nitroreductase"
+    ],
+    "organism_field": "Anaerobes",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2280
+   },
+   {
+    "row_id": "10",
+    "drug": "Chloramphenicol",
+    "family": "nitroreductase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 5959 (Chloramphenicol), queried as 'Chloramphenicol'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 9,
+    "relevant_labels": [
+     "nad p h dependent nitroreductase nfsb",
+     "nad p h nitroreductase",
+     "nitrophenyl compound nitroreductase subunit arsf family protein",
+     "nitroreductase",
+     "nitroreductase family protein",
+     "nitroreductase family protein partial",
+     "nitroreductase nfsa",
+     "oxygen insensitive nad p h nitroreductase",
+     "oxygen insensitive nadph nitroreductase"
+    ],
+    "organism_field": "Gut flora",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2158
+   },
+   {
+    "row_id": "11",
+    "drug": "Dantrolene",
+    "family": "nitroreductase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 6914273 (Dantrolene), queried as 'Dantrolene'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 9,
+    "relevant_labels": [
+     "nad p h dependent nitroreductase nfsb",
+     "nad p h nitroreductase",
+     "nitrophenyl compound nitroreductase subunit arsf family protein",
+     "nitroreductase",
+     "nitroreductase family protein",
+     "nitroreductase family protein partial",
+     "nitroreductase nfsa",
+     "oxygen insensitive nad p h nitroreductase",
+     "oxygen insensitive nadph nitroreductase"
+    ],
+    "organism_field": "Gut flora",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2123
+   },
+   {
+    "row_id": "12",
+    "drug": "Misonidazole",
+    "family": "nitroreductase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 26105 (Misonidazole), queried as 'Misonidazole'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 9,
+    "relevant_labels": [
+     "nad p h dependent nitroreductase nfsb",
+     "nad p h nitroreductase",
+     "nitrophenyl compound nitroreductase subunit arsf family protein",
+     "nitroreductase",
+     "nitroreductase family protein",
+     "nitroreductase family protein partial",
+     "nitroreductase nfsa",
+     "oxygen insensitive nad p h nitroreductase",
+     "oxygen insensitive nadph nitroreductase"
+    ],
+    "organism_field": "Anaerobes",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2067
+   },
+   {
+    "row_id": "13",
+    "drug": "Sulfinpyrazone",
+    "family": "sulfoxide reductase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "Zimmermann 2019 deposit, TableS2 SMILES column (SULFINPYRAZONE)",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 24,
+    "relevant_labels": [
+     "anaerobic dimethyl sulfoxide reductase subunit a",
+     "anaerobic dimethyl sulfoxide reductase subunit b",
+     "anaerobic dimethyl sulfoxide reductase subunit c",
+     "bifunctional methionine sulfoxide reductase b a protein",
+     "biotin sulfoxide reductase",
+     "dimethyl sulfoxide reductase anchor subunit family protein",
+     "dimethyl sulfoxide reductase subunit a",
+     "dimethyl sulfoxide reductase subunit b",
+     "dimethyl sulfoxide reductase subunit c",
+     "dimethylsulfoxide reductase subunit a",
+     "free methionine r sulfoxide reductase",
+     "methionine sulfoxide reductase a"
+    ],
+    "organism_field": "Gut flora",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 1220
+   },
+   {
+    "row_id": "14",
+    "drug": "Sulindac",
+    "family": "sulfoxide reductase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "Zimmermann 2019 deposit, TableS2 SMILES column (SULINDAC)",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 24,
+    "relevant_labels": [
+     "anaerobic dimethyl sulfoxide reductase subunit a",
+     "anaerobic dimethyl sulfoxide reductase subunit b",
+     "anaerobic dimethyl sulfoxide reductase subunit c",
+     "bifunctional methionine sulfoxide reductase b a protein",
+     "biotin sulfoxide reductase",
+     "dimethyl sulfoxide reductase anchor subunit family protein",
+     "dimethyl sulfoxide reductase subunit a",
+     "dimethyl sulfoxide reductase subunit b",
+     "dimethyl sulfoxide reductase subunit c",
+     "dimethylsulfoxide reductase subunit a",
+     "free methionine r sulfoxide reductase",
+     "methionine sulfoxide reductase a"
+    ],
+    "organism_field": "Gut flora",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 1090
+   },
+   {
+    "row_id": "16",
+    "drug": "Irinotecan (SN-38G)",
+    "family": "beta-glucuronidase (GUS)",
+    "ec_number": "3.2.1.31",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 443154 (SN-38G), queried as 'SN-38 glucuronide'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 3,
+    "relevant_labels": [
+     "beta d glucuronidase beta l arabinofuranosidase",
+     "beta glucuronidase",
+     "beta glucuronidase lacz4"
+    ],
+    "organism_field": "E. coli, Clostridium perfringens, Bacteroides",
+    "organism_resolution": "species",
+    "strain_matched_assemblies": [
+     "GCF_000005845.2"
+    ],
+    "strain_matched_n_candidates": 4231,
+    "strain_matched_best_rank": 3642,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 3171
+   },
+   {
+    "row_id": "17",
+    "drug": "Diclofenac acyl-glucuronide",
+    "family": "beta-glucuronidase (GUS)",
+    "ec_number": "3.2.1.31",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 16084218 (Diclofenac glucuronide), queried as 'Diclofenac acyl glucuronide'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 3,
+    "relevant_labels": [
+     "beta d glucuronidase beta l arabinofuranosidase",
+     "beta glucuronidase",
+     "beta glucuronidase lacz4"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 3156
+   },
+   {
+    "row_id": "18",
+    "drug": "Indomethacin glucuronide",
+    "family": "beta-glucuronidase (GUS)",
+    "ec_number": "3.2.1.31",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 70691027 (Indomethacin glucuronide), queried as 'Indomethacin acyl glucuronide'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 3,
+    "relevant_labels": [
+     "beta d glucuronidase beta l arabinofuranosidase",
+     "beta glucuronidase",
+     "beta glucuronidase lacz4"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 3136
+   },
+   {
+    "row_id": "19",
+    "drug": "Ketoprofen glucuronide",
+    "family": "beta-glucuronidase (GUS)",
+    "ec_number": "3.2.1.31",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 131281 (Ketoprofen glucuronide), queried as 'Ketoprofen glucuronide'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 3,
+    "relevant_labels": [
+     "beta d glucuronidase beta l arabinofuranosidase",
+     "beta glucuronidase",
+     "beta glucuronidase lacz4"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 3150
+   },
+   {
+    "row_id": "20",
+    "drug": "Mycophenolate mofetil (substrate: MPAG)",
+    "family": "beta-glucuronidase (GUS)",
+    "ec_number": "3.2.1.31",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "Zimmermann 2019 deposit, TableS2 SMILES column (MYCOPHENOLATE MOFETIL)",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 3,
+    "relevant_labels": [
+     "beta d glucuronidase beta l arabinofuranosidase",
+     "beta glucuronidase",
+     "beta glucuronidase lacz4"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 3405
+   },
+   {
+    "row_id": "21",
+    "drug": "Regorafenib glucuronide",
+    "family": "beta-glucuronidase (GUS)",
+    "ec_number": "3.2.1.31",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "no structure available from the deposit or from PubChem",
+    "has_structure": false,
+    "n_relevant_labels_in_panel": 3,
+    "relevant_labels": [
+     "beta d glucuronidase beta l arabinofuranosidase",
+     "beta glucuronidase",
+     "beta glucuronidase lacz4"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 0,
+    "pooled_best_rank": null
+   },
+   {
+    "row_id": "22",
+    "drug": "Morphine-3-glucuronide",
+    "family": "beta-glucuronidase (GUS)",
+    "ec_number": "3.2.1.31",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 5484731 ((-)-Morphine 3-glucuronide), queried as 'Morphine-3-glucuronide'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 3,
+    "relevant_labels": [
+     "beta d glucuronidase beta l arabinofuranosidase",
+     "beta glucuronidase",
+     "beta glucuronidase lacz4"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2999
+   },
+   {
+    "row_id": "23",
+    "drug": "Amygdalin",
+    "family": "beta-glucosidase",
+    "ec_number": "3.2.1.21",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 656516 (Amygdalin), queried as 'Amygdalin'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 11,
+    "relevant_labels": [
+     "6 phospho beta glucosidase",
+     "6 phospho beta glucosidase a",
+     "6 phospho beta glucosidase gena",
+     "beta glucosidase",
+     "beta glucosidase bglx",
+     "beta glucosidase bglx partial",
+     "beta glucosidase family protein",
+     "beta glucosidase glub",
+     "cryptic 6 phospho beta glucosidase ascb",
+     "cryptic 6 phospho beta glucosidase b",
+     "gh1 family beta glucosidase"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 3023
+   },
+   {
+    "row_id": "24",
+    "drug": "Cycasin",
+    "family": "beta-glucosidase",
+    "ec_number": "3.2.1.21",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 5459896 (Cycasin), queried as 'Cycasin'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 11,
+    "relevant_labels": [
+     "6 phospho beta glucosidase",
+     "6 phospho beta glucosidase a",
+     "6 phospho beta glucosidase gena",
+     "beta glucosidase",
+     "beta glucosidase bglx",
+     "beta glucosidase bglx partial",
+     "beta glucosidase family protein",
+     "beta glucosidase glub",
+     "cryptic 6 phospho beta glucosidase ascb",
+     "cryptic 6 phospho beta glucosidase b",
+     "gh1 family beta glucosidase"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2996
+   },
+   {
+    "row_id": "25",
+    "drug": "Sennosides",
+    "family": "beta-glucosidase",
+    "ec_number": "3.2.1.21",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 73111 (Senna), queried as 'Sennoside A'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 11,
+    "relevant_labels": [
+     "6 phospho beta glucosidase",
+     "6 phospho beta glucosidase a",
+     "6 phospho beta glucosidase gena",
+     "beta glucosidase",
+     "beta glucosidase bglx",
+     "beta glucosidase bglx partial",
+     "beta glucosidase family protein",
+     "beta glucosidase glub",
+     "cryptic 6 phospho beta glucosidase ascb",
+     "cryptic 6 phospho beta glucosidase b",
+     "gh1 family beta glucosidase"
+    ],
+    "organism_field": "Bifidobacterium etc.",
+    "organism_resolution": "genus",
+    "strain_matched_assemblies": [
+     "GCF_000010425.1",
+     "GCF_000155415.1",
+     "GCF_001025175.1"
+    ],
+    "strain_matched_n_candidates": 1524,
+    "strain_matched_best_rank": 804,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 2972
+   },
+   {
+    "row_id": "26",
+    "drug": "Melamine",
+    "family": "triazine hydrolase",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 7955 (Melamine), queried as 'Melamine'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 0,
+    "relevant_labels": [],
+    "organism_field": "Klebsiella terrigena",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 0,
+    "pooled_best_rank": null
+   },
+   {
+    "row_id": "27",
+    "drug": "Levodopa",
+    "family": "tyrosine decarboxylase (TyrDC)",
+    "ec_number": "4.1.1.25",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 6047 (Levodopa), queried as 'Levodopa'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 1,
+    "relevant_labels": [
+     "tyrosine decarboxylase"
+    ],
+    "organism_field": "Enterococcus faecalis",
+    "organism_resolution": "species",
+    "strain_matched_assemblies": [
+     "GCF_000007785.1"
+    ],
+    "strain_matched_n_candidates": 1783,
+    "strain_matched_best_rank": 1564,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 12717
+   },
+   {
+    "row_id": "28",
+    "drug": "Dopamine (from row 27)",
+    "family": "dopamine dehydroxylase (Dadh)",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 681 (Dopamine), queried as 'Dopamine'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 0,
+    "relevant_labels": [],
+    "organism_field": "Eggerthella lenta",
+    "organism_resolution": "species",
+    "strain_matched_assemblies": [
+     "GCF_003340105.1"
+    ],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 0,
+    "pooled_best_rank": null
+   },
+   {
+    "row_id": "29",
+    "drug": "5-ASA",
+    "family": "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)",
+    "ec_number": "",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 4075 (5-Aminosalicylic Acid), queried as 'Mesalamine'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 10,
+    "relevant_labels": [
+     "2 amino 4 oxopentanoate thiolase subunit orta",
+     "2 amino 4 oxopentanoate thiolase subunit ortb",
+     "3 hydroxy 2 4 pentadione 5 phosphate thiolase",
+     "3 hydroxy 5 phosphonooxypentane 2 4 dione thiolase",
+     "3 ketoacyl coa thiolase",
+     "3 ketoacyl coa thiolase fadi",
+     "3 oxoadipyl coa thiolase",
+     "beta ketoadipyl coa thiolase",
+     "isopentenyl adenosine a37 trna methylthiolase",
+     "thiolase family protein"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 5238
+   },
+   {
+    "row_id": "30",
+    "drug": "Brivudine / sorivudine",
+    "family": "pyrimidine nucleoside phosphorylase",
+    "ec_number": "2.4.2.4",
+    "match_tier": "enzyme-family name, case-folded (PRESPEC.md section 4, tier 3)",
+    "structure_provenance": "PubChem CID 5282192 (Sorivudine), queried as 'Sorivudine'",
+    "has_structure": true,
+    "n_relevant_labels_in_panel": 3,
+    "relevant_labels": [
+     "pyrimidine nucleoside phosphorylase",
+     "pyrimidine purine nucleoside phosphorylase",
+     "thymidine phosphorylase"
+    ],
+    "organism_field": "Gut bacteria",
+    "organism_resolution": "none",
+    "strain_matched_assemblies": [],
+    "strain_matched_n_candidates": 0,
+    "strain_matched_best_rank": null,
+    "pooled_n_candidates": 17461,
+    "pooled_best_rank": 1971
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "what": "Product-name terms that identify each MechVal enzyme family inside a RefSeq bacterial proteome.",
+ "why": "PRESPEC.md section 4 fixes the matching ladder as: EC number where both sides give one, else gene symbol, else enzyme-family name, case-folded. No RefSeq protein header in the 64-genome panel carries an EC number (0 of 226,635) and none carries a gene symbol, so only the third tier can ever fire. This file is that tier, written out in full so the match is auditable rather than implicit in a regular expression.",
+ "normalisation": "Lowercase; strip a leading 'multispecies: '; strip any [bracketed organism]; replace every run of non-alphanumeric characters with a single space; strip. A term matches a product name when the normalised term is a substring of the normalised name.",
+ "chosen_from": "The observed product-name vocabulary of the 64 panel proteomes, not from an external list. Terms were fixed before any endpoint B score was computed.",
+ "families": {
+  "cardiac glycoside reductase (Cgr)": {
+   "terms": ["cardiac glycoside reductase", "cardenolide reductase"],
+   "note": "No protein in any of the 64 proteomes matches. Cgr2 is annotated in RefSeq as a generic flavoprotein, not under this name."
+  },
+  "azoreductase": {
+   "terms": ["azoreductase"],
+   "note": "Matches 'fmn-dependent nadh-azoreductase' only."
+  },
+  "nitroreductase": {
+   "terms": ["nitroreductase"],
+   "note": "Matches 'nitroreductase family protein' and its variants, including NfsA and NfsB where named."
+  },
+  "sulfoxide reductase": {
+   "terms": ["sulfoxide reductase"],
+   "note": "CAVEAT, recorded because it affects how a hit here should be read: the matched set is dominated by dimethyl sulfoxide reductase and methionine sulfoxide reductase. Neither is established as the catalyst of sulindac or sulfinpyrazone reduction, which is thioredoxin-dependent and has been reported as several systems rather than one enzyme. The match is at the name level only. A hit on rows 13 or 14 is a name-level hit and must not be read as a mechanistic identification."
+  },
+  "beta-glucuronidase (GUS)": {
+   "terms": ["beta glucuronidase", "beta d glucuronidase"],
+   "note": "Deliberately excludes alpha-glucuronidase, a different enzyme, and the exo-beta-(1,6)-glucuronidase whose name does not carry the beta-glucuronidase form."
+  },
+  "beta-glucosidase": {
+   "terms": ["beta glucosidase"],
+   "note": "Excludes alpha-glucosidase. Includes 6-phospho-beta-glucosidase, which has a different substrate specificity; that is a consequence of the name-level rule and is recorded rather than patched."
+  },
+  "triazine hydrolase": {
+   "terms": ["triazine hydrolase", "melamine deaminase"],
+   "note": "No protein in any of the 64 proteomes matches. MechVal row 26 itself records the enzyme as unassigned."
+  },
+  "tyrosine decarboxylase (TyrDC)": {
+   "terms": ["tyrosine decarboxylase"],
+   "note": "Matches exactly, 2 proteins across the panel."
+  },
+  "dopamine dehydroxylase (Dadh)": {
+   "terms": ["dopamine dehydroxylase"],
+   "note": "No protein in any of the 64 proteomes matches. Dadh is annotated in RefSeq as a molybdopterin oxidoreductase, not under this name."
+  },
+  "thiolase / acyl-CoA N-acyltransferase (5-ASA N-acetyltransferase)": {
+   "terms": ["thiolase", "acyl coa n acyltransferase"],
+   "note": "The row names two enzymes and both terms are taken from its own family string. 'acyl coa n acyltransferase' matches nothing in the panel. The generic 'gnat family n-acetyltransferase' term is deliberately NOT used: it covers 1,105 proteins across the panel and admitting it would make a hit near-certain for a large non-specific family the row does not name."
+  },
+  "pyrimidine nucleoside phosphorylase": {
+   "terms": ["pyrimidine nucleoside phosphorylase", "pyrimidine purine nucleoside phosphorylase", "thymidine phosphorylase"],
+   "note": "The row itself gives EC 2.4.2.4, thymidine phosphorylase, so that name is admitted alongside the family name. Purine nucleoside phosphorylase is excluded."
+  }
+ }
+}

@@ -1,0 +1,318 @@
+#!/usr/bin/env python3
+"""Tests that fail the Paper 2 build. python3 -I, no dependencies.
+
+These are not unit tests of library code; Paper 1's scorer has its own suite and this
+build verifies its hash instead. These check the things that would quietly corrupt a
+result: a count that drifted from the published figure, a reference row mapped to an
+accession that is not in the proteome it claims, a null that is impossible, a strain
+substitution that has lost its flag.
+
+Every test names what it protects against in its docstring, because a test whose
+purpose nobody remembers gets deleted the first time it is inconvenient.
+"""
+import gzip, json, os, sys, unittest
+
+P2_ROOT = os.environ["P2_ROOT"]
+PROJ_DATA = os.environ["PROJ_DATA"]
+sys.path.insert(0, os.environ["LIB"])
+
+
+# The four panel strains that collapse onto GCF_000025985.1. Named here, once, so
+# the tests and step 07 cannot disagree about which strains were dropped.
+COLLAPSED = ["NCTC9343", "3397 T10", "HMW610", "ATCC43859"]
+
+
+def load(name):
+    path = os.path.join(P2_ROOT, name)
+    if not os.path.exists(path):
+        raise unittest.SkipTest(f"{name} not produced yet")
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+class TestDepletionMatrix(unittest.TestCase):
+    """Guards the published figures. If the deposit is revised and the drug or strain
+    count moves, every row count in the manuscript is wrong and the build must stop."""
+
+    def setUp(self):
+        self.d = load("DATA-COUNTS.json")
+
+    def test_drug_count_matches_the_paper(self):
+        self.assertEqual(self.d["n_drugs"], 271)
+
+    def test_strain_count_matches_the_paper(self):
+        self.assertEqual(self.d["n_strain_blocks"], 76)
+        self.assertEqual(self.d["n_ph_control_blocks"], 4)
+
+    def test_grid_is_complete(self):
+        self.assertEqual(self.d["grid_cells_drugs_x_strains"], 20596)
+        self.assertEqual(self.d["depletion_call"]["pairs_with_missing_values"], 0)
+        self.assertEqual(self.d["depletion_call"]["scoreable_pairs"], 20596)
+
+    def test_depletion_rule_is_declared_as_ours(self):
+        """The 2,201 figure is only meaningful with its rule attached. If the rule
+        stops being recorded, the number becomes an orphan and will be misquoted."""
+        self.assertIn("declared_by", self.d["depletion_call"])
+        self.assertIn("not the original authors",
+                      self.d["depletion_call"]["declared_by"])
+        self.assertIn("FDR", self.d["depletion_call"]["rule"])
+
+    def test_depleted_fraction_is_plausible(self):
+        f = self.d["depletion_call"]["depleted_fraction"]
+        self.assertTrue(0.01 < f < 0.5, f"depleted fraction {f} is not credible")
+
+
+class TestStrainMap(unittest.TestCase):
+    """Guards against a substituted isolate being passed off as the real strain, and
+    against the duplicate-genome artefact silently entering training."""
+
+    def setUp(self):
+        self.m = load("STRAIN-ASSEMBLY-MAP.json")
+
+    def test_panel_size(self):
+        self.assertEqual(self.m["n_panel"], 76)
+
+    def test_every_fallback_is_flagged(self):
+        for row in self.m.get("species_fallback", []):
+            self.assertTrue(row.get("substituted_strain") is True,
+                            f"{row['strain']} is a substituted isolate without a flag")
+
+    def test_no_fallback_leaked_into_matched(self):
+        for row in self.m["matched"]:
+            self.assertNotIn("substituted_strain", row)
+
+    def test_duplicate_assemblies_are_visible(self):
+        """Four B. fragilis panel strains resolve to one genome. That is allowed to be
+        true, but it must stay visible: if this count changes without anyone noticing,
+        identical bacterial input gets fed in under different labels."""
+        from collections import Counter
+        accs = Counter(r["accession"]
+                       for r in self.m["matched"] + self.m.get("species_fallback", []))
+        dupes = {a: c for a, c in accs.items() if c > 1}
+        self.assertEqual(dupes, {"GCF_000025985.1": 4},
+                         f"the set of reused assemblies changed: {dupes}. Check which "
+                         f"panel strains now share a genome before training anything.")
+
+
+class TestReferenceSet(unittest.TestCase):
+    """Guards the reference set a score is computed against — the one place where an
+    error turns into a published number."""
+
+    def setUp(self):
+        self.r = load("REFERENCE-GOF.json")
+        self.counts = load("PROTEOME-COUNTS.json")
+
+    def test_source_table_totals_are_unchanged(self):
+        self.assertEqual(self.r["n_gene_products_in_table"], 30)
+        self.assertEqual(self.r["n_positive_pairs_in_table"], 89)
+
+    def test_resolved_pairs_do_not_exceed_the_source(self):
+        self.assertLessEqual(self.r["n_pairs_resolved"],
+                             self.r["n_positive_pairs_in_table"])
+
+    def test_every_pair_names_an_assembly_we_actually_have(self):
+        for p in self.r["pairs"]:
+            self.assertIn(p["assembly"], self.counts["per_assembly"],
+                          f"{p['drug']} points at assembly {p['assembly']}, which has "
+                          f"no proteome")
+
+    def test_every_accession_is_in_its_proteome(self):
+        """A reference row whose protein is not in the proteome it names can never be
+        hit, so it would silently depress every score computed on this endpoint."""
+        by_asm = {}
+        for p in self.r["pairs"]:
+            by_asm.setdefault(p["assembly"], set()).add(p["protein_accession"])
+        for asm, accs in by_asm.items():
+            path = os.path.join(PROJ_DATA, "proteomes", f"{asm}_protein.faa.gz")
+            if not os.path.exists(path):
+                self.fail(f"proteome missing for {asm}")
+            with gzip.open(path, "rt", errors="replace") as fh:
+                have = {l[1:].split()[0] for l in fh if l.startswith(">")}
+            missing = accs - have
+            self.assertFalse(missing,
+                             f"{asm}: {sorted(missing)[:5]} not in its own proteome")
+
+    def test_the_weaker_evidence_claim_is_recorded(self):
+        """A gain-of-function result is not a native-catalysis result. If that sentence
+        goes missing from the artefact, it will go missing from the paper."""
+        self.assertIn("sufficient", self.r["what_the_evidence_is"])
+        self.assertEqual(self.r["evidence_units"], 1)
+
+    def test_unresolved_rows_carry_a_reason(self):
+        for u in self.r.get("unresolved", []):
+            self.assertTrue(u.get("reason"), f"{u['locus_tag_2019']} has no reason")
+
+
+class TestNulls(unittest.TestCase):
+    """Guards against an impossible or flattering null reaching a results table."""
+
+    def setUp(self):
+        self.n = load("NULLS.json")
+
+    def test_nulls_are_probabilities(self):
+        for endpoint in ("mechval_v1_2", "zimmermann_s13"):
+            for k, v in self.n[endpoint]["uniform_null_per_row_mean"].items():
+                self.assertTrue(0.0 <= v <= 1.0, f"{endpoint} k={k} uniform null {v}")
+
+    def test_nulls_increase_with_k(self):
+        for endpoint in ("mechval_v1_2", "zimmermann_s13"):
+            vals = [self.n[endpoint]["uniform_null_per_row_mean"][k]
+                    for k in sorted(self.n[endpoint]["uniform_null_per_row_mean"],
+                                    key=lambda x: int(x))]
+            self.assertEqual(vals, sorted(vals), f"{endpoint}: null not monotone in k")
+
+    def test_constant_ranker_beats_uniform_on_mechval(self):
+        """Paper 1's central point about nulls: on a concentrated reference set the
+        fixed guess, not k/n, is the binding baseline. If this ever inverts, the
+        reference set changed shape and the power analysis must be redone."""
+        mv = self.n["mechval_v1_2"]
+        const1 = mv["constant_ranker_insample"]["by_k"]["k=1"]["hit_at_k"]
+        unif1 = mv["uniform_null_per_row_mean"]["1"]
+        self.assertGreater(const1, unif1)
+
+    def test_protein_endpoint_uniform_null_is_tiny(self):
+        """One right protein in a few thousand. If this is not small, the candidate set
+        has been narrowed somewhere without that narrowing being declared."""
+        u = self.n["zimmermann_s13"]["uniform_null_per_row_mean"]["1"]
+        self.assertLess(u, 0.01)
+
+    def test_candidate_sets_are_whole_proteomes(self):
+        g = self.n["zimmermann_s13"]
+        self.assertGreater(g["candidates_min"], 1000)
+        self.assertTrue(any("NOT COMPUTED" in c for c in g["caveats"]),
+                        "the unfiltered-candidate caveat has gone missing")
+
+
+
+class TestSharedReaders(unittest.TestCase):
+    """Steps 01b, 02, 07 and 08 must join the SAME rows. Two parsers that drift apart
+    would change a bag count without failing anything, so the parsing lives in
+    lib/pipeline_io.py and these tests hold it to the published figures."""
+
+    @classmethod
+    def setUpClass(cls):
+        from pipeline_io import load_depletion, load_strain_map, norm
+        cls.norm = staticmethod(norm)
+        t3 = os.path.join(PROJ_DATA, "zimmermann2019", "TableS3_drug_fold_changes.csv")
+        if not os.path.exists(t3):
+            raise unittest.SkipTest("TableS3 not fetched yet")
+        cls.labels = load_depletion(t3, 0.05, 20.0)
+        cls.smap, cls.dropped = load_strain_map(
+            os.path.join(P2_ROOT, "STRAIN-ASSEMBLY-MAP.json"), COLLAPSED)
+
+    def test_label_grid_matches_the_counted_grid(self):
+        self.assertEqual(len(self.labels), 20596)
+        self.assertEqual(sum(self.labels.values()), 2201)
+
+    def test_collapsed_strains_are_dropped_not_merged(self):
+        """Four B. fragilis panel strains resolve onto GCF_000025985.1. Feeding identical
+        bacterial input four different depletion labels is a leak of our own making."""
+        self.assertTrue(self.dropped, "no collapsed strain was dropped")
+        for name in self.dropped:
+            self.assertNotIn(self.norm(name), self.smap)
+
+    def test_one_assembly_is_never_claimed_by_two_strains(self):
+        seen = {}
+        for name, acc in self.smap.items():
+            self.assertNotIn(acc, seen,
+                             f"{acc} is claimed by both {seen.get(acc)} and {name}")
+            seen[acc] = name
+
+    def test_every_label_strain_either_joins_or_is_accounted_for(self):
+        """9 panel entries never matched RefSeq and 3 are the dropped duplicates. If this
+        number moves, a strain has silently joined or left the training set."""
+        names = {k[1] for k in self.labels}
+        unjoined = sorted(n for n in names if self.norm(n) not in self.smap)
+        self.assertEqual(len(unjoined), 12, unjoined)
+
+
+class TestModelDeclarationsAgree(unittest.TestCase):
+    """Step 08 re-declares the model class because step 07 is a script, not a module.
+    If the two declarations drift, step 08 would load step 07's weights into a different
+    architecture and report ITS attention as the model's. That must fail the build."""
+
+    def _body(self, path):
+        """The class stripped of comments and docstrings, as an abstract syntax tree
+        dump. Comparing the text would fail on a reflowed comment; comparing the tree
+        fails only when the architecture really differs."""
+        import ast
+        with open(path, encoding="utf-8") as fh:
+            tree = ast.parse(fh.read())
+        for node in tree.body:
+            if isinstance(node, ast.ClassDef) and node.name == "DrugConditionedMIL":
+                for n in ast.walk(node):
+                    if (isinstance(n, (ast.FunctionDef, ast.ClassDef))
+                            and n.body and isinstance(n.body[0], ast.Expr)
+                            and isinstance(n.body[0].value, ast.Constant)
+                            and isinstance(n.body[0].value.value, str)):
+                        n.body.pop(0)
+                return ast.dump(node)
+        self.fail(f"DrugConditionedMIL is not declared in {path}")
+
+    def test_the_two_declarations_are_identical(self):
+        steps = os.environ["STEPS"]
+        self.assertEqual(self._body(os.path.join(steps, "07_train_mil.py")),
+                         self._body(os.path.join(steps, "08_score.py")))
+
+
+class TestStage06Inputs(unittest.TestCase):
+    """The embedding job runs off this machine. What it reads must be exactly what the
+    local steps counted, and it must come from a host this project already uses."""
+
+    def setUp(self):
+        d = os.path.join(os.environ["WORK"], "hf_job")
+        for f in ("assemblies.json", "INVOCATION.json"):
+            if not os.path.exists(os.path.join(d, f)):
+                raise unittest.SkipTest("step 06 has not been prepared yet")
+        with open(os.path.join(d, "assemblies.json")) as fh:
+            self.asm = json.load(fh)
+        with open(os.path.join(d, "INVOCATION.json")) as fh:
+            self.inv = json.load(fh)
+
+    def test_assembly_set_matches_the_proteomes_fetched_here(self):
+        counts = load("PROTEOME-COUNTS.json")
+        self.assertEqual(sorted(self.asm), sorted(counts["per_assembly"]))
+
+    def test_every_source_is_the_ncbi_mirror_this_project_already_uses(self):
+        for acc, url in self.asm.items():
+            self.assertTrue(url.startswith("https://ftp.ncbi.nlm.nih.gov/genomes/all/"),
+                            f"{acc}: {url}")
+            self.assertIn(acc, url)
+
+    def test_the_recorded_checksum_is_the_file_on_disk(self):
+        import hashlib
+        path = os.path.join(os.environ["WORK"], "hf_job", "assemblies.json")
+        with open(path, "rb") as fh:
+            got = hashlib.sha256(fh.read()).hexdigest()
+        self.assertEqual(
+            got, self.inv["verified_before_submission"]["assemblies_json_sha256"])
+
+
+class TestPermutationNullFormula(unittest.TestCase):
+    """Step 08's permutation null is a hypergeometric tail written out as a product.
+    A sign or an off-by-one there would silently set the bar at the wrong height."""
+
+    def p_hit(self, n, m, k):
+        p = 1.0
+        for i in range(min(k, n - m)):
+            p *= (n - m - i) / (n - i)
+        return 1 - p
+
+    def test_single_true_protein_reduces_to_k_over_n(self):
+        for n in (10, 100, 4645):
+            for k in (1, 3, 5):
+                self.assertAlmostEqual(self.p_hit(n, 1, k), k / n, places=12)
+
+    def test_more_true_proteins_can_only_raise_the_null(self):
+        for k in (1, 3, 5):
+            self.assertGreater(self.p_hit(1000, 8, k), self.p_hit(1000, 1, k))
+
+    def test_null_is_a_probability(self):
+        for n, m, k in ((2037, 9, 5), (4645, 1, 1), (50, 40, 5)):
+            v = self.p_hit(n, m, k)
+            self.assertGreaterEqual(v, 0.0)
+            self.assertLessEqual(v, 1.0)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
