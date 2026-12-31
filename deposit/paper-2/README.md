@@ -45,4 +45,8 @@ produced, and what every reported number is.
 - `lib/mechval_score.py` is Paper 1's frozen metric; its sha256 is pinned in
   `config.sh` and the build fails if it changes.
 
+Archived on Zenodo under CC BY 4.0: **version DOI 10.5281/zenodo.25819164**, concept DOI
+10.5281/zenodo.25819163. That record holds `paper2-pipeline-and-prespecification.zip` (this
+directory, 74 files) plus this README, `PRESPEC.md` and `SHA256SUMS` as separate files.
+
 Licence: CC BY 4.0, as for the rest of this repository's deposits.
